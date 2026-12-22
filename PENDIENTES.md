@@ -5,12 +5,12 @@ Todo lo que hace falta del cliente, todo lo que se asumió al construir y todo l
 ## Bloquean el lanzamiento (el sitio compila y funciona, pero con datos de marcador)
 
 1. **Dominio.** No existe todavía (confirmado en los tres documentos de especificación). El sitio usa `https://www.yaocalli.mx` como marcador en `astro.config.mjs` (`site`), en el `Layout.astro` (canonical, Open Graph) y en los JSON-LD. **Sustituir en cuanto se registre** y volver a generar `sitemap.xml`.
-2. **Número de WhatsApp.** Constante `WHATSAPP_NUMERO = 'PENDIENTE'` en `src/utils/contacto.ts`. Sin este número el botón de WhatsApp y la barra fija móvil no funcionan. El documento 02 ya trae el formato exacto del enlace y el mensaje precargado — solo falta el número.
-3. **Correo institucional del dominio propio.** Constante `CORREO_CONTACTO` en `src/utils/contacto.ts`, marcada como pendiente. Se usa en el pie, en contacto y en el JSON-LD de organización.
-4. **Teléfono de contacto** (para la página de contacto y el JSON-LD). Pendiente.
+2. ~~Número de WhatsApp~~ — **retirado.** Se quitaron los botones y la barra de WhatsApp a petición del cliente.
+3. ~~Correo institucional~~ — **retirado.** El sitio no publica correo; el contacto es solo por formulario.
+4. ~~Teléfono de contacto~~ — **retirado** a petición del cliente, junto con el horario de atención.
 5. **Domicilio fiscal / dirección.** El documento 04 (SEO) indica que si no hay oficina con atención al público, se debe **ocultar la dirección** y declarar solo área de cobertura (estado de Hidalgo). Se aplicó esa regla por defecto: el JSON-LD no incluye `address` todavía. Si sí hay oficina, agregarla en `src/data/organizacion.ts` y en el JSON-LD de `ProfessionalService`.
-6. **Bandeja de destino del formulario de contacto.** El formulario de `/contacto/` está construido con validación en el cliente pero el envío real (endpoint, servicio de correo, o integración con algo como Formspree/un backend propio) queda como `TODO` explícito en `src/components/forms/ContactForm.astro`. Decidir el mecanismo antes de producción.
-7. **Perfil de LinkedIn** (único canal social mencionado en la fuente, usado en `sameAs` del JSON-LD y en el pie). Falta la URL real.
+6. ~~Bandeja de destino del formulario~~ — **resuelto.** `/contacto/` usa un formulario de Tally (`FORMULARIO_URL` en `src/utils/contacto.ts`). Las respuestas y notificaciones se administran en tally.so.
+7. ~~Perfil de LinkedIn~~ — **sustituido** por la página de Facebook (`REDES_SOCIALES` en `src/utils/contacto.ts`).
 
 ## Confidencialidad y contenido (afectan qué se publica, no si el sitio funciona)
 

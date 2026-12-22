@@ -1,5 +1,5 @@
 import { ORGANIZACION } from '../data/organizacion';
-import { CORREO_CONTACTO, LINKEDIN_URL } from './contacto';
+import { REDES_SOCIALES } from './contacto';
 
 const SITIO = 'https://www.yaocalli.mx';
 const LOGO = `${SITIO}/icon-512.png`;
@@ -48,13 +48,12 @@ export function jsonLdOrganizacion() {
     url: `${SITIO}/`,
     logo: LOGO,
     image: `${SITIO}${IMAGEN_POR_DEFECTO.src}`,
-    email: CORREO_CONTACTO,
     areaServed: ORGANIZACION.areaServida.map((nombre) => ({
       '@type': nombre === ORGANIZACION.estado ? 'State' : 'Country',
       name: nombre,
     })),
     knowsAbout: ORGANIZACION.knowsAbout,
-    ...(LINKEDIN_URL !== 'PENDIENTE' ? { sameAs: [LINKEDIN_URL] } : {}),
+    sameAs: REDES_SOCIALES.map((red) => red.url),
   };
 }
 

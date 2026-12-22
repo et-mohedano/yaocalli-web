@@ -33,7 +33,7 @@ pnpm astro check   # verificación de tipos (requiere typescript ^5, no 7 — ve
 ```
 src/
 ├── components/
-│   ├── layout/     Header, Footer, WhatsAppBar (barra fija solo en móvil)
+│   ├── layout/     Header, Footer
 │   ├── ui/         Button, Logo, Icon, FaqAccordion, IndexBar, BarChart, DonutChart,
 │   │               TypewriterHeading, Portico (CTA de cierre), StatCard
 │   ├── service/    ServiceCard, FichaTecnica
@@ -43,9 +43,9 @@ src/
 ├── content/blog/   Notas del calendario editorial (Markdown + frontmatter)
 ├── content.config.ts   Esquema de la colección `blog`
 ├── data/           servicios.ts, casos.ts, organizacion.ts — el "catálogo" del sitio
-├── layouts/Layout.astro   <head>, SEO, JSON-LD, Header/Footer/WhatsAppBar
+├── layouts/Layout.astro   <head>, SEO, JSON-LD, Header/Footer
 ├── pages/          Una carpeta por sección del mapa del sitio (ver documento 02)
-├── utils/          contacto.ts (WhatsApp/correo), seo.ts (bloques JSON-LD)
+├── utils/          contacto.ts (formulario y redes), seo.ts (bloques JSON-LD)
 └── styles/global.css   Tokens de marca (@theme) — colores, tipografía, retícula
 ```
 
@@ -101,7 +101,7 @@ mapa — pero eso es independiente de la confidencialidad de los casos de client
 Este build no incluye configuración de despliegue (no se pidió en el alcance). Al elegir hosting (Netlify, Vercel, Cloudflare Pages u otro con soporte para Astro estático):
 
 1. Registra el dominio real y actualiza `site` en `astro.config.mjs` (hoy usa el marcador `https://www.yaocalli.mx`).
-2. Resuelve todos los puntos de `../PENDIENTES.md` marcados como "bloquean el lanzamiento" (WhatsApp, correo, teléfono, destino del formulario de contacto).
+2. Resuelve todos los puntos de `../PENDIENTES.md` marcados como "bloquean el lanzamiento".
 3. `pnpm build` y sube el contenido de `dist/`.
 4. Verifica que `sitemap-index.xml` y `robots.txt` respondan con el dominio final, no con el marcador.
 
