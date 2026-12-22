@@ -1,10 +1,11 @@
 ---
 title: "Qué se puede saber de tu municipio sin levantar una sola encuesta"
+tituloSEO: "Qué saber de tu municipio sin hacer encuestas"
 keyword: "datos abiertos municipio INEGI CONEVAL"
 pilar: "Territorio y datos"
 pubDate: 2026-10-20
 updatedDate: 2026-10-20
-description: "Qué se puede saber de un municipio con fuentes públicas gratuitas —INEGI, CONEVAL, CONAPO— antes de levantar una sola encuesta propia, y qué no."
+description: "Qué se puede saber de un municipio con fuentes públicas gratuitas (INEGI, CONEVAL, CONAPO) antes de levantar una sola encuesta propia, y qué no."
 tiempoLectura: "7 min"
 servicioRelacionado: ["cartografia-y-analisis-territorial"]
 ---

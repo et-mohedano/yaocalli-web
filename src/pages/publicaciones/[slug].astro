@@ -5,7 +5,7 @@ import Portico from '../../components/ui/Portico.astro';
 import BarChart from '../../components/ui/BarChart.astro';
 import TypewriterHeading from '../../components/ui/TypewriterHeading.astro';
 import { getServicioBySlug } from '../../data/servicios';
-import { jsonLdArticulo } from '../../utils/seo';
+import { jsonLdArticulo, jsonLdMigas } from '../../utils/seo';
 
 export async function getStaticPaths() {
   const entradas = await getCollection('blog', (p) => !p.data.proximamente);
@@ -22,8 +22,10 @@ const fechaTexto = entrada.data.pubDate.toLocaleDateString('es-MX', { year: 'num
 ---
 
 <Layout
-  title={`${entrada.data.title.length > 58 ? entrada.data.title.slice(0, 57) + '…' : entrada.data.title} | Yaocalli`}
+  title={`${entrada.data.tituloSEO ?? entrada.data.title} | Yaocalli`}
   description={entrada.data.description}
+  imagen={entrada.data.imagen}
+  imagenAlt={entrada.data.imagenAlt}
   articulo={{ publicado: fechaPublicacion, modificado: fechaModificacion }}
   jsonLd={[
     jsonLdArticulo({
@@ -33,7 +35,12 @@ const fechaTexto = entrada.data.pubDate.toLocaleDateString('es-MX', { year: 'num
       fechaModificacion,
       autor: entrada.data.autor,
       slug: entrada.id,
+      imagen: entrada.data.imagen,
     }),
+    jsonLdMigas([
+      { nombre: 'Publicaciones', ruta: '/publicaciones/' },
+      { nombre: entrada.data.title, ruta: `/publicaciones/${entrada.id}/` },
+    ]),
   ]}
 >
   <article>

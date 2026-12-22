@@ -11,7 +11,12 @@ export interface Caso {
   queSeHizo: string[];
   resultado: string;
   visualizacionDescripcion: string;
+  /** hasta 60 caracteres, con "| Yaocalli" incluido */
+  tituloSEO: string;
   metaDescripcion: string;
+  /** imagen destacada: ruta desde public/, PNG o JPG de 1200×630; sin ella se usa la de marca */
+  imagen?: string;
+  imagenAlt?: string;
   /** referencias públicas reales (dashboard en vivo, documento metodológico, etc.) */
   enlaces?: { etiqueta: string; href: string }[];
 }
@@ -43,8 +48,9 @@ export const casos: Caso[] = [
       'La instancia terminó con una auditoría verificable a escala estatal y con la capacidad instalada —aplicación de campo, base geoespacial y modelo de control de calidad— para repetir el ejercicio en periodos futuros. Es, entre los proyectos documentados, el único que combina campo a gran escala, análisis geoespacial fino y desarrollo de software propio en un mismo operativo.',
     visualizacionDescripcion:
       'Cobertura de 84 municipios con seguimiento georreferenciado del avance del levantamiento en tiempo real.',
+    tituloSEO: 'Auditoría de transporte y movilidad estatal | Yaocalli',
     metaDescripcion:
-      'Censo territorial de transporte en 84 municipios: 34,818 encuestas, 1,547 rutas trackeadas con GPS y análisis geoespacial con PostGIS.',
+      'Censo territorial de transporte en 84 municipios: 34,818 encuestas, 1,547 rutas registradas con GPS y análisis geoespacial con PostGIS.',
   },
   {
     slug: 'indice-municipal-prioridad-asistencia-social',
@@ -72,6 +78,7 @@ export const casos: Caso[] = [
       'El Índice no funciona como un mecanismo de decisión automática: calcula un puntaje base con reglas explícitas y versionadas, genera banderas de revisión, ordena la prelación y conserva un margen acotado de ajuste colegiado que solo procede con evidencia documentada. No sustituye la valoración social profesional: la ordena, la hace comparable y le da un registro trazable.',
     visualizacionDescripcion:
       'Escala continua de 0 a 100 puntos con cuatro niveles de prioridad, cada uno con su regla de cálculo documentada.',
+    tituloSEO: 'IMPAS: índice de prioridad de asistencia social | Yaocalli',
     metaDescripcion:
       'Índice Municipal de Prioridad para la Asistencia Social: escala de 0 a 100 puntos, seis dimensiones ponderadas y banderas automáticas de revisión.',
     enlaces: [
@@ -105,6 +112,7 @@ export const casos: Caso[] = [
       'El valor del diagnóstico no está en conseguir más presupuesto, sino en asignar mejor el que ya existe. El Índice de Prioridad Presupuestal ordena las necesidades de la red de Centros Comunitarios de forma auditable, y la redundancia entre los tres instrumentos es la que sostiene esa asignación: cuando convergen, la evidencia es robusta; cuando divergen, la divergencia misma señala dónde verificar en campo.',
     visualizacionDescripcion:
       'Dashboard interactivo con fichas por centro comunitario, índices de prioridad y filtros por tipología, prioridad, sexo y grupo etario.',
+    tituloSEO: 'Diagnóstico participativo: presupuesto 2027 | Yaocalli',
     metaDescripcion:
       'Diagnóstico participativo para el presupuesto 2027 de los Centros Comunitarios de Aprendizaje de Mineral de la Reforma: muestra, índices y resultados.',
     enlaces: [
@@ -137,6 +145,7 @@ export const casos: Caso[] = [
       'El sistema pasó de una intuición sobre "qué trámite está mal" a un modelo de redes que señala, con evidencia, dónde está la complejidad real. Es la demostración más clara de velocidad de entrega del portafolio: un sistema en producción con cientos de usuarios diarios en menos de dos meses.',
     visualizacionDescripcion:
       'Modelo de nodos y relaciones que mapea el árbol de requisitos y la complejidad burocrática de más de 900 trámites.',
+    tituloSEO: 'AID-RUTS: análisis de trámites de gobierno | Yaocalli',
     metaDescripcion:
       'AID-RUTS: sistema de gestión de trámites con más de 600 usuarios diarios y análisis de redes de complejidad para priorizar la simplificación administrativa.',
   },

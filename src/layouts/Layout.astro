@@ -3,7 +3,7 @@ import '../styles/global.css';
 import Header from '../components/layout/Header.astro';
 import Footer from '../components/layout/Footer.astro';
 import WhatsAppBar from '../components/layout/WhatsAppBar.astro';
-import { jsonLdOrganizacion } from '../utils/seo';
+import { IMAGEN_POR_DEFECTO, jsonLdOrganizacion } from '../utils/seo';
 
 interface Props {
   /** Hasta 60 caracteres, palabra clave al inicio. No se le agrega sufijo: cada página ya lo trae. */
@@ -12,15 +12,19 @@ interface Props {
   description: string;
   /** Bloques JSON-LD adicionales específicos de la página (servicio, artículo, FAQ...). */
   jsonLd?: object[];
-  ogImage?: string;
+  /** Imagen destacada: ruta desde public/ o URL absoluta, PNG o JPG de 1200×630. Sin ella se usa la de marca. */
+  imagen?: string;
+  imagenAlt?: string;
   articulo?: { publicado: string; modificado: string };
   /** true en páginas privadas de prospección (propuestas a un cliente específico): no se indexan ni se listan. */
   noindex?: boolean;
 }
 
-const { title, description, jsonLd = [], ogImage = '/images/marca/yaocalli-og.svg', articulo, noindex = false } = Astro.props;
+const { title, description, jsonLd = [], imagen, imagenAlt, articulo, noindex = false } = Astro.props;
 const GTM_ID = 'GTM-NVQT8NQT';
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const imagenUrl = new URL(imagen ?? IMAGEN_POR_DEFECTO.src, Astro.site);
+const imagenTexto = imagen ? (imagenAlt ?? title) : IMAGEN_POR_DEFECTO.alt;
 const bloquesJsonLd = [jsonLdOrganizacion(), ...jsonLd];
 ---
 
@@ -39,9 +43,13 @@ const bloquesJsonLd = [jsonLdOrganizacion(), ...jsonLd];
     </script>
     <!-- End Google Tag Manager -->
 
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="canonical" href={canonical} />
-    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#14110f" />
+    {!noindex && <link rel="canonical" href={canonical} />}
+    <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'} />
 
     <title>{title}</title>
     <meta name="description" content={description} />
@@ -57,7 +65,11 @@ const bloquesJsonLd = [jsonLdOrganizacion(), ...jsonLd];
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:image" content={new URL(ogImage, Astro.site)} />
+    <meta property="og:image" content={imagenUrl} />
+    <meta property="og:image:alt" content={imagenTexto} />
+    {!imagen && <meta property="og:image:type" content="image/png" />}
+    {!imagen && <meta property="og:image:width" content={String(IMAGEN_POR_DEFECTO.ancho)} />}
+    {!imagen && <meta property="og:image:height" content={String(IMAGEN_POR_DEFECTO.alto)} />}
     <meta property="og:locale" content="es_MX" />
     <meta property="og:site_name" content="Yaocalli Consultoría y Estrategia" />
     {articulo && <meta property="article:published_time" content={articulo.publicado} />}
@@ -66,7 +78,8 @@ const bloquesJsonLd = [jsonLdOrganizacion(), ...jsonLd];
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={new URL(ogImage, Astro.site)} />
+    <meta name="twitter:image" content={imagenUrl} />
+    <meta name="twitter:image:alt" content={imagenTexto} />
 
     {bloquesJsonLd.map((bloque) => (
       <script type="application/ld+json" set:html={JSON.stringify(bloque)} is:inline />

@@ -7,6 +7,7 @@ import Icon from '../../components/ui/Icon.astro';
 import Hero from '../../components/ui/Hero.astro';
 import { casos } from '../../data/casos';
 import { getServicioBySlug } from '../../data/servicios';
+import { jsonLdMigas } from '../../utils/seo';
 
 export async function getStaticPaths() {
   return casos.map((caso, i) => ({
@@ -28,7 +29,18 @@ const dimensionesImpas = [
 ];
 ---
 
-<Layout title={`${caso.titulo} | Yaocalli`} description={caso.metaDescripcion}>
+<Layout
+  title={caso.tituloSEO}
+  description={caso.metaDescripcion}
+  imagen={caso.imagen}
+  imagenAlt={caso.imagenAlt}
+  jsonLd={[
+    jsonLdMigas([
+      { nombre: 'Casos', ruta: '/casos/' },
+      { nombre: caso.titulo, ruta: `/casos/${caso.slug}/` },
+    ]),
+  ]}
+>
   <Hero variant="dark" class="py-14" segments={[{ text: caso.titulo }]}>
     <p slot="eyebrow" class="font-sans text-sm text-g-400 mb-2"><a href="/casos/" class="hover:underline">Casos</a></p>
     <p slot="eyebrow" class="font-sans text-sm text-barro-pale">{caso.institucion}{caso.anio ? ` · ${caso.anio}` : ''}</p>

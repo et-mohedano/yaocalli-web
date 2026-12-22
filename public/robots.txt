@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /propuestas/
 
 Sitemap: https://www.yaocalli.mx/sitemap-index.xml

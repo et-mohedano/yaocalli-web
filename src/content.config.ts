@@ -6,6 +6,11 @@ const blog = defineCollection({
   schema: z.object({
     // Título exacto del calendario editorial (documento 03). No se cambia.
     title: z.string(),
+    // Para Google, hasta 49 caracteres (la página agrega " | Yaocalli"). Sin él se usa `title`.
+    tituloSEO: z.string().max(49).optional(),
+    // Imagen destacada: ruta desde public/, PNG o JPG de 1200×630. Sin ella se usa la de marca.
+    imagen: z.string().optional(),
+    imagenAlt: z.string().optional(),
     keyword: z.string(),
     pilar: z.enum(['Método a la vista', 'Territorio y datos', 'Decisión pública', 'Ventana 2027']),
     pubDate: z.coerce.date(),

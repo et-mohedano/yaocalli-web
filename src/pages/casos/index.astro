@@ -18,6 +18,7 @@ import { casos } from '../../data/casos';
   </Hero>
 
   <section class="bg-cal py-14">
+    <h2 class="sr-only">Casos publicados</h2>
     <div class="max-w-6xl mx-auto px-5 sm:px-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       {casos.map((c) => <CaseCard caso={c} />)}
     </div>
