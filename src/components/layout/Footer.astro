@@ -2,7 +2,7 @@
 import Logo from '../ui/Logo.astro';
 import Icon from '../ui/Icon.astro';
 import { NAV_PRINCIPAL, NAV_LEGAL, ORGANIZACION } from '../../data/organizacion';
-import { CORREO_CONTACTO, TELEFONO_CONTACTO } from '../../utils/contacto';
+import { REDES_SOCIALES } from '../../utils/contacto';
 ---
 
 <footer class="bg-obsidiana text-g-400 font-sans">
@@ -28,8 +28,9 @@ import { CORREO_CONTACTO, TELEFONO_CONTACTO } from '../../utils/contacto';
         <li class="flex items-center gap-2"><Icon name="shield" size={15} class="shrink-0 text-g-500" />{ORGANIZACION.nombre}</li>
         <li class="flex items-center gap-2"><Icon name="map-pin" size={15} class="shrink-0 text-g-500" />{ORGANIZACION.ciudad}, {ORGANIZACION.estado}, {ORGANIZACION.pais}</li>
         <li class="flex items-center gap-2"><Icon name="map" size={15} class="shrink-0 text-g-500" />Cobertura: {ORGANIZACION.estado}</li>
-        <li class="flex items-center gap-2"><Icon name="mail" size={15} class="shrink-0 text-g-500" /><a href={`mailto:${CORREO_CONTACTO}`} class="hover:text-cal">{CORREO_CONTACTO}</a></li>
-        <li class="flex items-center gap-2"><Icon name="phone" size={15} class="shrink-0 text-g-500" />{TELEFONO_CONTACTO === 'PENDIENTE' ? 'Teléfono: pendiente de publicar' : TELEFONO_CONTACTO}</li>
+        {REDES_SOCIALES.map((red) => (
+          <li class="flex items-center gap-2"><Icon name={red.icono} size={15} class="shrink-0 text-g-500" /><a href={red.url} target="_blank" rel="noopener" class="hover:text-cal">{red.nombre}</a></li>
+        ))}
       </ul>
     </div>
 
