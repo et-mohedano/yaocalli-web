@@ -12,7 +12,7 @@ import CaseCard from '../../components/case/CaseCard.astro';
 import ArticleCard from '../../components/blog/ArticleCard.astro';
 import { servicios } from '../../data/servicios';
 import { casos } from '../../data/casos';
-import { jsonLdServicio, jsonLdFaq } from '../../utils/seo';
+import { jsonLdServicio, jsonLdFaq, jsonLdMigas } from '../../utils/seo';
 
 export async function getStaticPaths() {
   return servicios.map((servicio) => ({ params: { slug: servicio.slug }, props: { servicio } }));
@@ -37,7 +37,16 @@ const dimensionesImpas = [
 <Layout
   title={servicio.tituloSEO}
   description={servicio.metaDescripcion}
-  jsonLd={[jsonLdServicio(servicio.nombre, servicio.metaDescripcion), jsonLdFaq(servicio.faqs)]}
+  imagen={servicio.imagen}
+  imagenAlt={servicio.imagenAlt}
+  jsonLd={[
+    jsonLdServicio(servicio.nombre, servicio.metaDescripcion),
+    jsonLdFaq(servicio.faqs),
+    jsonLdMigas([
+      { nombre: 'Servicios', ruta: '/servicios/' },
+      { nombre: servicio.nombre, ruta: `/servicios/${servicio.slug}/` },
+    ]),
+  ]}
 >
   <!-- Encabezado + ficha técnica -->
   <section class="graticule-light bg-cal py-14 border-b border-g-300">

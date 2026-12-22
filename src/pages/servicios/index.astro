@@ -7,7 +7,7 @@ import { servicios } from '../../data/servicios';
 ---
 
 <Layout
-  title="Servicios de inteligencia de datos y política pública | Yaocalli"
+  title="Servicios de datos y política pública en Hidalgo | Yaocalli"
   description="Encuestas, cartografía electoral, escucha digital, índices de priorización, tableros y software a la medida para gobiernos y campañas en Hidalgo."
 >
   <Hero variant="light" class="py-14" segments={[{ text: 'Servicios' }]}>
@@ -18,6 +18,7 @@ import { servicios } from '../../data/servicios';
   </Hero>
 
   <section class="bg-cal py-14">
+    <h2 class="sr-only">Líneas de servicio</h2>
     <div class="max-w-6xl mx-auto px-5 sm:px-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
       {servicios.map((s) => <ServiceCard servicio={s} />)}
     </div>

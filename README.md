@@ -67,6 +67,13 @@ Los seis servicios son fijos (documento 02, mapa del sitio) — no se agregan ni
 3. Si todavía no se escribe, dale `proximamente: true` y deja el cuerpo vacío: aparece en `/publicaciones/` como tarjeta atenuada, sin generar una página propia (el filtro está en `getStaticPaths` de `src/pages/publicaciones/[slug].astro`).
 4. Para que aparezca ligada a un servicio, agrega su slug a `publicacionesSlugs` en `src/data/servicios.ts`.
 
+## SEO: títulos, imagen destacada e iconos
+
+- **Título para Google:** `tituloSEO` en `servicios.ts`, `casos.ts` y el frontmatter de cada nota. Máximo 60 caracteres con " | Yaocalli".
+- **Imagen destacada:** guarda un PNG o JPG de 1200×630 en `public/images/` y ponlo en `imagen` (con `imagenAlt`) del servicio, caso o nota. En otras páginas, pásalo como prop a `Layout`. Sin `imagen`, se usa `public/images/marca/yaocalli-og.png`.
+- **Iconos e imagen por defecto:** si cambian los SVG de marca, corre `node scripts/build-imagenes-marca.mjs`.
+- **Sitemap:** se genera en cada build. Las páginas de `/propuestas/` se excluyen y llevan `noindex`.
+
 ## Cómo actualizar el mapa de cobertura y el censo por municipio
 
 `src/components/ui/HidalgoMap.astro` no lee las fuentes de INEGI directamente — lee una versión ya procesada

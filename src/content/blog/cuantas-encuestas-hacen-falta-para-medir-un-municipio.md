@@ -1,5 +1,6 @@
 ---
 title: "Cuántas encuestas hacen falta para medir un municipio: el tamaño de muestra explicado sin fórmulas"
+tituloSEO: "Cuántas encuestas se necesitan en un municipio"
 keyword: "tamaño de muestra encuesta municipal"
 pilar: "Método a la vista"
 pubDate: 2026-10-06

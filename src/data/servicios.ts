@@ -7,6 +7,9 @@ export interface Servicio {
   keywordObjetivo: string;
   tituloSEO: string;
   metaDescripcion: string;
+  /** imagen destacada: ruta desde public/, PNG o JPG de 1200×630; sin ella se usa la de marca */
+  imagen?: string;
+  imagenAlt?: string;
   /** ~35 palabras, para inicio y listado de servicios */
   resumenListado: string;
   entregablesDestacados: [string, string, string];
@@ -31,7 +34,7 @@ export const servicios: Servicio[] = [
     keywordObjetivo: 'encuesta percepción ciudadana municipio',
     tituloSEO: 'Encuestas de percepción ciudadana para municipios | Yaocalli',
     metaDescripcion:
-      'Diseño, levantamiento y análisis de encuestas de percepción y evaluación de gestión en municipios de Hidalgo, con ficha técnica completa y control de calidad en campo.',
+      'Diseño, levantamiento y análisis de encuestas de percepción y gestión en municipios de Hidalgo, con ficha técnica completa y control de calidad en campo.',
     resumenListado:
       'Diseño, levantamiento y análisis de encuestas de percepción y evaluación de gestión, con ficha técnica completa, control de calidad en campo verificable y bitácora auditable.',
     entregablesDestacados: [

@@ -40,7 +40,8 @@ Todo lo que hace falta del cliente, todo lo que se asumió al construir y todo l
 25. Biblioteca de documentos descargables.
 26. Fichas técnicas en PDF descargables de cada servicio (el documento 02 las pide como "el verdadero objeto de conversión", pero requieren diseño editorial de PDF fuera del alcance de este build de código; se dejó el enlace de descarga como placeholder marcado `TODO` en cada ficha de servicio).
 
-27. **Imagen de Open Graph en SVG, no PNG.** `public/images/marca/yaocalli-og.svg` es un marcador vectorial funcional, pero Facebook y LinkedIn no siempre renderizan bien SVG en las vistas previas de enlace. Antes de lanzar, exportar una versión PNG/JPG de 1200×630 px con el mismo diseño (herramienta de diseño, no de código) y actualizar `ogImage` en `src/layouts/Layout.astro`.
+27. ~~Imagen de Open Graph en SVG, no PNG~~ — **resuelto.** `scripts/build-imagenes-marca.mjs` genera
+    `yaocalli-og.png` (1200×630) y los iconos del sitio a partir de los SVG de marca.
 
 ## Desviaciones del manual de identidad pedidas directamente por el cliente
 

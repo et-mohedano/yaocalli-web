@@ -13,6 +13,7 @@ import HidalgoMap from '../components/ui/HidalgoMap.astro';
 import { servicios } from '../data/servicios';
 import { getCasoBySlug } from '../data/casos';
 import { CIFRAS_CAPACIDAD, USUARIOS_POR_SISTEMA, ENCUESTAS_POR_PROYECTO } from '../data/organizacion';
+import { jsonLdSitio } from '../utils/seo';
 
 const casoDestacado = getCasoBySlug('auditoria-territorial-transporte-movilidad')!;
 
@@ -33,6 +34,7 @@ const metodo = [
 <Layout
   title="Consultoría de datos y encuestas en Hidalgo | Yaocalli"
   description="Encuestas, cartografía electoral, índices de priorización y sistemas de decisión para gobiernos y campañas en Hidalgo. Método auditable, no un número suelto."
+  jsonLd={[jsonLdSitio()]}
 >
   <!-- Encabezado principal -->
   <section id="hero" class="hero-spotlight graticule bg-obsidiana text-cal py-20 sm:py-24 relative overflow-hidden" data-variant="dark">
