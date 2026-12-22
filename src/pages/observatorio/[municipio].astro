@@ -1,0 +1,189 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Hero from '../../components/ui/Hero.astro';
+import Portico from '../../components/ui/Portico.astro';
+import FaqAccordion from '../../components/ui/FaqAccordion.astro';
+import MunicipioSilueta from '../../components/ui/MunicipioSilueta.astro';
+import PerfilesGrid from '../../components/observatorio/PerfilesGrid.astro';
+import ProcesoLinea from '../../components/observatorio/ProcesoLinea.astro';
+import Lamina from '../../components/observatorio/Lamina.astro';
+import { ESTADOS, FUENTES, FUENTES_PROCESO, fechaLarga, municipios, type MunicipioConTerritorio } from '../../data/observatorio';
+import { ORGANIZACION } from '../../data/organizacion';
+import mapa from '../../data/hidalgo-municipios.json';
+import { jsonLdArticulo, jsonLdFaq, jsonLdMigas } from '../../utils/seo';
+
+export function getStaticPaths() {
+  return municipios.map((m) => ({ params: { municipio: m.slug }, props: { m } }));
+}
+
+const { m } = Astro.props as { m: MunicipioConTerritorio };
+const ruta = `/observatorio/${m.slug}/`;
+const nf = new Intl.NumberFormat('es-MX');
+const lista = new Intl.ListFormat('es-MX', { type: 'conjunction' });
+const { censo } = m.territorio;
+
+const titulo = `Quiénes aspiran a la coordinación de Morena en ${m.nombre} rumbo a 2027`;
+const descripcion = `Quiénes aspiran a la coordinación municipal de Morena en ${m.nombre} rumbo a 2027: ${m.perfiles.length} perfiles con trayectoria, fuentes y fecha de corte.`;
+const imagen = `/images/observatorio/${m.slug}-2027.png`;
+const imagenAlt = `Observatorio electoral Hidalgo 2027: ${m.perfiles.length} perfiles en ${m.nombre}`;
+
+const conRegistro = m.perfiles.filter((p) => p.estado === 'registro');
+const agregados = m.perfiles.filter((p) => p.agregado);
+const clavesFuentes = [...new Set([...m.perfiles.flatMap((p) => p.fuentes), ...m.otros.map((o) => o.fuente), ...FUENTES_PROCESO])];
+const otrosMunicipios = municipios.filter((o) => o.slug !== m.slug);
+
+const faqs = [
+  { pregunta: `¿Quiénes aspiran a la coordinación de Morena en ${m.nombre}?`, respuesta: `Al corte del ${fechaLarga(m.corte)} documentamos a ${lista.format(m.perfiles.map((p) => p.nombre))}. La relación no es exhaustiva.` },
+  { pregunta: `¿Quiénes han difundido su solicitud de registro en ${m.nombre}?`, respuesta: conRegistro.length
+      ? `${lista.format(conRegistro.map((p) => p.nombre))}. Una solicitud no equivale a una designación ni a una candidatura.`
+      : 'No localizamos solicitudes de registro difundidas públicamente a la fecha de corte. Los perfiles de esta ficha provienen de aspiraciones reportadas en prensa.' },
+  { pregunta: `¿Ya hay coordinación municipal definida en ${m.nombre}?`, respuesta: 'No localizamos una lista oficial de registros aprobados para Hidalgo. La convocatoria fija el 31 de diciembre de 2026 como fecha límite para publicarla.' },
+];
+---
+
+<Layout
+  title={`Aspirantes de Morena en ${m.nombreCorto}, Hidalgo 2027 | Yaocalli`}
+  description={descripcion}
+  imagen={imagen}
+  imagenAlt={imagenAlt}
+  articulo={{ publicado: m.publicado, modificado: m.actualizado }}
+  jsonLd={[
+    jsonLdArticulo({
+      titulo,
+      descripcion,
+      fechaPublicacion: m.publicado,
+      fechaModificacion: m.actualizado,
+      autor: ORGANIZACION.nombre,
+      ruta,
+      imagen,
+    }),
+    jsonLdMigas([{ nombre: 'Observatorio', ruta: '/observatorio/' }, { nombre: m.nombre, ruta }]),
+    jsonLdFaq(faqs),
+  ]}
+>
+  <Hero class="py-14" containerClass="max-w-6xl mx-auto px-5 sm:px-8" segments={[{ text: titulo }]} titleClass="text-3xl sm:text-4xl max-w-3xl">
+    <p slot="eyebrow" class="font-sans text-sm font-medium mb-3 text-g-400">
+      <a href="/observatorio/" class="text-barro-pale hover:underline">Observatorio</a> / {m.nombre}
+    </p>
+    <div class="mt-6 grid lg:grid-cols-3 gap-10 items-center">
+      <div class="lg:col-span-2">
+        <p class="font-sans text-lg sm:text-xl text-g-300 leading-relaxed">{m.resumen}</p>
+        <p class="mt-6 font-sans text-sm text-g-400">
+          Fecha de corte: <time datetime={m.corte}>{fechaLarga(m.corte)}</time> · Actualizado: <time datetime={m.actualizado}>{fechaLarga(m.actualizado)}</time>
+        </p>
+      </div>
+      <MunicipioSilueta path={m.territorio.path} nombre={m.nombre} class="max-w-56 mx-auto w-full" />
+    </div>
+  </Hero>
+
+  <section class="bg-cal py-14">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana">Perfiles y trayectoria</h2>
+      <p class="mt-2 mb-6 font-sans text-g-700">
+        En orden alfabético por apellido. Una solicitud no equivale a una designación ni a una candidatura.
+      </p>
+      <PerfilesGrid perfiles={m.perfiles} />
+    </div>
+  </section>
+
+  <section class="bg-white py-14 border-y border-g-300">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid lg:grid-cols-3 gap-10">
+      <div class="lg:col-span-2">
+        <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana">Lectura del municipio</h2>
+        <p class="mt-4 text-lg text-g-800 leading-relaxed">{m.lectura}</p>
+        <h3 class="mt-8 font-serif font-bold text-xl text-obsidiana">Otros partidos</h3>
+        {m.otros.length > 0 ? (
+          m.otros.map((o) => (
+            <p class="mt-2 text-g-800 leading-relaxed">
+              {o.texto} <a href={FUENTES[o.fuente].url} target="_blank" rel="noopener" class="underline font-sans text-base">{FUENTES[o.fuente].medio}</a>
+            </p>
+          ))
+        ) : (
+          <p class="mt-2 text-g-800 leading-relaxed">
+            Esta primera versión cubre solo el proceso de Morena. Las aspiraciones públicas de otros partidos se agregarán en esta misma ficha.
+          </p>
+        )}
+      </div>
+      {censo && (
+        <aside class="bg-jade-wash border border-jade-pale rounded-sm p-6 self-start">
+          <h2 class="font-serif font-bold text-xl text-obsidiana">{m.nombre} en datos</h2>
+          <dl class="mt-4 space-y-3 font-sans text-base">
+            {[
+              ['Habitantes', nf.format(censo.pobtot!)],
+              ['Mujeres', `${((censo.pobfem! / censo.pobtot!) * 100).toFixed(1)}%`],
+              ['Población de 15 a 64 años', nf.format(censo.pob15a64!)],
+              ['Escolaridad promedio', `${censo.graproes} años`],
+              ['Viviendas habitadas', nf.format(censo.tvivhab!)],
+            ].map(([dt, dd]) => (
+              <div class="flex justify-between gap-4"><dt class="text-g-700">{dt}</dt><dd class="font-bold text-jade-deep tabular-nums">{dd}</dd></div>
+            ))}
+          </dl>
+          <p class="mt-4 font-sans text-sm text-g-600">{mapa.fuenteCenso}</p>
+        </aside>
+      )}
+    </div>
+  </section>
+
+  <section class="bg-cal py-14">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana mb-8">En qué va el proceso</h2>
+      <ProcesoLinea />
+    </div>
+  </section>
+
+  <section class="bg-white py-14 border-y border-g-300">
+    <div class="max-w-4xl mx-auto px-5 sm:px-8">
+      <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana mb-6">Lámina de {m.nombre}</h2>
+      <Lamina
+        nombre={m.lamina}
+        alt={`Lámina del Observatorio Político-Electoral con los aspirantes a la coordinación municipal de Morena en ${m.nombre}, corte del ${fechaLarga(m.corte)}`}
+        pie={`Lámina publicada en Facebook, con corte del ${fechaLarga(m.corte)}.${agregados.length ? ` Después se agregó a esta página a ${lista.format(agregados.map((p) => p.nombre))}.` : ''}`}
+      />
+    </div>
+  </section>
+
+  <section class="bg-cal py-14">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-12">
+      <div>
+        <h2 class="font-serif font-bold text-2xl text-obsidiana mb-6">Preguntas frecuentes</h2>
+        <FaqAccordion items={faqs} />
+      </div>
+      <div class="font-sans">
+        <h2 class="font-serif font-bold text-2xl text-obsidiana mb-6">Fuentes y criterios</h2>
+        <ul class="space-y-3 text-base">
+          {clavesFuentes.map((clave) => (
+            <li>
+              <a href={FUENTES[clave].url} target="_blank" rel="noopener" class="underline">{FUENTES[clave].titulo}</a>
+              <span class="block text-sm text-g-600">{FUENTES[clave].medio}</span>
+            </li>
+          ))}
+        </ul>
+        <p class="mt-5 text-sm text-g-700">Medios consultados para la lámina: {m.fuentesLamina}.</p>
+        {Object.values(ESTADOS).map((e) => (
+          <p class="mt-2 text-sm text-g-700"><strong class="font-medium">{e.etiqueta}:</strong> {e.significado}</p>
+        ))}
+        <p class="mt-5 text-base text-g-700">
+          Si falta una persona o hay un dato por corregir, <a href="/contacto/" class="underline">escríbanos con el enlace a la fuente</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <nav aria-label="Otras fichas del Observatorio" class="bg-white py-12 border-t border-g-300">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <h2 class="font-serif font-bold text-xl text-obsidiana mb-4">Otros municipios</h2>
+      <ul class="flex flex-wrap gap-3 font-sans">
+        {otrosMunicipios.map((o) => (
+          <li><a href={`/observatorio/${o.slug}/`} class="inline-flex items-center min-h-11 px-4 border border-g-300 rounded-full hover:border-barro">Aspirantes en {o.nombreCorto}</a></li>
+        ))}
+        <li><a href="/observatorio/coordinaciones-municipales-2027/" class="inline-flex items-center min-h-11 px-4 border border-g-300 rounded-full hover:border-barro">Avance nacional</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <Portico
+    titulo={`Conozca qué piensa la gente en ${m.nombreCorto}`}
+    texto="Medimos conocimiento, imagen y prioridades con encuestas municipales de método auditable."
+    cta={{ etiqueta: 'Solicitar propuesta', href: '/contacto/' }}
+  />
+</Layout>

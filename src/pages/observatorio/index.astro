@@ -1,0 +1,114 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Hero from '../../components/ui/Hero.astro';
+import Portico from '../../components/ui/Portico.astro';
+import FaqAccordion from '../../components/ui/FaqAccordion.astro';
+import MapaHuasteca from '../../components/observatorio/MapaHuasteca.astro';
+import ProcesoLinea from '../../components/observatorio/ProcesoLinea.astro';
+import { ESTADOS, TOTAL_PERFILES, coordinaciones, fechaLarga, municipios } from '../../data/observatorio';
+import { jsonLdFaq, jsonLdMigas } from '../../utils/seo';
+
+const ultimaActualizacion = municipios.map((m) => m.actualizado).sort().at(-1)!;
+
+const criterios = [
+  { titulo: 'Fuente pública', texto: 'Cada perfil parte de notas de prensa o de publicaciones abiertas de la propia persona. Cuando localizamos la nota original, la enlazamos.' },
+  { titulo: 'Orden alfabético', texto: 'Las personas aparecen por apellido. El orden no indica ventaja ni preferencia.' },
+  { titulo: 'Etiquetas descriptivas', texto: 'Clasificamos la actividad profesional o el cargo. No calificamos a las personas ni pronosticamos resultados.' },
+  { titulo: 'Fecha de corte', texto: 'Cada ficha dice hasta qué día llega la información y cuándo se actualizó.' },
+];
+
+const faqs = [
+  { pregunta: '¿Una coordinación municipal es una candidatura?', respuesta: 'No. Es un encargo de organización interna de Morena. La convocatoria aclara que el registro no garantiza una postulación para 2027.' },
+  { pregunta: '¿Por qué el Observatorio empieza con Morena?', respuesta: 'Porque su convocatoria para Hidalgo ya abrió y cerró registros, así que hay solicitudes públicas que documentar. Las aspiraciones de otros partidos se suman a la misma ficha del municipio conforme se hacen públicas, como ya ocurre en Huejutla.' },
+  { pregunta: '¿Cómo se corrige un dato o se agrega a una persona?', respuesta: 'Escríbanos desde la página de contacto con el enlace a la fuente. Revisamos el dato y anotamos la nueva fecha de actualización en la ficha.' },
+];
+---
+
+<Layout
+  title="Observatorio electoral Hidalgo 2027 | Yaocalli"
+  description="Quiénes aspiran a las coordinaciones municipales rumbo a 2027 en Hidalgo: fichas por municipio con trayectoria, fuentes enlazadas y fecha de corte."
+  jsonLd={[jsonLdMigas([{ nombre: 'Observatorio', ruta: '/observatorio/' }]), jsonLdFaq(faqs)]}
+>
+  <Hero class="py-14 sm:py-20" containerClass="max-w-6xl mx-auto px-5 sm:px-8" segments={[{ text: 'Observatorio electoral Hidalgo 2027' }]} titleClass="text-4xl sm:text-5xl max-w-3xl">
+    <div class="mt-6 grid lg:grid-cols-2 gap-10 items-start">
+      <div>
+        <p class="font-sans text-lg sm:text-xl text-g-400 leading-relaxed">
+          Conozca quién aspira a coordinar su municipio, de dónde viene cada perfil y qué fuente lo respalda.
+          Empezamos con cinco municipios de la Huasteca.
+        </p>
+        <dl class="mt-8 grid grid-cols-3 gap-4 font-sans">
+          <div class="flex flex-col-reverse justify-end"><dt class="text-sm text-g-400">municipios con ficha</dt><dd class="font-bold text-4xl text-barro-pale">{municipios.length}</dd></div>
+          <div class="flex flex-col-reverse justify-end"><dt class="text-sm text-g-400">perfiles documentados</dt><dd class="font-bold text-4xl text-barro-pale">{TOTAL_PERFILES}</dd></div>
+          <div class="flex flex-col-reverse justify-end"><dt class="text-sm text-g-400">entidades en la tabla nacional</dt><dd class="font-bold text-4xl text-barro-pale">{coordinaciones.entidades.length}</dd></div>
+        </dl>
+        <p class="mt-6 font-sans text-sm text-g-400">Actualizado el {fechaLarga(ultimaActualizacion)}</p>
+      </div>
+      <MapaHuasteca />
+    </div>
+  </Hero>
+
+  <section class="bg-cal py-14">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana mb-8">Fichas por municipio</h2>
+      <ul class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        {municipios.map((m) => (
+          <li>
+            <a href={`/observatorio/${m.slug}/`} class="flex flex-col h-full bg-white border border-g-300 rounded-sm p-6 hover:border-barro hover:shadow-lg transition-[border-color,box-shadow]">
+              <h3 class="font-serif font-bold text-2xl text-obsidiana">{m.nombre}</h3>
+              <p class="mt-1 font-sans text-sm text-g-600">{m.perfiles.length} perfiles · Corte: {fechaLarga(m.corte)}</p>
+              <p class="mt-3 font-sans text-base text-g-700 leading-relaxed">{m.perfiles.map((p) => p.nombre).join(', ')}.</p>
+              <span class="mt-auto pt-4 font-sans text-sm font-medium text-barro-deep">Ver la ficha de {m.nombreCorto}</span>
+            </a>
+          </li>
+        ))}
+        <li>
+          <a href="/observatorio/coordinaciones-municipales-2027/" class="flex flex-col h-full bg-jade-deep text-cal border border-jade-deep rounded-sm p-6 hover:shadow-lg transition-shadow">
+            <h3 class="font-serif font-bold text-2xl">Avance nacional</h3>
+            <p class="mt-1 font-sans text-sm text-jade-wash">Corte: {fechaLarga(coordinaciones.corte)}</p>
+            <p class="mt-3 font-sans text-base leading-relaxed">
+              {coordinaciones.totalRegistros} registros aprobados en {coordinaciones.entidades.length} entidades, con tabla para buscar y ordenar.
+            </p>
+            <span class="mt-auto pt-4 font-sans text-sm font-medium">Ver la tabla por entidad</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="bg-white py-14 border-y border-g-300">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana">En qué va el proceso</h2>
+      <p class="mt-2 mb-8 font-sans text-g-700">
+        Fechas de la convocatoria de Morena para Hidalgo.{' '}
+        <a href="/publicaciones/que-es-una-coordinacion-municipal-de-morena/" class="underline text-barro-deep">Qué es una coordinación municipal</a>
+      </p>
+      <ProcesoLinea />
+    </div>
+  </section>
+
+  <section class="bg-cal py-14">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-12">
+      <div>
+        <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana mb-6">Criterios del Observatorio</h2>
+        <dl class="space-y-5 font-sans">
+          {criterios.map((c) => (
+            <div><dt class="font-medium text-obsidiana">{c.titulo}</dt><dd class="text-g-700 leading-relaxed">{c.texto}</dd></div>
+          ))}
+          {Object.values(ESTADOS).map((e) => (
+            <div><dt class="font-medium text-obsidiana">Etiqueta "{e.etiqueta}"</dt><dd class="text-g-700 leading-relaxed">{e.significado}</dd></div>
+          ))}
+        </dl>
+      </div>
+      <div>
+        <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana mb-6">Preguntas frecuentes</h2>
+        <FaqAccordion items={faqs} />
+      </div>
+    </div>
+  </section>
+
+  <Portico
+    titulo="Mida cómo está su municipio antes de decidir"
+    texto="Diseñamos encuestas municipales con ficha técnica completa y margen de error declarado."
+    cta={{ etiqueta: 'Ver el servicio de encuestas', href: '/servicios/encuestas-y-opinion-publica/' }}
+  />
+</Layout>

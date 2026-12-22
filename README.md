@@ -53,6 +53,16 @@ src/
 
 Los seis servicios son fijos (documento 02, mapa del sitio) — no se agregan ni quitan sin cambiar la arquitectura. Para editar uno, modifica su objeto en `src/data/servicios.ts`: cada campo (`queEntrega`, `comoSeHace`, `fichaRigor`, `faqs`, etc.) alimenta una sección distinta de `src/pages/servicios/[slug].astro`. La página se regenera sola en el siguiente build.
 
+## Cómo actualizar el Observatorio
+
+Las fichas viven en `src/data/observatorio/municipios.json` y la tabla nacional en `coordinaciones.json`. Las páginas de `/observatorio/`, el mapa, el sitemap y las preguntas frecuentes se generan de ahí.
+
+1. Para un municipio nuevo, copia una ficha existente. `nombre` debe coincidir con `src/data/hidalgo-municipios.json`. Guarda la lámina en `src/assets/observatorio/<lamina>.jpg`.
+2. Escribe los perfiles en orden alfabético por apellido, con etiquetas descriptivas (actividad o cargo). Usa `registro` solo si hay una solicitud difundida, y `aspiracion` en los demás casos.
+3. Agrega cada nota de prensa a `FUENTES` en `src/data/observatorio.ts` y pon su clave en el perfil. El build falla si una clave no existe.
+4. Cambia `corte` y `actualizado` en cada edición. Conserva `slug` y `publicado`.
+5. Corre `node scripts/build-imagenes-observatorio.mjs` para regenerar las imágenes de compartir.
+
 ## Cómo agregar un caso de estudio
 
 1. Añade un objeto a `src/data/casos.ts` siguiendo la interfaz `Caso`.

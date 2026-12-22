@@ -11,7 +11,7 @@ const rutaActual = Astro.url.pathname;
       <Logo />
     </a>
 
-    <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-7 font-sans text-[17px]">
+    <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-4 xl:gap-7 font-sans text-base xl:text-[17px] whitespace-nowrap">
       {NAV_PRINCIPAL.map((item) => {
         const activo = rutaActual === item.href || rutaActual.startsWith(item.href);
         return (
@@ -28,7 +28,7 @@ const rutaActual = Astro.url.pathname;
 
     <a
       href="/contacto/"
-      class="hidden sm:inline-flex items-center gap-2 font-sans font-medium text-sm px-4 py-2.5 rounded-sm bg-barro text-cal hover:bg-barro-deep transition-colors min-h-11"
+      class="hidden sm:inline-flex items-center gap-2 whitespace-nowrap font-sans font-medium text-sm px-4 py-2.5 rounded-sm bg-barro text-cal hover:bg-barro-deep transition-colors min-h-11"
     >
       Solicitar propuesta
     </a>

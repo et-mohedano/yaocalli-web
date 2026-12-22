@@ -1,0 +1,59 @@
+---
+import { ESTADOS, FUENTES, type Perfil } from '../../data/observatorio';
+
+interface Props {
+  perfil: Perfil;
+}
+const { perfil } = Astro.props;
+const iniciales = perfil.nombre
+  .split(' ')
+  .filter((_, i, partes) => i === 0 || i === Math.max(1, partes.length - 2))
+  .map((p) => p[0])
+  .join('');
+const esRegistro = perfil.estado === 'registro';
+---
+
+<li
+  class="perfil flex flex-col bg-white border border-g-300 rounded-sm p-6 transition-[border-color,box-shadow,translate] duration-200 hover:border-barro hover:shadow-lg hover:-translate-y-1"
+  data-trayectoria={perfil.trayectoria}
+>
+  <div class="flex items-center gap-4">
+    <span class="shrink-0 w-14 h-14 rounded-full bg-jade-deep text-cal font-serif font-bold text-xl flex items-center justify-center" aria-hidden="true">
+      {iniciales}
+    </span>
+    <div>
+      <h3 class="font-serif font-bold text-xl text-obsidiana leading-tight">{perfil.nombre}</h3>
+      <p class="font-sans text-sm text-barro-deep font-medium mt-0.5">{perfil.trayectoria}</p>
+    </div>
+  </div>
+
+  <p class="mt-4 font-sans text-[17px] text-g-700 leading-relaxed">{perfil.texto}</p>
+
+  <div class="mt-auto pt-5 font-sans text-sm">
+    <p class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      <span class:list={['inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 font-medium', esRegistro ? 'bg-jade-wash text-jade-deep' : 'bg-barro-wash text-barro-deep']}>
+        <span class:list={['w-2 h-2 rounded-full border', esRegistro ? 'bg-jade border-jade' : 'border-barro']} aria-hidden="true"></span>
+        {ESTADOS[perfil.estado].etiqueta}
+      </span>
+      {perfil.agregado && <span class="text-g-600">Agregado en la versión web</span>}
+    </p>
+    {perfil.fecha && <p class="mt-2 text-g-600">{perfil.fecha}</p>}
+    <p class="mt-2 text-g-600">
+      {perfil.fuentes.length > 0 ? (
+        <>
+          Fuente:{' '}
+          {perfil.fuentes.map((clave, i) => (
+            <>
+              {i > 0 && ', '}
+              <a href={FUENTES[clave].url} target="_blank" rel="noopener" class="underline text-barro-deep" title={FUENTES[clave].titulo}>
+                {FUENTES[clave].medio.split(',')[0]}
+              </a>
+            </>
+          ))}
+        </>
+      ) : (
+        'Fuente: recopilación de Yaocalli en prensa local'
+      )}
+    </p>
+  </div>
+</li>

@@ -70,14 +70,14 @@ export function jsonLdServicio(serviceType: string, description: string) {
   };
 }
 
-/** JSON-LD de nota metodológica — bloque 3, "en cada publicación". */
+/** JSON-LD de artículo: publicaciones y fichas del Observatorio. `ruta` es la ruta de la página, con diagonales. */
 export function jsonLdArticulo(opts: {
   titulo: string;
   descripcion: string;
   fechaPublicacion: string;
   fechaModificacion: string;
   autor: string;
-  slug: string;
+  ruta: string;
   imagen?: string;
 }) {
   return {
@@ -94,7 +94,32 @@ export function jsonLdArticulo(opts: {
       name: ORGANIZACION.nombre,
       logo: { '@type': 'ImageObject', url: LOGO },
     },
-    mainEntityOfPage: `${SITIO}/publicaciones/${opts.slug}/`,
+    mainEntityOfPage: `${SITIO}${opts.ruta}`,
+  };
+}
+
+/** JSON-LD de conjunto de datos, en páginas con una tabla propia. */
+export function jsonLdConjuntoDatos(opts: {
+  nombre: string;
+  descripcion: string;
+  ruta: string;
+  corte: string;
+  modificado: string;
+  variables: string[];
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: opts.nombre,
+    description: opts.descripcion,
+    url: `${SITIO}${opts.ruta}`,
+    creator: { '@type': 'Organization', name: ORGANIZACION.nombre, url: `${SITIO}/` },
+    dateModified: opts.modificado,
+    temporalCoverage: opts.corte,
+    spatialCoverage: ORGANIZACION.pais,
+    variableMeasured: opts.variables,
+    inLanguage: 'es-MX',
+    isAccessibleForFree: true,
   };
 }
 

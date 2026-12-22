@@ -1,0 +1,30 @@
+{
+  "corte": "2026-12-21",
+  "publicado": "2026-12-22",
+  "actualizado": "2026-12-22",
+  "entidades": [
+    { "nombre": "Aguascalientes", "registros": 7, "universo": 11, "patron": "Trayectoria política", "detalle": "Regidores, exlegisladores y excandidatos." },
+    { "nombre": "Baja California", "registros": 7, "universo": 7, "patron": "Mayoría femenina", "detalle": "6 mujeres y 1 hombre.", "mujeres": 6, "hombres": 1 },
+    { "nombre": "Campeche", "registros": 13, "universo": 13, "patron": "Cobertura completa", "detalle": "El registro de Hecelchakán completa la lista." },
+    { "nombre": "Chiapas", "registros": 91, "universo": 124, "patron": "Mayoría femenina", "detalle": "57 mujeres y 34 hombres. El nuevo bloque incluye Tuxtla Gutiérrez y Tapachula.", "mujeres": 57, "hombres": 34 },
+    { "nombre": "Chihuahua", "registros": 36, "universo": 67, "patron": "Mayoría femenina", "detalle": "19 mujeres y 17 hombres en la lista del 21 de diciembre.", "mujeres": 19, "hombres": 17 },
+    { "nombre": "Ciudad de México", "registros": 8, "universo": 16, "patron": "Continuidad municipal", "detalle": "7 alcaldes en funciones y una diputada federal." },
+    { "nombre": "Coahuila", "registros": 28, "universo": 38, "patron": "Paridad", "detalle": "14 mujeres y 14 hombres en la lista corregida.", "mujeres": 14, "hombres": 14 },
+    { "nombre": "Colima", "registros": 6, "universo": 10, "patron": "Experiencia pública", "detalle": "Perfiles con cargos públicos actuales o recientes." },
+    { "nombre": "Estado de México", "registros": 5, "universo": 125, "patron": "Continuidad metropolitana", "detalle": "5 presidentes municipales en funciones." },
+    { "nombre": "Guanajuato", "registros": 28, "universo": 46, "patron": "Publicación escalonada", "detalle": "12 registros previos y 16 nuevos (9 mujeres y 7 hombres)." },
+    { "nombre": "Guerrero", "registros": 43, "universo": 85, "patron": "Ampliación territorial", "detalle": "6 registros previos y 37 del 20 de diciembre." },
+    { "nombre": "Jalisco", "registros": 93, "universo": 125, "patron": "Publicación escalonada", "detalle": "50 previos y 43 del bloque corregido. La fe de erratas del 21 de diciembre dejó cuatro municipios sin designación y cambió la titular de Jamay." },
+    { "nombre": "Morelos", "registros": 27, "universo": 36, "patron": "Mayoría femenina", "detalle": "18 mujeres y 9 hombres.", "mujeres": 18, "hombres": 9 },
+    { "nombre": "Nayarit", "registros": 1, "universo": 20, "patron": "Continuidad municipal", "detalle": "Alcalde de Bahía de Banderas." },
+    { "nombre": "Nuevo León", "registros": 3, "universo": 51, "patron": "Continuidad municipal", "detalle": "2 alcaldes y un secretario con licencia." },
+    { "nombre": "Oaxaca", "registros": 9, "universo": 152, "patron": "Diversidad de perfiles", "detalle": "4 mujeres, 4 hombres y una persona muxe. El avance se calcula sobre los 152 municipios que eligen por partidos políticos.", "mujeres": 4, "hombres": 4, "otras": 1 },
+    { "nombre": "Querétaro", "registros": 14, "universo": 18, "patron": "Trayectoria política", "detalle": "Experiencia electoral, académica y legislativa." },
+    { "nombre": "Quintana Roo", "registros": 8, "universo": 11, "patron": "Funcionarios y aliados", "detalle": "Exsecretarios, regidores y perfiles aliados." },
+    { "nombre": "Sinaloa", "registros": 18, "universo": 20, "patron": "Publicación escalonada", "detalle": "12 previos y 6 del 21 de diciembre." },
+    { "nombre": "Sonora", "registros": 13, "universo": 72, "patron": "Alcaldes y legisladores", "detalle": "12 registros recientes más Hermosillo." },
+    { "nombre": "Tabasco", "registros": 17, "universo": 17, "patron": "Cobertura completa", "detalle": "10 mujeres y 7 hombres.", "mujeres": 10, "hombres": 7 },
+    { "nombre": "Tlaxcala", "registros": 12, "universo": 60, "patron": "Mayoría femenina", "detalle": "9 mujeres y 3 hombres.", "mujeres": 9, "hombres": 3 },
+    { "nombre": "Yucatán", "registros": 106, "universo": 106, "patron": "Cobertura completa", "detalle": "55 mujeres y 51 hombres.", "mujeres": 55, "hombres": 51 }
+  ]
+}

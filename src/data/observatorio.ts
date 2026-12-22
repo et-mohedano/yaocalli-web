@@ -1,0 +1,192 @@
+// Observatorio Político-Electoral, Hidalgo 2027. Los datos viven en JSON porque también los leen
+// astro.config.mjs (lastmod del sitemap) y scripts/build-imagenes-observatorio.mjs.
+// Cómo agregar o actualizar un municipio: ver README.md.
+import datosMunicipios from './observatorio/municipios.json';
+import datosCoordinaciones from './observatorio/coordinaciones.json';
+import mapa from './hidalgo-municipios.json';
+
+/** `registro`: la persona o la prensa difundió su solicitud. `aspiracion`: se reporta el interés, sin solicitud difundida. */
+export type EstadoPerfil = 'registro' | 'aspiracion';
+
+export interface Perfil {
+  nombre: string;
+  /** Clasificación descriptiva de la actividad. Nunca un juicio sobre la persona. */
+  trayectoria: string;
+  texto: string;
+  estado: EstadoPerfil;
+  fecha?: string;
+  /** Claves de FUENTES. Vacío: el dato viene de la lámina y falta enlazar la nota original. */
+  fuentes: string[];
+  /** true si no aparece en la lámina y se sumó en la versión web. */
+  agregado?: boolean;
+}
+
+export interface MunicipioObservatorio {
+  slug: string;
+  nombre: string;
+  nombreCorto: string;
+  corte: string;
+  publicado: string;
+  actualizado: string;
+  /** Nombre de archivo en src/assets/observatorio/, sin extensión. */
+  lamina: string;
+  resumen: string;
+  lectura: string;
+  /** En orden alfabético por apellido. */
+  perfiles: Perfil[];
+  /** Aspiraciones reportadas en otros partidos. */
+  otros: { texto: string; fuente: string }[];
+  fuentesLamina: string;
+}
+
+export interface EntidadCoordinaciones {
+  nombre: string;
+  registros: number;
+  universo: number;
+  patron: string;
+  detalle: string;
+  mujeres?: number;
+  hombres?: number;
+  otras?: number;
+}
+
+export const FUENTES: Record<string, { medio: string; titulo: string; url: string }> = {
+  'zunoticia-mandujano': {
+    medio: 'Zunoticia, 17 de octubre de 2026',
+    titulo: 'Toño Mandujano se registra para coordinador y toma delantera en redes',
+    url: 'https://www.zunoticia.com/noticias-de-hidalgo/2026/10/17/tono-mandujano-se-registra-para-coordinador-y-toma-delantera-en-redes/',
+  },
+  'zunoticia-moguel': {
+    medio: 'Zunoticia, 22 de octubre de 2026',
+    titulo: 'Gabi Moguel se registra para la coordinación municipal de Morena',
+    url: 'https://www.zunoticia.com/noticias-de-hidalgo/2026/10/22/gabi-moguel-se-registra-para-la-coordinacion-municipal-de-morena/',
+  },
+  'jornada-moguel': {
+    medio: 'La Jornada Hidalgo, 22 de octubre de 2026',
+    titulo: 'Gaby Moguel anuncia su registro en Morena Huejutla',
+    url: 'https://lajornadahidalgo.com/gaby-moguel-registro-coordinacion-municipal-morena-huejutla/',
+  },
+  'criterio-quien': {
+    medio: 'Criterio Hidalgo, 19 de noviembre de 2026',
+    titulo: '¿Quién es quién entre los aspirantes de Morena para las elecciones de 2027?',
+    url: 'https://criteriohidalgo.com/noticias/hidalgo/quien-es-quien-entre-los-aspirantes-de-morena-para-las-elecciones-de-2027',
+  },
+  'milenio-promedio': {
+    medio: 'Milenio, 4 de noviembre de 2026',
+    titulo: 'Coordinaciones Municipales de Morena tienen 4 aspirantes en promedio',
+    url: 'https://www.milenio.com/politica/coordinaciones-municipales-morena-4-aspirantes-promedio',
+  },
+  'universal-badillo': {
+    medio: 'El Universal Hidalgo, 17 de diciembre de 2026',
+    titulo: 'Raúl Badillo buscará nuevamente la alcaldía de Huejutla en 2027',
+    url: 'https://www.eluniversalhidalgo.com.mx/municipios/raul-badillo-buscara-nuevamente-la-alcaldia-de-huejutla-en-2027/',
+  },
+  'zunoticia-benito': {
+    medio: 'Zunoticia, 13 de octubre de 2026',
+    titulo: 'No basta levantar la mano, hay que conocer el territorio: Benito Ángeles',
+    url: 'https://www.zunoticia.com/noticias-de-hidalgo/2026/10/13/no-basta-levantar-la-mano-hay-que-conocer-el-territorio-benito-angeles/',
+  },
+  'zunoticia-huazalingo': {
+    medio: 'Zunoticia, 30 de octubre de 2026',
+    titulo: 'Delegado de Huazalingo se registró por Morena a la Coordinación Municipal',
+    url: 'https://www.zunoticia.com/noticias-de-hidalgo/2026/10/30/delegado-de-huazalingo-se-registro-por-morena-a-la-coordinacion-municipal/',
+  },
+  'silla-huazalingo': {
+    medio: 'La Silla Rota Hidalgo, columna El Centinela, 12 de noviembre de 2026',
+    titulo: 'Alcaldesa quiere reelección',
+    url: 'https://lasillarota.com/hidalgo/el-centinela/2026/11/12/el-centinela-537237.html',
+  },
+  'zunoticia-xochiatipan': {
+    medio: 'Zunoticia, 6 de octubre de 2026',
+    titulo: 'Morenistas en Xochiatipan organizan trabajo político para el 2027',
+    url: 'https://www.zunoticia.com/noticias-de-hidalgo/2026/10/06/morenistas-en-xochiatipan-organizan-trabajo-politico-para-el-2027/',
+  },
+  'jornada-xochiatipan': {
+    medio: 'La Jornada Hidalgo, 18 de octubre de 2026',
+    titulo: 'Exalcalde panista busca candidatura de Morena en Xochiatipan',
+    url: 'https://lajornadahidalgo.com/exalcalde-panista-busca-candidatura-de-morena-en-xochiatipan/',
+  },
+  'universal-xochiatipan': {
+    medio: 'El Universal Hidalgo, 8 de diciembre de 2026',
+    titulo: 'Regidores de Morena denuncian a exalcalde de Xochiatipan ante dirigencia nacional',
+    url: 'https://www.eluniversalhidalgo.com.mx/municipios/regidores-de-morena-denuncian-a-exalcalde-de-xochiatipan-ante-dirigencia-nacional/',
+  },
+  convocatoria: {
+    medio: 'Morena, 6 de octubre de 2026',
+    titulo: 'Convocatoria para las coordinaciones municipales en Hidalgo (PDF)',
+    url: 'https://cdn.morena.app/cdn/websites_docs/33/f53aaab7-8b30-42b4-bdd4-b620e4fb099e.pdf',
+  },
+  'criterio-convocatoria': {
+    medio: 'Criterio Hidalgo, 9 de octubre de 2026',
+    titulo: 'Morena abre registro para Coordinaciones Municipales; Hidalgo entra en el proceso',
+    url: 'https://criteriohidalgo.com/noticias/morena-abre-registro-para-coordinaciones-municipales-hidalgo-entra-en-el-proceso',
+  },
+  'vanguardia-convocatoria': {
+    medio: 'Vanguardia, 8 de octubre de 2026',
+    titulo: 'Morena abre registro para coordinaciones municipales en 30 entidades',
+    url: 'https://vanguardia.com.mx/noticias/mexico/morena-abre-registro-para-coordinaciones-municipales-en-30-entidades-MH24015449',
+  },
+  'silla-desmiente': {
+    medio: 'La Silla Rota Hidalgo, 21 de diciembre de 2026',
+    titulo: 'Morena Hidalgo desmiente listas de coordinadores municipales en redes',
+    url: 'https://lasillarota.com/hidalgo/estado/2026/12/21/morena-hidalgo-desmiente-listas-de-coordinadores-municipales-en-redes-542627.html',
+  },
+};
+
+/** Respaldan el calendario del proceso, común a todos los municipios. */
+export const FUENTES_PROCESO = ['convocatoria', 'criterio-convocatoria', 'vanguardia-convocatoria', 'silla-desmiente'];
+
+export const ESTADOS: Record<EstadoPerfil, { etiqueta: string; significado: string }> = {
+  registro: {
+    etiqueta: 'Solicitud difundida',
+    significado: 'La persona o la prensa hizo pública su solicitud de registro. Falta que el partido la apruebe.',
+  },
+  aspiracion: {
+    etiqueta: 'Aspiración reportada',
+    significado: 'Se reporta su interés en la coordinación, y no localizamos una solicitud de registro difundida.',
+  },
+};
+
+export const PROCESO: { fecha: string; titulo: string; texto: string; hecho: boolean }[] = [
+  { fecha: '6 de octubre de 2026', titulo: 'Convocatoria', texto: 'El Comité Ejecutivo Nacional de Morena aprueba la convocatoria para Hidalgo.', hecho: true },
+  { fecha: '8 al 18 de octubre', titulo: 'Registro en línea', texto: 'Cada persona puede solicitar una sola coordinación municipal.', hecho: true },
+  { fecha: '21 de diciembre', titulo: 'Sin lista oficial en Hidalgo', texto: 'La dirigencia estatal pide desestimar las listas que circulan en redes.', hecho: true },
+  { fecha: '31 de diciembre', titulo: 'Fecha límite', texto: 'Plazo para que Morena publique los registros aprobados en morena.org.', hecho: false },
+];
+
+const comparar = new Intl.Collator('es-MX').compare;
+
+export const municipios = (datosMunicipios as MunicipioObservatorio[])
+  .map((m) => {
+    const territorio = mapa.municipios.find((t) => t.nombre === m.nombre);
+    if (!territorio) throw new Error(`Observatorio: "${m.nombre}" no existe en hidalgo-municipios.json`);
+    for (const clave of [...m.perfiles.flatMap((p) => p.fuentes), ...m.otros.map((o) => o.fuente)]) {
+      if (!FUENTES[clave]) throw new Error(`Observatorio: falta la fuente "${clave}" (${m.nombre})`);
+    }
+    return { ...m, territorio };
+  })
+  .sort((a, b) => comparar(a.nombre, b.nombre));
+
+export type MunicipioConTerritorio = (typeof municipios)[number];
+
+export const TOTAL_PERFILES = municipios.reduce((n, m) => n + m.perfiles.length, 0);
+
+export const coordinaciones = {
+  ...datosCoordinaciones,
+  entidades: datosCoordinaciones.entidades as EntidadCoordinaciones[],
+  totalRegistros: datosCoordinaciones.entidades.reduce((n, e) => n + e.registros, 0),
+  totalUniverso: datosCoordinaciones.entidades.reduce((n, e) => n + e.universo, 0),
+};
+
+/** "20 de diciembre de 2026". Las fechas son días sin hora, así que se leen en UTC. */
+export function fechaLarga(iso: string) {
+  return new Date(iso).toLocaleDateString('es-MX', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+}
+
+const LAMINAS = import.meta.glob<{ default: ImageMetadata }>('../assets/observatorio/*.jpg', { eager: true });
+
+export function getLamina(nombre: string): ImageMetadata {
+  const modulo = LAMINAS[`../assets/observatorio/${nombre}.jpg`];
+  if (!modulo) throw new Error(`Observatorio: falta la lámina ${nombre}.jpg`);
+  return modulo.default;
+}

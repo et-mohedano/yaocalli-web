@@ -105,6 +105,23 @@ del manual de identidad (`1_Manual_de_Identidad_Yaocalli.html`):
     dashboard de percepción para Mineral de la Reforma. Si el cliente da ese contexto, se puede convertir en un
     quinto caso.
 
+## Observatorio Hidalgo 2027 (validar antes de publicar)
+
+37. **Cambio de criterio editorial.** Los documentos 02 y 03 piden un sitio sin nombres de candidatos ni opinión sobre partidos. El cliente
+    pidió publicar las láminas del Observatorio, así que `/observatorio/` es la excepción, con criterios visibles y etiquetas descriptivas.
+38. **Perfiles sin nota enlazada.** Los que tienen `"fuentes": []` en `municipios.json` solo se apoyan en la lámina. El equipo debe pasar el
+    enlace original de cada uno. Son 6 en Tlanchinol, 6 en Huazalingo, 3 en Yahualica y 1 en Xochiatipan.
+39. **Fechas de Tlanchinol.** La lámina reporta registros en noviembre y diciembre, y el registro municipal cerró el 18 de octubre. Del 18 al
+    21 de noviembre hubo otro registro, el distrital local. Confirmar a cuál corresponden Mariana Bautista, Alejandro Agustín y José Luis Medina.
+40. **Gobierno de Tlanchinol.** La lámina dice que gobierna el PAN, y Wikipedia parece indicar Nueva Alianza. El dato se omitió en el HTML.
+41. **Lámina de Huazalingo.** Incluye señalamientos por presuntos cobros y parentescos. El texto HTML los omite, pero la imagen los muestra.
+    Conviene una versión corregida o revisión legal. La web agrega a Honorato Pineda Olivo, que no está en la lámina (Zunoticia, 30 de octubre).
+42. **Fotografías de las láminas.** Provienen de prensa y redes. Confirmar permiso de uso en el sitio.
+43. **Nombre por confirmar en Xochiatipan.** El Universal escribe "Virginio Hernández Bautista" y "Virginio Ramírez Bautista" en la misma nota.
+44. **Otros partidos.** Solo Huejutla tiene una aspiración fuera de Morena. Falta la cobertura del resto.
+45. **Actualización.** Morena debe publicar los registros aprobados a más tardar el 31 de diciembre de 2026. Ese día cambian las fichas, la línea
+    de proceso y las preguntas frecuentes. Falta asignar responsable.
+
 ## Notas técnicas de la construcción
 
 - El prompt maestro pedía `tailwind.config.mjs`; la versión instalada es **Tailwind CSS v4**, que usa configuración en CSS (`@theme` dentro de `src/styles/global.css`) en vez de archivo de configuración JS. Se optó por la vía moderna recomendada por Astro/Tailwind en 2026 en vez de forzar el `tailwind.config.mjs` v3, que quedaría obsoleto. Todos los tokens del manual de identidad están ahí, sin inventar ninguno.

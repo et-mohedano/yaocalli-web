@@ -1,0 +1,140 @@
+---
+// Tabla por entidad. Se puede buscar y ordenar con JavaScript, y sin él se lee completa.
+import type { EntidadCoordinaciones } from '../../data/observatorio';
+
+interface Props {
+  entidades: EntidadCoordinaciones[];
+}
+const { entidades } = Astro.props;
+const columnas = [
+  { clave: 'nombre', etiqueta: 'Entidad', clase: '' },
+  { clave: 'registros', etiqueta: 'Registros', clase: 'text-right' },
+  { clave: 'universo', etiqueta: 'Municipios', clase: 'text-right' },
+  { clave: 'avance', etiqueta: 'Avance', clase: 'min-w-52' },
+];
+---
+
+<div data-tabla>
+  <div class="mb-4" data-control hidden>
+    <label class="font-sans text-sm font-medium text-g-700">
+      Buscar entidad o patrón
+      <input type="search" class="block mt-1 w-full max-w-sm min-h-11 px-3 bg-white border border-g-400 rounded-sm text-base text-obsidiana" placeholder="Por ejemplo, Jalisco" />
+    </label>
+    <p class="mt-2 font-sans text-sm text-g-600" role="status"></p>
+  </div>
+  <div class="overflow-x-auto border border-g-300 rounded-sm bg-white" tabindex="0" role="region" aria-label="Tabla de registros por entidad">
+    <table class="w-full text-base text-left border-collapse">
+      <caption class="sr-only">Registros aprobados por Morena para coordinaciones municipales, por entidad</caption>
+      <thead class="bg-jade-deep text-cal">
+        <tr>
+          {columnas.map((c) => (
+            <th scope="col" class:list={['p-3 font-medium', c.clase]} data-clave={c.clave}>{c.etiqueta}</th>
+          ))}
+          <th scope="col" class="p-3 font-medium">Patrón y detalle</th>
+        </tr>
+      </thead>
+      <tbody>
+        {entidades.map((e) => {
+          const avance = (e.registros / e.universo) * 100;
+          return (
+            <tr class="border-t border-g-200 hover:bg-g-100" data-nombre={e.nombre} data-registros={e.registros} data-universo={e.universo} data-avance={avance}>
+              <th scope="row" class="p-3 font-medium text-obsidiana whitespace-nowrap">{e.nombre}</th>
+              <td class="p-3 text-right">{e.registros}</td>
+              <td class="p-3 text-right">{e.universo}</td>
+              <td class="p-3">
+                <div class="flex items-center gap-3">
+                  <div class="h-3 flex-1 bg-g-200 rounded-full overflow-hidden" aria-hidden="true">
+                    <div class="barra h-full bg-barro rounded-full" style={`width:${avance}%`}></div>
+                  </div>
+                  <span class="w-14 text-right font-medium">{avance.toFixed(1)}%</span>
+                </div>
+              </td>
+              <td class="p-3 min-w-72"><strong class="font-medium text-obsidiana">{e.patron}.</strong> <span class="text-g-700">{e.detalle}</span></td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<style>
+  .barra {
+    transform-origin: left;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      .barra {
+        animation: crecer linear both;
+        animation-timeline: view();
+        animation-range: entry 0% entry 100%;
+      }
+    }
+  }
+  @media print {
+    .barra {
+      animation: none;
+    }
+  }
+  @keyframes crecer {
+    from {
+      transform: scaleX(0);
+    }
+  }
+</style>
+
+<script>
+  const sinAcentos = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+  document.querySelectorAll<HTMLElement>('[data-tabla]').forEach((raiz) => {
+    const cuerpo = raiz.querySelector('tbody')!;
+    const filas = [...cuerpo.rows];
+    const control = raiz.querySelector<HTMLElement>('[data-control]')!;
+    const busqueda = control.querySelector('input')!;
+    const estado = control.querySelector('[role="status"]')!;
+    const encabezados = [...raiz.querySelectorAll<HTMLElement>('th[data-clave]')];
+    control.hidden = false;
+
+    const filtrar = () => {
+      const texto = sinAcentos(busqueda.value.trim());
+      let visibles = 0;
+      for (const f of filas) {
+        f.hidden = !sinAcentos(f.textContent ?? '').includes(texto);
+        if (!f.hidden) visibles++;
+      }
+      estado.textContent = `${visibles} de ${filas.length} entidades`;
+    };
+    busqueda.addEventListener('input', filtrar);
+    filtrar();
+
+    for (const th of encabezados) {
+      const clave = th.dataset.clave!;
+      const boton = document.createElement('button');
+      boton.type = 'button';
+      boton.className = 'inline-flex items-center gap-1.5 min-h-11 cursor-pointer font-medium hover:underline';
+      const flecha = document.createElement('span');
+      flecha.setAttribute('aria-hidden', 'true');
+      flecha.textContent = '↕';
+      boton.append(th.textContent ?? '', flecha);
+      th.replaceChildren(boton);
+
+      boton.addEventListener('click', () => {
+        const previo = th.getAttribute('aria-sort');
+        // Los números empiezan de mayor a menor, y los nombres de la A a la Z.
+        const ascendente = previo ? previo === 'descending' : clave === 'nombre';
+        for (const otro of encabezados) {
+          otro.removeAttribute('aria-sort');
+          otro.querySelector('span')!.textContent = '↕';
+        }
+        th.setAttribute('aria-sort', ascendente ? 'ascending' : 'descending');
+        flecha.textContent = ascendente ? '↑' : '↓';
+        const signo = ascendente ? 1 : -1;
+        filas.sort((a, b) => {
+          const [x, y] = [a.dataset[clave]!, b.dataset[clave]!];
+          return signo * (clave === 'nombre' ? x.localeCompare(y, 'es-MX') : Number(x) - Number(y));
+        });
+        cuerpo.append(...filas);
+      });
+    }
+  });
+</script>
