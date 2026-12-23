@@ -172,6 +172,11 @@ export const FUENTES: Record<string, { medio: string; titulo: string; url: strin
     titulo: 'Cabildo de Jaltocán: cinco integrantes no acreditan estudios superiores',
     url: 'https://criteriohidalgo.com/noticias/hidalgo/cabildo-de-jaltocan-cinco-integrantes-no-acreditan-estudios-superiores',
   },
+  'ejecentral-cdmx': {
+    medio: 'Eje Central, 23 de diciembre de 2026',
+    titulo: 'Morena aprueba a Erika Rosales y Roberto Mejía como coordinadores de Xochimilco y Tláhuac en CDMX; perfil y trayectoria',
+    url: 'https://www.ejecentral.com.mx/nuestro-eje/morena-aprueba-a-erika-rosales-y-roberto-mejia-como-coordinadores-de-xochimilco-y-tlahuac-en-cdmx-perfil-y-trayectoria',
+  },
   'reto-puebla': {
     medio: 'Reto Diario, 23 de diciembre de 2026',
     titulo: 'Morena publica lista de 100 perfiles aprobados para coordinaciones municipales en Puebla; excluye a la capital',
