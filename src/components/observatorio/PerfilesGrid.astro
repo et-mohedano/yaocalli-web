@@ -1,0 +1,57 @@
+---
+// Tarjetas de perfil con filtro por trayectoria. Sin JavaScript se ven todas y el filtro no aparece.
+import type { Perfil } from '../../data/observatorio';
+import PerfilCard from './PerfilCard.astro';
+
+interface Props {
+  perfiles: Perfil[];
+}
+const { perfiles } = Astro.props;
+const conteo = new Map<string, number>();
+for (const p of perfiles) conteo.set(p.trayectoria, (conteo.get(p.trayectoria) ?? 0) + 1);
+const grupos = [...conteo].sort((a, b) => b[1] - a[1]);
+const claseChip =
+  'chip font-sans text-sm font-medium min-h-11 px-4 rounded-full border border-g-400 bg-white text-g-700 cursor-pointer transition-colors hover:border-barro aria-pressed:bg-obsidiana aria-pressed:border-obsidiana aria-pressed:text-cal';
+---
+
+<div data-perfiles>
+  <div class="flex flex-wrap gap-2 mb-6" role="group" aria-label="Filtrar perfiles por trayectoria" data-filtros hidden>
+    <button type="button" class={claseChip} aria-pressed="true" data-valor="">Todos ({perfiles.length})</button>
+    {grupos.map(([nombre, total]) => (
+      <button type="button" class={claseChip} aria-pressed="false" data-valor={nombre}>{nombre} ({total})</button>
+    ))}
+  </div>
+  <p class="sr-only" role="status" data-estado></p>
+  <ul class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+    {perfiles.map((p) => <PerfilCard perfil={p} />)}
+  </ul>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-perfiles]').forEach((raiz) => {
+    const filtros = raiz.querySelector<HTMLElement>('[data-filtros]')!;
+    const estado = raiz.querySelector<HTMLElement>('[data-estado]')!;
+    const botones = [...filtros.querySelectorAll<HTMLButtonElement>('button')];
+    const tarjetas = [...raiz.querySelectorAll<HTMLElement>('.perfil')];
+    filtros.hidden = false;
+    filtros.addEventListener('click', (e) => {
+      const boton = (e.target as HTMLElement).closest('button');
+      if (!boton) return;
+      const valor = boton.dataset.valor;
+      botones.forEach((b) => b.setAttribute('aria-pressed', String(b === boton)));
+      let visibles = 0;
+      for (const t of tarjetas) {
+        t.hidden = Boolean(valor) && t.dataset.trayectoria !== valor;
+        if (!t.hidden) visibles++;
+      }
+      estado.textContent = `${visibles} perfiles visibles`;
+    });
+  });
+</script>
+
+<style>
+  /* `flex` de Tailwind le gana al atributo hidden. */
+  [data-perfiles] :global([hidden]) {
+    display: none;
+  }
+</style>

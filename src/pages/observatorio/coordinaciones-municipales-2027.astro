@@ -1,0 +1,122 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Hero from '../../components/ui/Hero.astro';
+import Portico from '../../components/ui/Portico.astro';
+import TablaCoordinaciones from '../../components/observatorio/TablaCoordinaciones.astro';
+import Lamina from '../../components/observatorio/Lamina.astro';
+import { FUENTES, coordinaciones, fechaLarga } from '../../data/observatorio';
+import { ORGANIZACION } from '../../data/organizacion';
+import { jsonLdArticulo, jsonLdConjuntoDatos, jsonLdMigas } from '../../utils/seo';
+
+const ruta = '/observatorio/coordinaciones-municipales-2027/';
+const { entidades, totalRegistros, totalUniverso } = coordinaciones;
+const nf = new Intl.NumberFormat('es-MX');
+const lista = new Intl.ListFormat('es-MX', { type: 'conjunction' });
+const avance = ((totalRegistros / totalUniverso) * 100).toFixed(1);
+const completas = entidades.filter((e) => e.registros === e.universo);
+
+const conSexo = entidades
+  .flatMap((e) => (e.mujeres === undefined || e.hombres === undefined ? [] : [{ ...e, mujeres: e.mujeres, hombres: e.hombres, pct: (e.mujeres / e.registros) * 100 }]))
+  .sort((a, b) => b.pct - a.pct);
+const sumaMujeres = conSexo.reduce((n, e) => n + e.mujeres, 0);
+const sumaRegistros = conSexo.reduce((n, e) => n + e.registros, 0);
+
+const titulo = 'Coordinaciones municipales de Morena 2027: avance por entidad';
+const descripcion = `Avance de las coordinaciones municipales de Morena rumbo a 2027: ${totalRegistros} registros aprobados en ${entidades.length} entidades, con tabla para buscar y ordenar.`;
+const imagen = '/images/observatorio/coordinaciones-municipales-2027.png';
+---
+
+<Layout
+  title="Coordinaciones municipales de Morena 2027 | Yaocalli"
+  description={descripcion}
+  imagen={imagen}
+  imagenAlt={`${totalRegistros} registros aprobados para coordinaciones municipales de Morena en ${entidades.length} entidades`}
+  articulo={{ publicado: coordinaciones.publicado, modificado: coordinaciones.actualizado }}
+  jsonLd={[
+    jsonLdArticulo({
+      titulo,
+      descripcion,
+      fechaPublicacion: coordinaciones.publicado,
+      fechaModificacion: coordinaciones.actualizado,
+      autor: ORGANIZACION.nombre,
+      ruta,
+      imagen,
+    }),
+    jsonLdConjuntoDatos({ nombre: titulo, descripcion, ruta, corte: coordinaciones.corte, modificado: coordinaciones.actualizado, variables: ['Registros aprobados', 'Universo municipal', 'Avance porcentual'] }),
+    jsonLdMigas([{ nombre: 'Observatorio', ruta: '/observatorio/' }, { nombre: 'Coordinaciones municipales 2027', ruta }]),
+  ]}
+>
+  <Hero class="py-14" containerClass="max-w-6xl mx-auto px-5 sm:px-8" segments={[{ text: titulo }]} titleClass="text-3xl sm:text-4xl max-w-3xl">
+    <p slot="eyebrow" class="font-sans text-sm font-medium mb-3 text-g-400">
+      <a href="/observatorio/" class="text-barro-pale hover:underline">Observatorio</a> / Avance nacional
+    </p>
+    <p class="mt-5 font-sans text-lg sm:text-xl text-g-300 leading-relaxed">
+      Compare cuántos municipios tienen ya un registro aprobado en cada entidad. {lista.format(completas.map((e) => e.nombre))} cubren todos sus municipios.
+    </p>
+    <dl class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-6 font-sans max-w-3xl">
+      <div class="flex flex-col-reverse justify-end"><dt class="text-base text-g-400">registros aprobados</dt><dd class="font-bold text-5xl text-barro-pale">{totalRegistros}</dd></div>
+      <div class="flex flex-col-reverse justify-end"><dt class="text-base text-g-400">entidades con registros</dt><dd class="font-bold text-5xl text-barro-pale">{entidades.length}</dd></div>
+      <div class="flex flex-col-reverse justify-end"><dt class="text-base text-g-400">de {nf.format(totalUniverso)} municipios en esas entidades</dt><dd class="font-bold text-5xl text-barro-pale">{avance}%</dd></div>
+    </dl>
+    <p class="mt-6 font-sans text-sm text-g-400">Acumulado provisional. Fecha de corte: <time datetime={coordinaciones.corte}>{fechaLarga(coordinaciones.corte)}</time></p>
+  </Hero>
+
+  <section class="bg-cal py-14">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana mb-6">Registros aprobados por entidad</h2>
+      <TablaCoordinaciones entidades={entidades} />
+      <p class="mt-4 font-sans text-base text-g-700">
+        Fuente: base Yaocalli y documentos del Comité Ejecutivo Nacional de Morena. Una coordinación no equivale a candidatura.
+        En la Ciudad de México el universo son las 16 alcaldías.
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-white py-14 border-y border-g-300">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid lg:grid-cols-5 gap-10">
+      <div class="lg:col-span-2">
+        <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana">Participación de mujeres</h2>
+        <p class="mt-4 text-lg text-g-800 leading-relaxed">
+          En las {conSexo.length} entidades donde la lista permite contarlo, {sumaMujeres} de {sumaRegistros} registros son de mujeres ({((sumaMujeres / sumaRegistros) * 100).toFixed(1)}%).
+        </p>
+        <h2 class="mt-10 font-serif font-bold text-2xl text-obsidiana">Hidalgo en este corte</h2>
+        <p class="mt-3 text-g-800 leading-relaxed">
+          Hidalgo no figura entre las entidades con registros aprobados. El 21 de diciembre la dirigencia estatal pidió desestimar las
+          listas que circulan en redes, según <a href={FUENTES['silla-desmiente'].url} target="_blank" rel="noopener" class="underline">La Silla Rota Hidalgo</a>.
+        </p>
+        <p class="mt-3 text-g-800"><a href="/observatorio/" class="underline">Ver las fichas por municipio de Hidalgo</a></p>
+      </div>
+      <ul class="lg:col-span-3 space-y-4 font-sans">
+        {conSexo.map((e) => (
+          <li>
+            <div class="flex justify-between gap-3 text-base">
+              <span class="font-medium text-obsidiana">{e.nombre}</span>
+              <span class="text-g-700 tabular-nums">{e.mujeres} mujeres, {e.hombres} {e.hombres === 1 ? 'hombre' : 'hombres'}{e.otras ? `, ${e.otras} persona muxe` : ''}</span>
+            </div>
+            <div class="mt-1.5 flex h-4 gap-0.5 rounded-sm overflow-hidden" aria-hidden="true">
+              <div class="bg-barro" style={`width:${e.pct}%`}></div>
+              <div class="bg-jade-pale" style={`width:${(e.hombres / e.registros) * 100}%`}></div>
+              {e.otras && <div class="bg-obsidiana flex-1"></div>}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="bg-cal py-14">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana mb-6">Láminas del corte</h2>
+      <div class="grid lg:grid-cols-2 gap-8">
+        <Lamina nombre="coordinaciones-municipales-2027-lamina-1" alt="Lámina 1 de 2: registros aprobados de Aguascalientes a Jalisco, 365 registros en 12 entidades" pie="Lámina 1 de 2, de Aguascalientes a Jalisco." />
+        <Lamina nombre="coordinaciones-municipales-2027-lamina-2" alt="Lámina 2 de 2: registros aprobados de Morelos a Yucatán, 228 registros en 11 entidades" pie="Lámina 2 de 2, de Morelos a Yucatán." />
+      </div>
+    </div>
+  </section>
+
+  <Portico
+    titulo="Lleve este análisis a su municipio"
+    texto="Cruzamos actores, territorio y opinión para quien prepara una decisión en 2027."
+    cta={{ etiqueta: 'Ver escucha digital y análisis de actores', href: '/servicios/escucha-digital-y-analisis-de-actores/' }}
+  />
+</Layout>

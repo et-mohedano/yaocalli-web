@@ -1,0 +1,16 @@
+---
+import { PROCESO } from '../../data/observatorio';
+---
+
+<ol class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+  {PROCESO.map((paso) => (
+    <li class:list={['border rounded-sm p-5', paso.hecho ? 'bg-white border-g-300' : 'bg-barro-wash border-barro border-dashed']}>
+      <p class="font-sans text-sm font-medium text-barro-deep flex items-center gap-2">
+        <span class:list={['w-3 h-3 rounded-full border-2 border-barro shrink-0', paso.hecho && 'bg-barro']} aria-hidden="true"></span>
+        {paso.fecha}
+      </p>
+      <h3 class="mt-2 font-serif font-bold text-lg text-obsidiana">{paso.titulo}</h3>
+      <p class="mt-1 font-sans text-base text-g-700 leading-relaxed">{paso.texto}</p>
+    </li>
+  ))}
+</ol>

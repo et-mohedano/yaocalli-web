@@ -1,0 +1,88 @@
+[
+  {
+    "slug": "huejutla-de-reyes", "nombre": "Huejutla de Reyes", "nombreCorto": "Huejutla",
+    "corte": "2026-12-20", "publicado": "2026-12-22", "actualizado": "2026-12-22",
+    "lamina": "aspirantes-morena-huejutla-de-reyes-2027",
+    "resumen": "Cuatro personas difundieron su solicitud para la coordinación municipal de Morena en Huejutla de Reyes: Antonio Mandujano Sevilla, Mayra Orta Hernández, Gabriel Ramos Moguel y Jaime Redondo Salinas. Tres vienen de la empresa y una de la educación.",
+    "lectura": "Los cuatro perfiles documentados llegan desde su actividad profesional: tres son empresarios y una dirige un plantel educativo. Milenio contó ocho registros en el municipio, sin confirmación oficial del partido, así que la lista puede crecer.",
+    "perfiles": [
+      { "nombre": "Antonio Mandujano Sevilla", "trayectoria": "Empresa", "texto": "Empresario de Huejutla. Mostró su registro en redes sociales.", "estado": "registro", "fecha": "Difundido el 16 de octubre de 2026", "fuentes": ["zunoticia-mandujano", "criterio-quien"] },
+      { "nombre": "Mayra Orta Hernández", "trayectoria": "Educación", "texto": "Directora del plantel Huejutla del CECyTEH. Mostró su acuse de registro.", "estado": "registro", "fecha": "Difundido el 16 de octubre de 2026", "fuentes": ["zunoticia-mandujano", "criterio-quien"] },
+      { "nombre": "Gabriel Ramos Moguel", "trayectoria": "Empresa", "texto": "Empresario e ingeniero civil. Anunció su registro en conferencia de prensa.", "estado": "registro", "fecha": "Anunciado el 22 de octubre de 2026", "fuentes": ["jornada-moguel", "zunoticia-moguel"] },
+      { "nombre": "Jaime Redondo Salinas", "trayectoria": "Empresa", "texto": "Empresario del sector de la construcción. Difundió su acuse de registro.", "estado": "registro", "fecha": "Acuse del 8 de octubre de 2026", "fuentes": ["zunoticia-mandujano", "milenio-promedio"] }
+    ],
+    "otros": [
+      { "texto": "Raúl Badillo, coordinador municipal del PVEM y alcalde de 2016 a 2020, declaró en diciembre que buscará de nuevo la presidencia municipal.", "fuente": "universal-badillo" }
+    ],
+    "fuentesLamina": "Zunoticia (17 y 22 de octubre), La Jornada Hidalgo (22 de octubre), Periódico Central Hidalgo y Criterio Hidalgo"
+  },
+  {
+    "slug": "tlanchinol", "nombre": "Tlanchinol", "nombreCorto": "Tlanchinol",
+    "corte": "2026-12-21", "publicado": "2026-12-22", "actualizado": "2026-12-22",
+    "lamina": "aspirantes-morena-tlanchinol-2027",
+    "resumen": "El Observatorio identificó siete perfiles que aspiran a la coordinación municipal de Morena en Tlanchinol. Hay trabajo comunitario, una regiduría en funciones, trayectorias previas en el PAN y el PT, y un capitán retirado.",
+    "lectura": "Dos perfiles vienen de la estructura de Morena (Benito Ángeles y Lizeth Guillermo) y dos tienen trayectoria previa en otros partidos (Mariana Bautista y Juan Oliver Regino). Los otros tres llegan desde la docencia, la vida ciudadana y el Ejército.",
+    "perfiles": [
+      { "nombre": "Alejandro Agustín Rivera", "trayectoria": "Educación", "texto": "Profesor normalista de Citlala y hablante de náhuatl.", "estado": "registro", "fecha": "Difundido en noviembre de 2026", "fuentes": [] },
+      { "nombre": "Juan Carlos Ángeles Alonso", "trayectoria": "Fuerzas armadas", "texto": "Capitán retirado del Ejército.", "estado": "aspiracion", "fuentes": [] },
+      { "nombre": "Benito Ángeles Medina", "trayectoria": "Militancia", "texto": "Ingeniero. Declara seis años de trabajo en comunidades y haber sido el primero en registrarse en el municipio.", "estado": "registro", "fecha": "Declarado el 13 de octubre de 2026", "fuentes": ["zunoticia-benito"] },
+      { "nombre": "Mariana Bautista", "trayectoria": "Otro partido", "texto": "Exdiputada local del PAN.", "estado": "registro", "fecha": "Difundido en noviembre de 2026", "fuentes": [] },
+      { "nombre": "Lizeth Dalila Guillermo Tolentino", "trayectoria": "Cabildo", "texto": "Regidora de Morena. Inició su carrera política en 2024.", "estado": "aspiracion", "fuentes": [] },
+      { "nombre": "José Luis Medina", "trayectoria": "Ciudadana", "texto": "Perfil ciudadano, con trayectoria pública todavía poco documentada.", "estado": "registro", "fecha": "Difundido en diciembre de 2026", "fuentes": [] },
+      { "nombre": "Juan Oliver Regino", "trayectoria": "Otro partido", "texto": "Exsecretario municipal, con trayectoria en el PAN. Fue suplente por el PT en 2024.", "estado": "aspiracion", "fuentes": [] }
+    ],
+    "otros": [],
+    "fuentesLamina": "Zunoticia, Hidalgo Digital Noticias, Balón Huasteco, El Informante, Quadratín Hidalgo y prensa local"
+  },
+  {
+    "slug": "huazalingo", "nombre": "Huazalingo", "nombreCorto": "Huazalingo",
+    "corte": "2026-12-20", "publicado": "2026-12-22", "actualizado": "2026-12-22",
+    "lamina": "aspirantes-morena-huazalingo-2027",
+    "resumen": "El Observatorio identificó ocho perfiles que aspiran a la coordinación municipal de Morena en Huazalingo. Cinco ocupan hoy un cargo en el gobierno municipal, entre ellos la presidenta Vanessa Mejía Hernández.",
+    "lectura": "La administración municipal en funciones concentra cinco de los ocho perfiles: presidencia, DIF, secretaría general, tesorería y eventos. Los otros tres son una regidora que ya compitió por Morena, un excandidato del PRI y el delegado de la cabecera.",
+    "perfiles": [
+      { "nombre": "Yessica Cortés Baltazar", "trayectoria": "Cabildo", "texto": "Regidora. Fue candidata de Morena en el proceso municipal anterior.", "estado": "aspiracion", "fuentes": [] },
+      { "nombre": "Crescencio Gabino Marcos", "trayectoria": "Gobierno municipal", "texto": "Contador. Es tesorero municipal y antes fue contralor.", "estado": "aspiracion", "fuentes": [] },
+      { "nombre": "Xóchitl Margarita González Molinos", "trayectoria": "Gobierno municipal", "texto": "Directora de Eventos Municipales. Antes fue tesorera del DIF.", "estado": "aspiracion", "fuentes": [] },
+      { "nombre": "Marco Antonio González Pérez", "trayectoria": "Otro partido", "texto": "Fue candidato del PRI en 2011.", "estado": "aspiracion", "fuentes": [] },
+      { "nombre": "Andrés Mejía Hernández", "trayectoria": "Gobierno municipal", "texto": "Presidente del DIF municipal.", "estado": "aspiracion", "fuentes": [] },
+      { "nombre": "Vanessa Mejía Hernández", "trayectoria": "Gobierno municipal", "texto": "Presidenta municipal 2024-2027. Llegó al cargo por el PT.", "estado": "aspiracion", "fuentes": ["silla-huazalingo"] },
+      { "nombre": "Eloan Méndez Reyes", "trayectoria": "Gobierno municipal", "texto": "Secretario general del Ayuntamiento. Fue dirigente municipal del PRI.", "estado": "aspiracion", "fuentes": [] },
+      { "nombre": "Honorato Pineda Olivo", "trayectoria": "Comunitaria", "texto": "Delegado de la cabecera municipal. Declaró haber solicitado su registro.", "estado": "registro", "fecha": "Publicado el 30 de octubre de 2026", "fuentes": ["zunoticia-huazalingo"], "agregado": true }
+    ],
+    "otros": [],
+    "fuentesLamina": "Ayuntamiento de Huazalingo, Criterio Hidalgo (diciembre de 2026), Zunoticia, El Universal Hidalgo y prensa local"
+  },
+  {
+    "slug": "xochiatipan", "nombre": "Xochiatipan", "nombreCorto": "Xochiatipan",
+    "corte": "2026-12-20", "publicado": "2026-12-22", "actualizado": "2026-12-22",
+    "lamina": "aspirantes-morena-xochiatipan-2027",
+    "resumen": "El Observatorio identificó cinco perfiles principales en torno a la coordinación municipal de Morena en Xochiatipan. Hay dos exalcaldes, dos integrantes del cabildo y un perfil de trabajo territorial.",
+    "lectura": "La conversación pública gira en torno a quién debe representar a Morena: regidores del partido han cuestionado la incorporación de un exalcalde que gobernó por el PAN. También se menciona como aspirantes a Francisco Hernández, Pedro Hernández y Dionisio Martínez.",
+    "perfiles": [
+      { "nombre": "Manolo Gutiérrez Hernández", "trayectoria": "Exalcaldía", "texto": "Alcalde de 2016 a 2020 por el PAN. Busca regresar por Morena.", "estado": "aspiracion", "fecha": "Publicado el 18 de octubre de 2026", "fuentes": ["jornada-xochiatipan", "universal-xochiatipan"] },
+      { "nombre": "Prisco Manuel Gutiérrez", "trayectoria": "Exalcaldía", "texto": "Alcalde de 2006 a 2009 y hoy comisionado estatal de Pueblos Indígenas.", "estado": "aspiracion", "fecha": "Mencionado el 6 de octubre de 2026", "fuentes": ["zunoticia-xochiatipan"] },
+      { "nombre": "Eusebio Hernández", "trayectoria": "Comunitaria", "texto": "Perfil de trabajo territorial que aspira a la coordinación municipal.", "estado": "aspiracion", "fuentes": [] },
+      { "nombre": "María Luisa Hernández León", "trayectoria": "Cabildo", "texto": "Regidora. Fue candidata de Morena en el proceso municipal anterior.", "estado": "aspiracion", "fecha": "Mencionada el 6 de octubre de 2026", "fuentes": ["zunoticia-xochiatipan", "universal-xochiatipan"] },
+      { "nombre": "Virginio Ramírez Bautista", "trayectoria": "Cabildo", "texto": "Regidor de Morena. Ha cuestionado la incorporación del exalcalde.", "estado": "aspiracion", "fuentes": ["jornada-xochiatipan"] }
+    ],
+    "otros": [],
+    "fuentesLamina": "Zunoticia, El Universal Hidalgo, La Jornada Hidalgo y Milenio"
+  },
+  {
+    "slug": "yahualica", "nombre": "Yahualica", "nombreCorto": "Yahualica",
+    "corte": "2026-12-21", "publicado": "2026-12-22", "actualizado": "2026-12-22",
+    "lamina": "aspirantes-morena-yahualica-2027",
+    "resumen": "El Observatorio identificó cinco perfiles que aspiran a la coordinación municipal de Morena en Yahualica, Hidalgo: el síndico y un regidor en funciones, una ingeniera, una maestra y un suplente de diputado local.",
+    "lectura": "Dos perfiles integran el cabildo en funciones (Hugo Hernández y Benjamín Larragoiti). Los otros tres llegan desde el trabajo comunitario, la docencia y la formación política.",
+    "perfiles": [
+      { "nombre": "Ofelia Hernández Bautista", "trayectoria": "Educación", "texto": "Maestra, de Tenamastepec.", "estado": "registro", "fecha": "Registro del 8 de octubre de 2026", "fuentes": ["milenio-promedio"] },
+      { "nombre": "Modesto Hernández Hernández", "trayectoria": "Militancia", "texto": "Suplente de diputado local en 2024, con formación política en Santa Teresa.", "estado": "aspiracion", "fuentes": [] },
+      { "nombre": "Hugo Hernández Ortega", "trayectoria": "Cabildo", "texto": "Síndico en funciones. Fue candidato del PES a la presidencia municipal y a la diputación local.", "estado": "aspiracion", "fecha": "Mencionado el 4 de noviembre de 2026", "fuentes": ["milenio-promedio"] },
+      { "nombre": "Benjamín Larragoiti Mogica", "trayectoria": "Cabildo", "texto": "Regidor en funciones. Es profesor y supervisor escolar.", "estado": "aspiracion", "fuentes": [] },
+      { "nombre": "Yaneth Sanjuan Morales", "trayectoria": "Comunitaria", "texto": "Ingeniera, de Mecatlán. Fue vocal del Concejo Municipal Interino en 2020.", "estado": "aspiracion", "fuentes": [] }
+    ],
+    "otros": [],
+    "fuentesLamina": "Milenio, Entre Líneas, Hidalgo Digital Noticias, Huastecas News, Zunoticia y prensa local"
+  }
+]

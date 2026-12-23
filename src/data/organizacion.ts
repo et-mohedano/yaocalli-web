@@ -23,6 +23,7 @@ export const NAV_PRINCIPAL = [
   { etiqueta: 'Servicios', href: '/servicios/' },
   { etiqueta: 'Casos', href: '/casos/' },
   { etiqueta: 'Metodología', href: '/metodologia/' },
+  { etiqueta: 'Observatorio', href: '/observatorio/' },
   { etiqueta: 'Publicaciones', href: '/publicaciones/' },
   { etiqueta: 'Quiénes somos', href: '/quienes-somos/' },
 ] as const;

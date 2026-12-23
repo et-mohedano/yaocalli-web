@@ -34,7 +34,7 @@ const fechaTexto = entrada.data.pubDate.toLocaleDateString('es-MX', { year: 'num
       fechaPublicacion,
       fechaModificacion,
       autor: entrada.data.autor,
-      slug: entrada.id,
+      ruta: `/publicaciones/${entrada.id}/`,
       imagen: entrada.data.imagen,
     }),
     jsonLdMigas([

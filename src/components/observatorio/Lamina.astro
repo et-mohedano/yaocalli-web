@@ -1,0 +1,20 @@
+---
+// Lámina original de Facebook. Su contenido completo está en HTML en la misma página.
+import { Image } from 'astro:assets';
+import { getLamina } from '../../data/observatorio';
+
+interface Props {
+  nombre: string;
+  alt: string;
+  pie: string;
+}
+const { nombre, alt, pie } = Astro.props;
+const imagen = getLamina(nombre);
+---
+
+<figure class="m-0">
+  <a href={imagen.src} target="_blank" rel="noopener" class="block border border-g-300 rounded-sm overflow-hidden hover:border-barro transition-colors">
+    <Image src={imagen} alt={alt} widths={[480, 800, 1200, imagen.width]} sizes="(min-width: 1024px) 900px, 92vw" class="w-full h-auto" />
+  </a>
+  <figcaption class="mt-3 font-sans text-sm text-g-600">{pie} Seleccione la imagen para verla en tamaño completo.</figcaption>
+</figure>
