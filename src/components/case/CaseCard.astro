@@ -1,6 +1,5 @@
 ---
 import type { Caso } from '../../data/casos';
-import { getServicioBySlug } from '../../data/servicios';
 import Icon from '../ui/Icon.astro';
 
 interface Props {
@@ -8,24 +7,28 @@ interface Props {
   class?: string;
 }
 const { caso, class: className = '' } = Astro.props;
-const servicioPrincipal = getServicioBySlug(caso.serviciosSlugs[0]);
+const [cifra] = caso.escala;
 ---
 
 <a
   href={`/casos/${caso.slug}/`}
-  class={`group block border-t-2 border-barro bg-white p-6 shadow-sm hover:shadow-md transition-shadow ${className}`}
+  class={`group flex flex-col bg-white border border-g-300 rounded-sm p-6 hover:border-barro hover:shadow-lg transition-[border-color,box-shadow] ${className}`}
 >
-  <div class="flex items-center gap-2 mb-3">
-    {servicioPrincipal && (
-      <span class="w-8 h-8 flex items-center justify-center rounded-sm bg-barro-wash text-barro-deep shrink-0">
-        <Icon name={servicioPrincipal.icono} size={16} />
-      </span>
-    )}
-    <p class="font-sans text-xs text-g-600">{caso.institucion}</p>
+  <div class="flex items-center gap-3">
+    <span class="w-11 h-11 flex items-center justify-center rounded-sm bg-barro-wash text-barro-deep shrink-0">
+      <Icon name={caso.icono} size={21} />
+    </span>
+    <p class="font-sans text-sm text-g-600 leading-snug">{caso.sector}</p>
   </div>
-  <h3 class="font-serif font-bold text-lg text-obsidiana group-hover:text-barro-deep transition-colors leading-snug">{caso.titulo}</h3>
-  <p class="mt-3 font-sans text-sm text-g-700 leading-relaxed line-clamp-3">{caso.elProblema}</p>
-  <span class="mt-4 inline-flex items-center gap-1.5 font-sans text-sm text-barro-deep font-medium">
-    Ver caso <Icon name="arrow-right" size={15} class="transition-transform group-hover:translate-x-1" />
-  </span>
+  <h3 class="mt-4 font-serif font-bold text-xl text-obsidiana group-hover:text-barro-deep transition-colors leading-snug">{caso.titulo}</h3>
+  <p class="mt-2 font-sans text-base text-g-700 leading-relaxed">{caso.resumen}</p>
+  <div class="mt-auto pt-5">
+    <p class="flex flex-wrap items-baseline gap-x-2 border-t border-g-200 pt-4 font-sans">
+      <span class="font-bold text-2xl text-jade-deep tabular-nums">{cifra.valor}</span>
+      <span class="text-sm text-g-600">{cifra.etiqueta.toLowerCase()}</span>
+    </p>
+    <span class="mt-3 inline-flex items-center gap-1.5 font-sans text-sm text-barro-deep font-medium">
+      Ver caso <Icon name="arrow-right" size={15} class="transition-transform group-hover:translate-x-1" />
+    </span>
+  </div>
 </a>

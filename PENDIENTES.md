@@ -14,9 +14,9 @@ Todo lo que hace falta del cliente, todo lo que se asumió al construir y todo l
 
 ## Confidencialidad y contenido (afectan qué se publica, no si el sitio funciona)
 
-8. **Casos publicados como anónimos.** Los casos A y D se publicaron **sin nombre de institución** porque las fuentes no confirman que sea publicable (ver `CONFLICTOS_DE_DATOS.md`, sección 2). Si el cliente autoriza nombrarlas, actualizar `src/data/casos.ts`.
+8. ~~Casos publicados como anónimos~~ — **resuelto.** Todos los casos se publican sin nombre de institución ni de municipio, a petición del cliente (ver `CONFLICTOS_DE_DATOS.md`, sección 3.1).
 9. **Divulgabilidad de las cifras del inicio y del desglose por sistema** (84 municipios, 34,818 encuestas, 1,547 rutas, y las diez cifras de `USUARIOS_POR_SISTEMA` / `ENCUESTAS_POR_PROYECTO` en `src/data/organizacion.ts` — 600, 190, 127, 120, 1996, 769, 507, 453). Todas provienen de proyectos con institución o fueron dadas directamente por el cliente en conversación (ver `CONFLICTOS_DE_DATOS.md`, secciones 1 y 7) y deben confirmarse como cifras públicas antes de lanzar.
-10. ~~Cuarto caso~~ — **resuelto.** El caso C (Diagnóstico participativo para el presupuesto 2027) ya se publicó en `/casos/diagnostico-participativo-presupuesto-2027/`, con institución nombrada (igual que el caso B) porque el cliente compartió el dashboard público y el documento metodológico — ver `CONFLICTOS_DE_DATOS.md`, sección 3.1. **Casos de Fase 2 que siguen pendientes:** E, F (OIT), G, H, I de `REFERENCIA_Casos_y_Contenido_Yaocalli.md`. El caso F (OIT) es, según la propia fuente, "el caso que más peso tiene" para el perfil de verificación administrativa — buen candidato a agregarse pronto.
+10. ~~Cuarto caso~~ — **resuelto.** El caso C ya se publicó, anonimizado (ver `CONFLICTOS_DE_DATOS.md`, sección 3.1). **Casos de Fase 2 que siguen pendientes:** E, F (OIT), G, H, I de `REFERENCIA_Casos_y_Contenido_Yaocalli.md`. El caso F (OIT) es, según la propia fuente, "el caso que más peso tiene" para el perfil de verificación administrativa — buen candidato a agregarse pronto.
 11. **Segundo caso para el servicio de escucha digital.** La fuente señala explícitamente que este servicio "se sostiene sobre un solo proyecto descrito de forma genérica" (Caso I). La ficha de servicio se redactó igual, pero sin caso propio en `/casos/`. Falta decidir si se desagrega el Caso I en aplicaciones concretas o se documenta un proyecto nuevo.
 12. **Equipo.** Los documentos fuente hablan en primera persona del plural pero no identifican integrantes ni cuántas personas son. La página `/quienes-somos/` se redactó con la capacidad instalada y la trayectoria (lo que sí está confirmado), **sin fichas individuales de personas**, hasta tener esa información.
 13. **Material fotográfico.** El manual de identidad marca como "supuesto por validar" si existe banco fotográfico de proyectos anteriores. Se asumió que **no existe todavía** y el sitio se resolvió con los recursos gráficos propios de marca (retícula cartográfica, barra de índice, escalinata) en vez de fotografía, tal como el propio manual sugiere como alternativa válida. Si aparece material fotográfico real, hay tomas específicas listadas en el manual (sección 6) para incorporar.
@@ -58,7 +58,7 @@ del manual de identidad (`1_Manual_de_Identidad_Yaocalli.html`):
     contacto y prácticas de protección de datos.
 30. **Gráficas de datos.** Se agregaron `BarChart.astro` y `DonutChart.astro` (SVG/CSS puro, sin librería) para
     visualizar cifras reales ya presentes en el contenido: los dos escenarios de muestra del primer artículo del
-    blog, y las seis dimensiones ponderadas del IMPAS en su ficha de servicio y su caso. Ninguna cifra nueva se
+    blog, y las seis dimensiones ponderadas del índice social en su ficha de servicio y su caso. Ninguna cifra nueva se
     inventó; solo se visualizaron las que ya estaban documentadas en `src/data/casos.ts`.
 31. **Efectos de interacción en el inicio.** El título principal se escribe con efecto de máquina de escribir
     (`TypewriterHeading.astro`) y el encabezado oscuro tiene un resplandor que sigue al cursor. Ambos respetan
@@ -92,18 +92,9 @@ del manual de identidad (`1_Manual_de_Identidad_Yaocalli.html`):
     Estas cifras no estaban en ningún documento de especificación — hay que confirmarlas contra la fuente real
     (base de datos de cada sistema) antes de publicarlas, y decidir si conviene nombrar cada sistema con más
     detalle del que se usó aquí (deliberadamente genérico, sin nombrar municipios).
-35. **Enlaces a Google Docs desde el caso B (IMPAS) y el caso C (Presupuesto participativo) dependen de que el
-    permiso "cualquiera con el enlace" siga activo.** `src/data/casos.ts` enlaza directamente a dos documentos de
-    Google Docs (el documento técnico del IMPAS y el diseño metodológico del presupuesto 2027). Si alguien revoca
-    el acceso público, edita el documento a "solo restringido" o lo borra, el enlace del sitio empezará a pedir
-    inicio de sesión o dará error, sin que el sitio lo detecte. Antes de lanzar a producción, considerar exportar
-    ambos documentos a PDF y alojarlos en `public/` para no depender de un permiso de Google que puede cambiar
-    fuera del control del sitio.
-36. **El dashboard de `desdelacomunidad.com/resultadosencuesta/dashboard/` no tiene caso propio.** Se enlazó desde
-    la ficha de servicio de encuestas y opinión pública como ejemplo en vivo, no como caso, porque los documentos
-    fuente no traen el problema/método/resultado de ese proyecto específico — solo se puede confirmar que es un
-    dashboard de percepción para Mineral de la Reforma. Si el cliente da ese contexto, se puede convertir en un
-    quinto caso.
+35. ~~Enlaces a documentos de los casos B y C~~ — **retirados** por confidencialidad. Quitarlos del sitio no cierra el acceso: hay que
+    restringir los documentos y tableros en su origen.
+36. ~~Tablero de encuesta enlazado en la ficha de servicio~~ — **retirado.** Se sustituyó por una captura con los datos ocultos.
 
 ## Notas técnicas de la construcción
 

@@ -31,7 +31,7 @@ Después se corrige el resultado por la población finita del universo, un ajust
 
 ## Un ejemplo con números reales
 
-Mineral de la Reforma, Hidalgo, pasó de 127,404 habitantes en 2010 a 202,749 en 2020, un crecimiento de 59.1% en una década —tres veces superior al de la capital estatal—, según el Censo de Población y Vivienda del [Instituto Nacional de Estadística y Geografía](https://www.inegi.org.mx/). En un diagnóstico participativo reciente sobre la red de Centros Comunitarios de Aprendizaje de ese municipio, el marco muestral se construyó desde el concentrado de matrícula del ciclo anterior: 1,733 inscripciones repartidas en 183 grupos y 16 sedes.
+En un diagnóstico participativo para un gobierno municipal se consultó a las personas usuarias de una red de centros comunitarios. El marco muestral se construyó desde la matrícula del ciclo anterior, con menos de dos mil inscripciones repartidas en varias sedes.
 
 Sobre ese universo se plantearon dos escenarios, ambos documentados antes de salir a campo:
 
@@ -42,7 +42,7 @@ Sobre ese universo se plantearon dos escenarios, ambos documentados antes de sal
 
 El escenario B se recomendó porque, aunque exige más casos, es el único que da precisión suficiente para elaborar fichas técnicas por sede y no solo un dato municipal agregado. Y como se sabía, por experiencia previa, que alrededor del 15% de las personas contactadas no completaría el cuestionario, el tamaño operativo final se calculó así: 314.6 dividido entre 0.85, igual a 370.1, redondeado a 371 cuestionarios por levantar para asegurar los 314.6 necesarios después de descontar la no respuesta esperada.
 
-Para las poblaciones más pequeñas del mismo proyecto —instructoras y administradoras de los centros, 183 personas en total— ni siquiera hizo falta calcular una muestra: como el tamaño requerido con un error de 5% habría sido de 124 personas, prácticamente toda la población, se optó por un diseño censal y se encuestó a todas.
+Para las poblaciones más pequeñas del mismo proyecto (instructoras y administradoras de los centros) ni siquiera hizo falta calcular una muestra: como el tamaño requerido con un error de 5% habría abarcado a la mayoría de esas personas, se optó por un diseño censal y se encuestó a todas.
 
 ## Lo que el tamaño de muestra no resuelve
 
@@ -56,6 +56,6 @@ Antes de aceptar una propuesta, conviene pedir tres números, no uno: el tamaño
 
 ---
 
-**Ficha de método.** Los escenarios de muestra y la corrección por no respuesta de este texto provienen del diseño metodológico de un diagnóstico participativo real sobre Centros Comunitarios de Aprendizaje en Mineral de la Reforma, Hidalgo, ciclo de presupuesto 2027. Los datos demográficos citados provienen del Censo de Población y Vivienda 2020 del [INEGI](https://www.inegi.org.mx/).
+**Ficha de método.** Los escenarios de muestra y la corrección por no respuesta de este texto provienen del diseño metodológico de un diagnóstico participativo real para un gobierno municipal. Se omite el nombre de la institución por confidencialidad.
 
 ¿Necesita calcular el tamaño de muestra correcto para su municipio? Así se diseña en la ficha de [encuestas y opinión pública](/servicios/encuestas-y-opinion-publica/).

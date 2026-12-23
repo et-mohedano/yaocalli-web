@@ -5,7 +5,9 @@ import Portico from '../../components/ui/Portico.astro';
 import FichaTecnica from '../../components/service/FichaTecnica.astro';
 import FaqAccordion from '../../components/ui/FaqAccordion.astro';
 import IndexBar from '../../components/ui/IndexBar.astro';
-import DonutChart from '../../components/ui/DonutChart.astro';
+import EsquemaIndice from '../../components/case/EsquemaIndice.astro';
+import CapturaTablero from '../../components/case/CapturaTablero.astro';
+import tableroEncuesta from '../../assets/casos/tablero-encuesta-municipal.png';
 import Icon from '../../components/ui/Icon.astro';
 import TypewriterHeading from '../../components/ui/TypewriterHeading.astro';
 import CaseCard from '../../components/case/CaseCard.astro';
@@ -22,16 +24,6 @@ const { servicio } = Astro.props;
 const casosRelacionados = casos.filter((c) => servicio.casosSlugs.includes(c.slug));
 const publicaciones = await getCollection('blog', (p) => servicio.publicacionesSlugs.includes(p.id) && !p.data.proximamente);
 
-// Ejemplo real de dimensiones ponderadas — datos del caso IMPAS (DIF Mineral de la
-// Reforma), citados en src/data/casos.ts. Solo se muestra en la ficha de índices.
-const dimensionesImpas = [
-  { etiqueta: 'Condición económica del hogar', valor: 25, color: '#6B3722' },
-  { etiqueta: 'Inseguridad alimentaria', valor: 20, color: '#2C4C3F' },
-  { etiqueta: 'Vulnerabilidad prioritaria', valor: 15, color: '#3F6B5A' },
-  { etiqueta: 'Red de apoyo y apoyos sociales', valor: 15, color: '#56826D' },
-  { etiqueta: 'Salud y funcionalidad', valor: 15, color: '#7FA593' },
-  { etiqueta: 'Condiciones de vivienda', valor: 10, color: '#A3C0B3' },
-];
 ---
 
 <Layout
@@ -117,20 +109,36 @@ const dimensionesImpas = [
     </div>
   </section>
 
-  <!-- Ejemplo real de dimensiones ponderadas (solo índices y priorización) -->
+  <!-- Cómo se forma un índice (solo índices y priorización) -->
   {servicio.slug === 'indices-y-priorizacion' && (
     <section class="bg-white py-14 border-b border-g-300">
       <div class="max-w-4xl mx-auto px-5 sm:px-8">
-        <h2 class="font-serif font-bold text-2xl text-obsidiana mb-2">Un ejemplo real de reparto de peso</h2>
+        <h2 class="font-serif font-bold text-2xl text-obsidiana mb-2">Cómo se forma un índice</h2>
         <p class="font-sans text-[17px] text-g-700 leading-relaxed mb-8 max-w-2xl">
-          Las seis dimensiones del Índice Municipal de Prioridad para la Asistencia Social (IMPAS), construido
-          para el DIF de Mineral de la Reforma. Ningún peso es arbitrario: cada uno se fundamenta en la revisión
-          documental del instrumento.
+          Ejemplo de un índice para priorizar apoyos sociales en un gobierno municipal. Cada dimensión tiene un peso
+          con sustento documental, y el puntaje define el nivel de prioridad.
         </p>
-        <DonutChart datos={dimensionesImpas} sufijo=" pts" centro="100" centroSub="puntos" />
-        <a href="/casos/indice-municipal-prioridad-asistencia-social/" class="inline-flex items-center gap-1.5 mt-6 font-sans text-sm font-medium text-barro-deep">
+        <EsquemaIndice />
+        <a href="/casos/indice-municipal-prioridad-asistencia-social/" class="inline-flex items-center gap-1.5 mt-8 font-sans text-sm font-medium text-barro-deep">
           Ver el caso completo <Icon name="arrow-right" size={15} />
         </a>
+      </div>
+    </section>
+  )}
+
+  <!-- Captura de un tablero de encuesta (solo encuestas) -->
+  {servicio.slug === 'encuestas-y-opinion-publica' && (
+    <section class="bg-white py-14 border-b border-g-300">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8">
+        <h2 class="font-serif font-bold text-2xl text-obsidiana mb-2">Así se consultan los resultados</h2>
+        <p class="font-sans text-[17px] text-g-700 leading-relaxed mb-8 max-w-2xl">
+          Su equipo revisa cada pregunta en un tablero, con filtros por género y edad y una vista geográfica.
+        </p>
+        <CapturaTablero
+          imagen={tableroEncuesta}
+          alt="Tablero de una encuesta municipal con indicadores, filtros y gráficas por género, edad y escolaridad. Los datos están ocultos."
+          pie="Captura del tablero de una encuesta municipal. Ocultamos nombres y cifras por confidencialidad."
+        />
       </div>
     </section>
   )}
@@ -141,25 +149,6 @@ const dimensionesImpas = [
       <h2 class="font-serif font-bold text-2xl text-obsidiana mb-6">Preguntas frecuentes</h2>
       <FaqAccordion items={servicio.faqs} />
 
-      {servicio.enlacesEjemplo && servicio.enlacesEjemplo.length > 0 && (
-        <div class="mt-8 pt-6 border-t border-g-300">
-          <ul class="space-y-2">
-            {servicio.enlacesEjemplo.map((enlace) => (
-              <li>
-                <a
-                  href={enlace.href}
-                  target="_blank"
-                  rel="noopener"
-                  class="inline-flex items-center gap-1.5 font-sans text-sm font-medium text-barro-deep hover:underline"
-                >
-                  <Icon name="bar-chart" size={15} />
-                  {enlace.etiqueta}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
     </div>
   </section>
 

@@ -1,0 +1,39 @@
+---
+// Cómo se forma un índice de priorización. No muestra los pesos del instrumento de ningún cliente.
+import Icon from '../ui/Icon.astro';
+import IndexBar from '../ui/IndexBar.astro';
+
+const dimensiones = [
+  { nombre: 'Economía del hogar', icono: 'trending-up' },
+  { nombre: 'Alimentación', icono: 'clipboard' },
+  { nombre: 'Vulnerabilidad', icono: 'shield' },
+  { nombre: 'Red de apoyo', icono: 'users' },
+  { nombre: 'Salud', icono: 'check-circle' },
+  { nombre: 'Vivienda', icono: 'layers' },
+];
+---
+
+<div class="font-sans grid gap-6">
+  <div>
+    <p class="text-sm font-medium text-g-700 mb-3">1. Dimensiones que se valoran</p>
+    <ul class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+      {dimensiones.map((d) => (
+        <li class="flex items-center gap-2 bg-white border border-g-300 rounded-sm px-3 py-3 text-base text-obsidiana">
+          <Icon name={d.icono} size={18} class="shrink-0 text-jade-deep" />{d.nombre}
+        </li>
+      ))}
+    </ul>
+  </div>
+  <div>
+    <p class="text-sm font-medium text-g-700 mb-3">2. Puntaje ponderado</p>
+    <div class="relative h-4 rounded-full bg-g-200">
+      <div class="h-full w-[72%] rounded-full bg-barro"></div>
+      <span class="absolute top-1/2 left-[72%] -translate-1/2 w-7 h-7 rounded-full bg-white border-4 border-barro" aria-hidden="true"></span>
+    </div>
+    <p class="mt-3 flex justify-between text-sm text-g-600"><span>0</span><span>100</span></p>
+  </div>
+  <div>
+    <p class="text-sm font-medium text-g-700 mb-3">3. Nivel de prioridad</p>
+    <IndexBar etiquetas={['Baja', 'Media', 'Alta', 'Muy alta']} activo={2} class="max-w-none!" />
+  </div>
+</div>

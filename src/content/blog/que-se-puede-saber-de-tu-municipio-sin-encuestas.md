@@ -35,13 +35,13 @@ Mineral de la Reforma, Hidalgo, es un caso donde los datos abiertos ya cuentan u
 
 Sobre ese mismo municipio, las estimaciones municipales de pobreza 2020 de [CONEVAL](https://www.coneval.org.mx/) señalan que 17.5% de la población estaba en pobreza moderada y 1.21% en pobreza extrema; 36.6% era vulnerable por carencias sociales y 6.41% vulnerable por ingresos. En conjunto, alrededor de 55.3% de la población presentaba al menos una carencia social. Ninguno de estos números requirió una encuesta: son estimaciones oficiales, con fuente y fecha de corte identificables, disponibles para cualquier municipio del país.
 
-Lo que esas cifras no dicen es si la población de Mineral de la Reforma percibe que sus Centros Comunitarios de Aprendizaje están bien mantenidos, si confía en su gobierno municipal, o qué tan satisfecha está con el transporte público. Eso solo lo responde un levantamiento propio, como el descrito en la nota sobre [cuánto tamaño de muestra hace falta para medir un municipio](/publicaciones/cuantas-encuestas-hacen-falta-para-medir-un-municipio/).
+Lo que esas cifras no dicen es si la población percibe que sus espacios públicos están bien mantenidos, si confía en su gobierno municipal, o qué tan satisfecha está con el transporte público. Eso solo lo responde un levantamiento propio, como el descrito en la nota sobre [cuánto tamaño de muestra hace falta para medir un municipio](/publicaciones/cuantas-encuestas-hacen-falta-para-medir-un-municipio/).
 
 ## Los límites de los datos abiertos
 
 Tres límites conviene tener presentes antes de construir un diagnóstico solo con fuentes públicas:
 
-**Desfase temporal.** El Censo de Población y Vivienda se levanta cada diez años, y las estimaciones intercensales cada cinco. Un municipio en crecimiento acelerado —como el del ejemplo anterior— puede tener, para el año en que se consulta el dato, una población meaningfully distinta a la del último censo disponible.
+**Desfase temporal.** El Censo de Población y Vivienda se levanta cada diez años, y las estimaciones intercensales cada cinco. Un municipio en crecimiento acelerado, como el del ejemplo anterior, puede tener, para el año en que se consulta el dato, una población muy distinta a la del último censo disponible.
 
 **Resolución territorial desigual.** No todas las fuentes bajan al mismo nivel de detalle. Algunas están disponibles a nivel manzana, otras solo a nivel municipio, y mezclar resoluciones sin cuidado produce lecturas engañosas: aplicar un promedio municipal a una colonia específica esconde exactamente la variación que se necesita ver para decidir.
 
@@ -53,6 +53,6 @@ Antes de diseñar el instrumento de una encuesta, tiene sentido construir primer
 
 ---
 
-**Ficha de método.** Las cifras demográficas y de pobreza de Mineral de la Reforma citadas en este texto provienen del Censo de Población y Vivienda 2020 del [INEGI](https://www.inegi.org.mx/) y de las estimaciones municipales de pobreza 2020 de [CONEVAL](https://www.coneval.org.mx/), retomadas del diagnóstico participativo sobre presupuesto 2027 de ese municipio.
+**Ficha de método.** Las cifras demográficas y de pobreza de Mineral de la Reforma citadas en este texto provienen del Censo de Población y Vivienda 2020 del [INEGI](https://www.inegi.org.mx/) y de las estimaciones municipales de pobreza 2020 de [CONEVAL](https://www.coneval.org.mx/).
 
 ¿Necesita cruzar estas capas con levantamiento propio o cartografía a nivel de manzana o sección? Así se construye en la ficha de [cartografía y análisis territorial](/servicios/cartografia-y-analisis-territorial/).
