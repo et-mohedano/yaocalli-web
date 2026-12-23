@@ -84,5 +84,69 @@
     ],
     "otros": [],
     "fuentesLamina": "Milenio, Entre Líneas, Hidalgo Digital Noticias, Huastecas News, Zunoticia y prensa local"
+  },
+  {
+    "slug": "pachuca-de-soto", "nombre": "Pachuca de Soto", "nombreCorto": "Pachuca",
+    "corte": "2026-12-20", "publicado": "2026-12-23", "actualizado": "2026-12-23",
+    "lamina": "aspirantes-morena-pachuca-de-soto-2027",
+    "resumen": "El Observatorio identificó cuatro perfiles que aspiran a la coordinación municipal de Morena en Pachuca: el alcalde Jorge Reyes, Tonatiuh Herrera, Liliana Mera y Navor Rojas. Dos de ellos hicieron pública su solicitud de registro.",
+    "lectura": "La coordinación reúne al alcalde en funciones, a quien fue electa como su suplente en 2024 y a dos perfiles con trayectoria legislativa y federal. Navor Rojas y Tonatiuh Herrera ya habían buscado la candidatura en 2024, según La Jornada Hidalgo.",
+    "perfiles": [
+      { "nombre": "Tonatiuh Herrera Gutiérrez", "trayectoria": "Administración pública", "texto": "Economista y docente. Fue subsecretario en Semarnat y coordina Redes Ciudadanas y la Fundación Herrera Cabañas.", "estado": "registro", "fecha": "Anunciado el 20 de octubre de 2026", "fuentes": ["criterio-tonatiuh", "milenio-promedio"] },
+      { "nombre": "Liliana Mera Curiel", "trayectoria": "Militancia", "texto": "Trabajadora social por la UAEH y consejera estatal de Morena. Fue síndica jurídica de Pachuca y es alcaldesa suplente.", "estado": "aspiracion", "fecha": "Medida en encuesta del 1 al 4 de diciembre de 2026", "fuentes": ["jornada-encuesta-pachuca"] },
+      { "nombre": "Jorge Alberto Reyes Hernández", "trayectoria": "Gobierno municipal", "texto": "Presidente municipal 2024-2027 y administrador por la UAEH. Fue subsecretario estatal de Infraestructura.", "estado": "registro", "fecha": "Confirmado el 22 de octubre de 2026", "fuentes": ["universal-reyes", "criterio-reyes"] },
+      { "nombre": "Navor Alberto Rojas Mancera", "trayectoria": "Legislativa", "texto": "Politólogo por la UNAM. Fue regidor de Pachuca, diputado federal y senador suplente. Dejó la Odeco en junio para buscar la alcaldía.", "estado": "aspiracion", "fecha": "Anunciado el 16 de junio de 2026", "fuentes": ["quadratin-navor"] }
+    ],
+    "medicion": {
+      "pregunta": "¿Quién le gustaría que fuera el candidato de Morena?",
+      "poblacion": "Simpatizantes de Morena en Pachuca",
+      "levantamiento": "Demoscopia Digital, del 1 al 4 de diciembre de 2026",
+      "datos": [
+        { "etiqueta": "Jorge Reyes", "valor": 42.6 },
+        { "etiqueta": "Liliana Mera", "valor": 8.4 },
+        { "etiqueta": "Tania Meza", "valor": 4.1 },
+        { "etiqueta": "Navor Rojas", "valor": 3.5 },
+        { "etiqueta": "Tonatiuh Herrera", "valor": 1.2 },
+        { "etiqueta": "Otros", "valor": 4.7 },
+        { "etiqueta": "No sabe o no contestó", "valor": 5.3 },
+        { "etiqueta": "Aún no decide", "valor": 30.2 }
+      ],
+      "nota": "La encuesta también midió a la diputada local Tania Meza, que no figura entre los perfiles de esta ficha. No localizamos el tamaño de muestra ni el margen de error en las notas consultadas, así que conviene leer las diferencias pequeñas con reserva.",
+      "fuente": "jornada-encuesta-pachuca"
+    },
+    "otros": [
+      { "texto": "La misma encuesta midió a Benjamín Rico (PVEM), Carolina Viggiano (PRI), Adriana Flores (Movimiento Ciudadano) y Claudia Lilia Luna (PAN). Aparecer en la medición no implica que hayan anunciado una aspiración.", "fuente": "jornada-encuesta-pachuca" }
+    ],
+    "fuentesLamina": "La Jornada Hidalgo, La Silla Rota, Criterio Hidalgo, Proceso y Demoscopia Digital"
+  },
+  {
+    "slug": "atlapexco", "nombre": "Atlapexco", "nombreCorto": "Atlapexco",
+    "corte": "2026-12-22", "publicado": "2026-12-23", "actualizado": "2026-12-23",
+    "lamina": "aspirantes-morena-atlapexco-2027",
+    "resumen": "El Observatorio identificó cinco perfiles que aspiran a la coordinación municipal de Morena en Atlapexco: Rigober Aragón, Cutberto Arriaga, Alipio Flores, Uzai Olivares e Israel San Juan. Los cinco tienen una solicitud de registro reportada.",
+    "lectura": "Los cinco perfiles llegan desde actividades distintas: la empresa, el derecho, la ingeniería y la vida comunitaria. Cutberto Arriaga es el único que ya fue candidato de Morena a la alcaldía, en 2016. El municipio lo gobierna hoy el PT.",
+    "perfiles": [
+      { "nombre": "Rigober Aragón Ramírez", "trayectoria": "Ciudadana", "texto": "Vecino de la cabecera municipal y presidente de un comité de padres de familia.", "estado": "registro", "fecha": "Publicado el 26 de octubre de 2026", "fuentes": ["zunoticia-rigober"] },
+      { "nombre": "Cutberto Arriaga Alvarado", "trayectoria": "Militancia", "texto": "Ingeniero de Huitzotlaco, con trabajo en ecología y biocombustibles. Fue candidato de Morena a la alcaldía en 2016.", "estado": "registro", "fecha": "Publicado el 3 de diciembre de 2026", "fuentes": ["zunoticia-cutberto"] },
+      { "nombre": "Alipio Flores Ordaz", "trayectoria": "Empresa", "texto": "Empresario. Declaró que su proyecto es propio y que lo sostiene con su equipo y sus recursos.", "estado": "registro", "fecha": "Aspiración declarada el 13 de octubre de 2026", "fuentes": ["zunoticia-alipio"] },
+      { "nombre": "Uzai Olivares Tamariz", "trayectoria": "Profesional", "texto": "Licenciado en Derecho.", "estado": "registro", "fecha": "Registro del 13 de octubre de 2026", "fuentes": ["milenio-promedio"] },
+      { "nombre": "Israel San Juan Hernández", "trayectoria": "Comunitaria", "texto": "Licenciado, de la comunidad de Cochotla.", "estado": "registro", "fecha": "Registro del 12 de octubre de 2026", "fuentes": ["milenio-promedio"] }
+    ],
+    "otros": [],
+    "fuentesLamina": "Zunoticia, Visión Huasteca, Balón Huasteco, Milenio, La Crónica de Hoy y prensa local"
+  },
+  {
+    "slug": "jaltocan", "nombre": "Jaltocán", "nombreCorto": "Jaltocán",
+    "corte": "2026-12-22", "publicado": "2026-12-23", "actualizado": "2026-12-23",
+    "lamina": "aspirantes-morena-jaltocan-2027",
+    "resumen": "El Observatorio identificó tres perfiles en torno a la coordinación municipal de Morena en Jaltocán: el alcalde Guillermo Amador Lara, la síndica Benilde Hernández Sánchez y el exregidor Miguel Ángel Monterrubio Dámaso.",
+    "lectura": "Dos perfiles forman parte del gobierno municipal en funciones, que encabeza Morena. El tercero, Miguel Ángel Monterrubio, declaró que su grupo no participa en la administración. A la síndica se le menciona para el caso de que la definición recaiga en una mujer.",
+    "perfiles": [
+      { "nombre": "Guillermo Amador Lara", "trayectoria": "Gobierno municipal", "texto": "Presidente municipal 2024-2027 por Morena. Antes fue alcalde por el PRD.", "estado": "registro", "fecha": "Publicado el 6 de noviembre de 2026", "fuentes": ["criterio-jaltocan"] },
+      { "nombre": "Benilde Hernández Sánchez", "trayectoria": "Cabildo", "texto": "Síndica procuradora, de Matachilillo. Se le menciona si la definición recae en una mujer.", "estado": "aspiracion", "fuentes": [] },
+      { "nombre": "Miguel Ángel Monterrubio Dámaso", "trayectoria": "Comunitaria", "texto": "Exregidor. Declara 18 años de trabajo en barrios y comunidades.", "estado": "registro", "fecha": "Publicado el 5 de diciembre de 2026", "fuentes": ["zunoticia-monterrubio"] }
+    ],
+    "otros": [],
+    "fuentesLamina": "Zunoticia, Criterio Hidalgo, Canal Doce Huejutla, Ayuntamiento de Jaltocán y prensa local"
   }
 ]

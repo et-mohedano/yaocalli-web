@@ -1,0 +1,111 @@
+---
+// Acercamiento a la Huasteca y, debajo, el estado completo para los municipios con ficha en otras regiones.
+// Los municipios con ficha son enlaces, así que funciona sin JavaScript.
+import mapa from '../../data/hidalgo-municipios.json';
+import { municipios, type MunicipioConTerritorio } from '../../data/observatorio';
+
+const ZONA = { x: 560, y: 40, ancho: 370, alto: 340 };
+/** Rótulos que chocarían en su centroide. `guia`: punto del municipio al que apunta la línea. */
+const ROTULOS: Record<string, { x: number; y: number; guia?: [number, number] }> = {
+  'Huejutla de Reyes': { x: 785, y: 166 },
+  Jaltocán: { x: 632, y: 82, guia: [706, 134] },
+};
+
+const enZona = ({ territorio: t }: MunicipioConTerritorio) =>
+  t.cx > ZONA.x && t.cx < ZONA.x + ZONA.ancho && t.cy > ZONA.y && t.cy < ZONA.y + ZONA.alto;
+const huasteca = municipios.filter(enZona);
+const otros = municipios.filter((m) => !enZona(m));
+const conFicha = new Set(municipios.map((m) => m.nombre));
+const vecinos = mapa.municipios.filter((m) => !conFicha.has(m.nombre));
+const rotulo = (m: MunicipioConTerritorio) => ROTULOS[m.nombre] ?? { x: m.territorio.cx, y: m.territorio.cy };
+---
+
+<div>
+  <svg viewBox={`${ZONA.x} ${ZONA.y} ${ZONA.ancho} ${ZONA.alto}`} role="group" aria-label="Mapa de los municipios con ficha en la Huasteca hidalguense" class="w-full h-auto">
+    <g aria-hidden="true">
+      {vecinos.map((m) => <path d={m.path} class="vecino" />)}
+    </g>
+    {huasteca.map((m) => (
+      <a href={`/observatorio/${m.slug}/`} class="con-ficha" aria-label={`${m.nombre}: ${m.perfiles.length} perfiles`}>
+        <path d={m.territorio.path} />
+      </a>
+    ))}
+    <g aria-hidden="true" class="rotulos">
+      {huasteca.map((m) => {
+        const { x, y, guia } = rotulo(m);
+        return (
+          <>
+            {guia && <path d={`M${x + 22} ${y + 20}L${guia[0]} ${guia[1]}`} class="guia" />}
+            <text x={x} y={y}>
+              <tspan x={x} class="nombre">{m.nombreCorto}</tspan>
+              <tspan x={x} dy="14">{m.perfiles.length} perfiles</tspan>
+            </text>
+          </>
+        );
+      })}
+    </g>
+  </svg>
+
+  {otros.length > 0 && (
+    <div class="mt-4 flex items-center gap-5 border-t border-g-700 pt-4">
+      <svg viewBox={mapa.viewBox} aria-hidden="true" class="w-28 h-auto shrink-0">
+        {vecinos.map((m) => <path d={m.path} class="vecino" />)}
+        {municipios.map((m) => <path d={m.territorio.path} class:list={['ficha', { fuera: !enZona(m) }]} />)}
+      </svg>
+      <div class="font-sans">
+        <p class="text-sm text-g-400">En otras regiones del estado</p>
+        <ul class="mt-2 flex flex-wrap gap-2">
+          {otros.map((m) => (
+            <li><a href={`/observatorio/${m.slug}/`} class="inline-flex items-center min-h-11 px-4 rounded-full border border-g-600 text-cal hover:border-barro-pale">{m.nombreCorto}: {m.perfiles.length} perfiles</a></li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  )}
+</div>
+
+<style>
+  .vecino {
+    fill: rgba(127, 165, 147, 0.06);
+    stroke: rgba(127, 165, 147, 0.35);
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+  }
+  .con-ficha path {
+    fill: rgba(140, 74, 47, 0.5);
+    stroke: #c98f72;
+    stroke-width: 1.6;
+    vector-effect: non-scaling-stroke;
+    transition: fill 0.2s ease;
+  }
+  .con-ficha:hover path,
+  .con-ficha:focus-visible path {
+    fill: #8c4a2f;
+    stroke: #efe9de;
+  }
+  .con-ficha:focus-visible {
+    outline: none;
+  }
+  .ficha {
+    fill: rgba(140, 74, 47, 0.5);
+  }
+  .ficha.fuera {
+    fill: #c98f72;
+  }
+  .guia {
+    stroke: #c98f72;
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+  }
+  .rotulos {
+    pointer-events: none;
+    font-family: var(--font-sans);
+    font-size: 11px;
+    fill: #efe9de;
+    text-anchor: middle;
+  }
+  .rotulos .nombre {
+    font-weight: 700;
+    font-size: 13px;
+  }
+</style>

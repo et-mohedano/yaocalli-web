@@ -101,7 +101,7 @@ del manual de identidad (`1_Manual_de_Identidad_Yaocalli.html`):
 37. **Cambio de criterio editorial.** Los documentos 02 y 03 piden un sitio sin nombres de candidatos ni opinión sobre partidos. El cliente
     pidió publicar las láminas del Observatorio, así que `/observatorio/` es la excepción, con criterios visibles y etiquetas descriptivas.
 38. **Perfiles sin nota enlazada.** Los que tienen `"fuentes": []` en `municipios.json` solo se apoyan en la lámina. El equipo debe pasar el
-    enlace original de cada uno. Son 6 en Tlanchinol, 6 en Huazalingo, 3 en Yahualica y 1 en Xochiatipan.
+    enlace original de cada uno. Son 6 en Tlanchinol, 6 en Huazalingo, 3 en Yahualica, 1 en Xochiatipan y 1 en Jaltocán.
 39. **Fechas de Tlanchinol.** La lámina reporta registros en noviembre y diciembre, y el registro municipal cerró el 18 de octubre. Del 18 al
     21 de noviembre hubo otro registro, el distrital local. Confirmar a cuál corresponden Mariana Bautista, Alejandro Agustín y José Luis Medina.
 40. **Gobierno de Tlanchinol.** La lámina dice que gobierna el PAN, y Wikipedia parece indicar Nueva Alianza. El dato se omitió en el HTML.
@@ -112,6 +112,11 @@ del manual de identidad (`1_Manual_de_Identidad_Yaocalli.html`):
 44. **Otros partidos.** Solo Huejutla tiene una aspiración fuera de Morena. Falta la cobertura del resto.
 45. **Actualización.** Morena debe publicar los registros aprobados a más tardar el 31 de diciembre de 2026. Ese día cambian las fichas, la línea
     de proceso y las preguntas frecuentes. Falta asignar responsable.
+46. **Encuesta de Pachuca.** La lámina la llama "medición interna". Es de Demoscopia Digital, entre simpatizantes de Morena, y la prensa también
+    reporta a Tania Meza con 4.1%, que la lámina omite. Falta conseguir muestra y margen de error.
+47. **Atlapexco.** La lámina dice que Alipio Flores formalizó su registro. La nota enlazada solo recoge su aspiración. También afirma que una familia
+    gobernó al menos cinco administraciones, dato sin fuente que se omitió en el HTML.
+48. **Nuevo León.** El paso de 3 a 13 registros viene de la lámina del 23 de diciembre. Falta enlazar el comunicado.
 
 ## Notas técnicas de la construcción
 

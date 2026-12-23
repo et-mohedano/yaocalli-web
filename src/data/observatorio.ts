@@ -37,6 +37,15 @@ export interface MunicipioObservatorio {
   /** Aspiraciones reportadas en otros partidos. */
   otros: { texto: string; fuente: string }[];
   fuentesLamina: string;
+  /** Encuesta publicada por un tercero. Siempre con población, fechas y fuente. */
+  medicion?: {
+    pregunta: string;
+    poblacion: string;
+    levantamiento: string;
+    datos: { etiqueta: string; valor: number }[];
+    nota: string;
+    fuente: string;
+  };
 }
 
 export interface EntidadCoordinaciones {
@@ -48,6 +57,8 @@ export interface EntidadCoordinaciones {
   mujeres?: number;
   hombres?: number;
   otras?: number;
+  /** Cómo nombrar a `otras`, en singular. */
+  otrasEtiqueta?: string;
 }
 
 export const FUENTES: Record<string, { medio: string; titulo: string; url: string }> = {
@@ -111,6 +122,61 @@ export const FUENTES: Record<string, { medio: string; titulo: string; url: strin
     titulo: 'Regidores de Morena denuncian a exalcalde de Xochiatipan ante dirigencia nacional',
     url: 'https://www.eluniversalhidalgo.com.mx/municipios/regidores-de-morena-denuncian-a-exalcalde-de-xochiatipan-ante-dirigencia-nacional/',
   },
+  'jornada-encuesta-pachuca': {
+    medio: 'La Jornada Hidalgo, 7 de diciembre de 2026',
+    titulo: 'Morena y Jorge Reyes encabezan las preferencias rumbo a la elección de Pachuca en 2027',
+    url: 'https://lajornadahidalgo.com/morena-y-jorge-reyes-encabezan-las-preferencias-rumbo-a-la-eleccion-de-pachuca-en-2027/',
+  },
+  'universal-reyes': {
+    medio: 'El Universal Hidalgo, 22 de octubre de 2026',
+    titulo: 'Jorge Reyes se registra en Morena para buscar coordinación en Pachuca',
+    url: 'https://www.eluniversalhidalgo.com.mx/metropoli/jorge-reyes-se-registra-en-morena-para-buscar-coordinacion-en-pachuca/',
+  },
+  'criterio-reyes': {
+    medio: 'Criterio Hidalgo, 22 de octubre de 2026',
+    titulo: 'Jorge Reyes se registra en Morena para buscar continuidad en Pachuca',
+    url: 'https://www.criteriohidalgo.com/noticias/hidalgo/jorge-reyes-se-registra-en-morena-para-buscar-continuidad-en-pachuca',
+  },
+  'criterio-tonatiuh': {
+    medio: 'Criterio Hidalgo, 20 de octubre de 2026',
+    titulo: 'Tonatiuh Herrera busca coordinación de Morena en Pachuca',
+    url: 'https://criteriohidalgo.com/noticias/tonatiuh-herrera-busca-coordinacion-de-morena-en-pachuca',
+  },
+  'quadratin-navor': {
+    medio: 'Quadratín Hidalgo, 16 de junio de 2026',
+    titulo: 'Renuncia Navor Rojas a Profeco; confirma interés por alcaldía de Pachuca',
+    url: 'https://hidalgo.quadratin.com.mx/principal/renuncia-navor-rojas-a-profeco-confirma-interes-por-alcaldia-de-pachuca/',
+  },
+  'zunoticia-rigober': {
+    medio: 'Zunoticia, 26 de octubre de 2026',
+    titulo: 'Se registró Rigober Aragón en el proceso de elección para la Coordinación Municipal',
+    url: 'https://www.zunoticia.com/noticias-de-hidalgo/2026/10/26/se-registro-rigober-aragon-en-el-proceso-de-eleccion-para-la-coordinacion-municipal/',
+  },
+  'zunoticia-cutberto': {
+    medio: 'Zunoticia, 3 de diciembre de 2026',
+    titulo: 'No me he vendido, mantengo mis ideales: Cutberto Arriaga',
+    url: 'https://www.zunoticia.com/noticias-de-hidalgo/2026/12/03/no-me-he-vendido-mantengo-mis-ideales-cutberto-arriaga/',
+  },
+  'zunoticia-alipio': {
+    medio: 'Zunoticia, 13 de octubre de 2026',
+    titulo: 'Acepta Alipio Flores que busca ser Coordinador Municipal de Morena',
+    url: 'https://www.zunoticia.com/noticias-de-hidalgo/2026/10/13/acepta-alipio-flores-que-busca-ser-coordinador-municipal-de-morena/',
+  },
+  'zunoticia-monterrubio': {
+    medio: 'Zunoticia, 5 de diciembre de 2026',
+    titulo: 'Sin cargar culpas ajenas: Monterrubio',
+    url: 'https://www.zunoticia.com/noticias-de-hidalgo/2026/12/05/sin-cargar-culpas-ajenas-monterrubio/',
+  },
+  'criterio-jaltocan': {
+    medio: 'Criterio Hidalgo, 6 de noviembre de 2026',
+    titulo: 'Cabildo de Jaltocán: cinco integrantes no acreditan estudios superiores',
+    url: 'https://criteriohidalgo.com/noticias/hidalgo/cabildo-de-jaltocan-cinco-integrantes-no-acreditan-estudios-superiores',
+  },
+  'reto-puebla': {
+    medio: 'Reto Diario, 23 de diciembre de 2026',
+    titulo: 'Morena publica lista de 100 perfiles aprobados para coordinaciones municipales en Puebla; excluye a la capital',
+    url: 'https://retodiario.com/politica/2026/12/23/morena-publica-lista-de-100-perfiles-aprobados-para-coordinaciones-municipales-en-puebla-excluye-a-la-capital',
+  },
   convocatoria: {
     medio: 'Morena, 6 de octubre de 2026',
     titulo: 'Convocatoria para las coordinaciones municipales en Hidalgo (PDF)',
@@ -160,7 +226,7 @@ export const municipios = (datosMunicipios as MunicipioObservatorio[])
   .map((m) => {
     const territorio = mapa.municipios.find((t) => t.nombre === m.nombre);
     if (!territorio) throw new Error(`Observatorio: "${m.nombre}" no existe en hidalgo-municipios.json`);
-    for (const clave of [...m.perfiles.flatMap((p) => p.fuentes), ...m.otros.map((o) => o.fuente)]) {
+    for (const clave of [...m.perfiles.flatMap((p) => p.fuentes), ...m.otros.map((o) => o.fuente), ...(m.medicion ? [m.medicion.fuente] : [])]) {
       if (!FUENTES[clave]) throw new Error(`Observatorio: falta la fuente "${clave}" (${m.nombre})`);
     }
     return { ...m, territorio };
