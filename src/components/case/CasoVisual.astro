@@ -1,0 +1,159 @@
+---
+// Esquemas ilustrativos de cada caso. Ninguno representa datos ni lugares reales de un cliente.
+import EsquemaIndice from './EsquemaIndice.astro';
+import type { Caso } from '../../data/casos';
+
+interface Props {
+  tipo: Caso['visual'];
+  /** Texto alternativo del esquema. */
+  descripcion: string;
+}
+const { tipo, descripcion } = Astro.props;
+
+const ruta = 'M40 250 C110 230 120 150 200 150 S300 210 360 170 S450 70 560 80';
+const conServicio = [[90, 215], [150, 185], [215, 120], [250, 180], [330, 205], [395, 125], [455, 120], [520, 60]];
+const sinServicio = [[70, 60], [130, 85], [300, 60], [470, 235], [540, 210], [200, 270], [400, 275]];
+
+const tramites = [
+  { x: 110, y: 80, req: [[40, 40], [50, 130], [140, 20]] },
+  { x: 490, y: 80, req: [[560, 40], [550, 130], [450, 20]] },
+  { x: 110, y: 250, req: [[40, 210], [50, 295], [160, 300]] },
+  { x: 490, y: 250, req: [[560, 210], [550, 295], [440, 300]] },
+];
+const fuentes = [
+  { y: 55, nombre: 'Personas usuarias' },
+  { y: 160, nombre: 'Personas instructoras' },
+  { y: 265, nombre: 'Administración' },
+];
+---
+
+{tipo === 'indice' && <EsquemaIndice />}
+
+{tipo !== 'indice' && (
+  <svg viewBox="0 0 600 320" role="img" aria-label={descripcion} class="esquema w-full h-auto">
+    {tipo === 'cobertura' && (
+      <>
+        <path d={ruta} class="area" />
+        <path d={ruta} class="ruta" />
+        {conServicio.map(([x, y]) => <circle cx={x} cy={y} r="8" class="jade" />)}
+        {sinServicio.map(([x, y]) => <circle cx={x} cy={y} r="8" class="hueco" />)}
+        <g transform="translate(20,306)">
+          <circle cx="6" cy="-5" r="6" class="jade" /><text x="20">Población con servicio</text>
+          <circle cx="226" cy="-5" r="6" class="hueco" /><text x="240">Población sin servicio</text>
+          <path d="M430 -5 h28" class="ruta corta" /><text x="468">Ruta con GPS</text>
+        </g>
+      </>
+    )}
+    {tipo === 'red' && (
+      <>
+        {tramites.map((t) => (
+          <>
+            {t.req.map(([x, y]) => <path d={`M${t.x} ${t.y}L${x} ${y}`} class="linea" />)}
+            <path d={`M${t.x} ${t.y}L300 165`} class="linea clave" />
+          </>
+        ))}
+        {tramites.map((t) => (
+          <>
+            {t.req.map(([x, y]) => <circle cx={x} cy={y} r="8" class="gris" />)}
+            <circle cx={t.x} cy={t.y} r="34" class="jade" />
+            <text x={t.x} y={t.y + 5} class="centro claro">Trámite</text>
+          </>
+        ))}
+        <circle cx="300" cy="165" r="52" class="barro" />
+        <text x="300" y="161" class="centro claro">Requisito</text>
+        <text x="300" y="179" class="centro claro">compartido</text>
+      </>
+    )}
+    {tipo === 'triangulacion' && (
+      <>
+        {fuentes.map((f) => (
+          <>
+            <path d={`M200 ${f.y}C250 ${f.y} 240 160 285 160`} class="linea clave" />
+            <rect x="10" y={f.y - 30} width="190" height="60" rx="4" class="caja" />
+            <text x="105" y={f.y + 5} class="centro">{f.nombre}</text>
+          </>
+        ))}
+        <path d="M385 160H430" class="linea clave" />
+        <circle cx="335" cy="160" r="52" class="jade" />
+        <text x="335" y="156" class="centro claro">Contraste</text>
+        <text x="335" y="174" class="centro claro">por dimensión</text>
+        {[150, 118, 86, 54].map((ancho, i) => (
+          <rect x="435" y={92 + i * 36} width={ancho} height="24" rx="3" class:list={[i === 0 ? 'barro' : 'gris']} />
+        ))}
+        <text x="435" y="78">Orden de prioridad</text>
+      </>
+    )}
+  </svg>
+)}
+
+<style>
+  .esquema {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    fill: #33302b;
+  }
+  .centro {
+    text-anchor: middle;
+  }
+  .claro {
+    fill: #ffffff;
+    font-weight: 700;
+  }
+  .jade {
+    fill: #3f6b5a;
+  }
+  .barro {
+    fill: #8c4a2f;
+  }
+  .gris {
+    fill: #b0a99b;
+  }
+  .hueco {
+    fill: #ffffff;
+    stroke: #8a8377;
+    stroke-width: 2;
+  }
+  .caja {
+    fill: #ffffff;
+    stroke: #7fa593;
+    stroke-width: 1.5;
+  }
+  .area,
+  .ruta,
+  .linea {
+    fill: none;
+    stroke-linecap: round;
+  }
+  .area {
+    stroke: rgba(127, 165, 147, 0.35);
+    stroke-width: 92;
+  }
+  .ruta {
+    stroke: #8c4a2f;
+    stroke-width: 5;
+  }
+  .linea {
+    stroke: #b0a99b;
+    stroke-width: 1.5;
+  }
+  .linea.clave {
+    stroke: #8c4a2f;
+    stroke-width: 2.5;
+  }
+  /* La ruta se recorre al entrar en pantalla. Sin soporte, al imprimir o con movimiento reducido se ve completa. */
+  @media screen and (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      .ruta:not(.corta) {
+        stroke-dasharray: 700;
+        animation: recorrer linear both;
+        animation-timeline: view();
+        animation-range: entry 20% cover 45%;
+      }
+    }
+  }
+  @keyframes recorrer {
+    from {
+      stroke-dashoffset: 700;
+    }
+  }
+</style>

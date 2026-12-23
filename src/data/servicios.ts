@@ -21,8 +21,6 @@ export interface Servicio {
   faqs: { pregunta: string; respuesta: string }[];
   casosSlugs: string[];
   publicacionesSlugs: string[];
-  /** referencias públicas reales (dashboard en vivo, etc.), opcional */
-  enlacesEjemplo?: { etiqueta: string; href: string }[];
 }
 
 export const servicios: Servicio[] = [
@@ -112,7 +110,6 @@ export const servicios: Servicio[] = [
     ],
     casosSlugs: ['auditoria-territorial-transporte-movilidad', 'diagnostico-participativo-presupuesto-2027'],
     publicacionesSlugs: ['cuantas-encuestas-hacen-falta-para-medir-un-municipio', 'margen-de-error-nivel-de-confianza-y-efecto-de-diseno'],
-    enlacesEjemplo: [{ etiqueta: 'Ver resultados de un levantamiento municipal en vivo', href: 'https://desdelacomunidad.com/resultadosencuesta/dashboard/' }],
   },
   {
     slug: 'cartografia-y-analisis-territorial',
