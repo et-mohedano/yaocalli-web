@@ -3,6 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import Hero from '../../components/ui/Hero.astro';
 import Portico from '../../components/ui/Portico.astro';
 import FaqAccordion from '../../components/ui/FaqAccordion.astro';
+import BarChart from '../../components/ui/BarChart.astro';
 import MunicipioSilueta from '../../components/ui/MunicipioSilueta.astro';
 import PerfilesGrid from '../../components/observatorio/PerfilesGrid.astro';
 import ProcesoLinea from '../../components/observatorio/ProcesoLinea.astro';
@@ -29,7 +30,7 @@ const imagenAlt = `Observatorio electoral Hidalgo 2027: ${m.perfiles.length} per
 
 const conRegistro = m.perfiles.filter((p) => p.estado === 'registro');
 const agregados = m.perfiles.filter((p) => p.agregado);
-const clavesFuentes = [...new Set([...m.perfiles.flatMap((p) => p.fuentes), ...m.otros.map((o) => o.fuente), ...FUENTES_PROCESO])];
+const clavesFuentes = [...new Set([...m.perfiles.flatMap((p) => p.fuentes), ...m.otros.map((o) => o.fuente), ...(m.medicion ? [m.medicion.fuente] : []), ...FUENTES_PROCESO])];
 const otrosMunicipios = municipios.filter((o) => o.slug !== m.slug);
 
 const faqs = [
@@ -123,6 +124,28 @@ const faqs = [
       )}
     </div>
   </section>
+
+  {m.medicion && (
+    <section class="bg-cal py-14 border-b border-g-300">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 grid lg:grid-cols-5 gap-10">
+        <div class="lg:col-span-2">
+          <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana">Qué dice la encuesta publicada</h2>
+          <dl class="mt-5 space-y-4 font-sans">
+            {[['Pregunta', m.medicion.pregunta], ['A quién se preguntó', m.medicion.poblacion], ['Quién la hizo', m.medicion.levantamiento]].map(([dt, dd]) => (
+              <div><dt class="text-sm text-g-600">{dt}</dt><dd class="text-[17px] text-obsidiana">{dd}</dd></div>
+            ))}
+          </dl>
+          <p class="mt-5 font-sans text-base text-g-700 leading-relaxed">{m.medicion.nota}</p>
+          <p class="mt-3 font-sans text-sm text-g-700">
+            Fuente: <a href={FUENTES[m.medicion.fuente].url} target="_blank" rel="noopener" class="underline">{FUENTES[m.medicion.fuente].medio}</a>. Yaocalli no realizó esta encuesta.
+          </p>
+        </div>
+        <div class="lg:col-span-3 bg-white border border-g-300 rounded-sm p-6">
+          <BarChart datos={m.medicion.datos.map((d) => ({ ...d, valorTexto: `${d.valor}%` }))} max={50} />
+        </div>
+      </div>
+    </section>
+  )}
 
   <section class="bg-cal py-14">
     <div class="max-w-6xl mx-auto px-5 sm:px-8">

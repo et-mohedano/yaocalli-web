@@ -41,16 +41,15 @@ const id = `chart-${Math.random().toString(36).slice(2, 9)}`;
 
 <style>
   .bar-fill {
-    width: 0;
-    transition: width 1s cubic-bezier(0.22, 1, 0.36, 1);
-  }
-  .bar-chart.in-view .bar-fill {
     width: var(--target);
   }
-  @media (prefers-reduced-motion: reduce) {
+  /* La animación parte de cero solo en pantalla, con JavaScript y sin movimiento reducido. */
+  @media screen and (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+    .bar-chart:not(.in-view) .bar-fill {
+      width: 0;
+    }
     .bar-fill {
-      transition: none;
-      width: var(--target);
+      transition: width 1s cubic-bezier(0.22, 1, 0.36, 1);
     }
   }
 </style>

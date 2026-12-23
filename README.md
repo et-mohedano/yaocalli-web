@@ -61,7 +61,8 @@ Las fichas viven en `src/data/observatorio/municipios.json` y la tabla nacional 
 2. Escribe los perfiles en orden alfabético por apellido, con etiquetas descriptivas (actividad o cargo). Usa `registro` solo si hay una solicitud difundida, y `aspiracion` en los demás casos.
 3. Agrega cada nota de prensa a `FUENTES` en `src/data/observatorio.ts` y pon su clave en el perfil. El build falla si una clave no existe.
 4. Cambia `corte` y `actualizado` en cada edición. Conserva `slug` y `publicado`.
-5. Corre `node scripts/build-imagenes-observatorio.mjs` para regenerar las imágenes de compartir.
+5. Si hay una encuesta publicada, usa `medicion` con población, fechas y fuente (ejemplo: Pachuca). El mapa ubica solo a cada municipio. Si un rótulo choca con otro, ajústalo en `ROTULOS` de `MapaFichas.astro`.
+6. Corre `node scripts/build-imagenes-observatorio.mjs` para regenerar las imágenes de compartir.
 
 ## Cómo agregar un caso de estudio
 

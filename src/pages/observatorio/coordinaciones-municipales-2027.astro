@@ -67,7 +67,8 @@ const imagen = '/images/observatorio/coordinaciones-municipales-2027.png';
       <TablaCoordinaciones entidades={entidades} />
       <p class="mt-4 font-sans text-base text-g-700">
         Fuente: base Yaocalli y documentos del Comité Ejecutivo Nacional de Morena. Una coordinación no equivale a candidatura.
-        En la Ciudad de México el universo son las 16 alcaldías.
+        En la Ciudad de México el universo son las 16 alcaldías. Sobre Puebla puede consultar la nota de{' '}
+        <a href={FUENTES['reto-puebla'].url} target="_blank" rel="noopener" class="underline">Reto Diario</a>.
       </p>
     </div>
   </section>
@@ -91,7 +92,7 @@ const imagen = '/images/observatorio/coordinaciones-municipales-2027.png';
           <li>
             <div class="flex justify-between gap-3 text-base">
               <span class="font-medium text-obsidiana">{e.nombre}</span>
-              <span class="text-g-700 tabular-nums">{e.mujeres} mujeres, {e.hombres} {e.hombres === 1 ? 'hombre' : 'hombres'}{e.otras ? `, ${e.otras} persona muxe` : ''}</span>
+              <span class="text-g-700 tabular-nums">{e.mujeres} mujeres, {e.hombres} {e.hombres === 1 ? 'hombre' : 'hombres'}{e.otras ? `, ${e.otras} ${e.otrasEtiqueta}` : ''}</span>
             </div>
             <div class="mt-1.5 flex h-4 gap-0.5 rounded-sm overflow-hidden" aria-hidden="true">
               <div class="bg-barro" style={`width:${e.pct}%`}></div>
@@ -108,8 +109,8 @@ const imagen = '/images/observatorio/coordinaciones-municipales-2027.png';
     <div class="max-w-6xl mx-auto px-5 sm:px-8">
       <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana mb-6">Láminas del corte</h2>
       <div class="grid lg:grid-cols-2 gap-8">
-        <Lamina nombre="coordinaciones-municipales-2027-lamina-1" alt="Lámina 1 de 2: registros aprobados de Aguascalientes a Jalisco, 365 registros en 12 entidades" pie="Lámina 1 de 2, de Aguascalientes a Jalisco." />
-        <Lamina nombre="coordinaciones-municipales-2027-lamina-2" alt="Lámina 2 de 2: registros aprobados de Morelos a Yucatán, 228 registros en 11 entidades" pie="Lámina 2 de 2, de Morelos a Yucatán." />
+        <Lamina nombre="coordinaciones-municipales-2027-lamina-1" alt="Lámina 1 de 2: registros aprobados de Aguascalientes a Jalisco, 367 registros en 12 entidades" pie="Lámina 1 de 2, de Aguascalientes a Jalisco." />
+        <Lamina nombre="coordinaciones-municipales-2027-lamina-2" alt="Lámina 2 de 2: registros aprobados de Morelos a Yucatán, 338 registros en 12 entidades" pie="Lámina 2 de 2, de Morelos a Yucatán." />
       </div>
     </div>
   </section>

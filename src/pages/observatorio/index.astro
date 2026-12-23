@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import Hero from '../../components/ui/Hero.astro';
 import Portico from '../../components/ui/Portico.astro';
 import FaqAccordion from '../../components/ui/FaqAccordion.astro';
-import MapaHuasteca from '../../components/observatorio/MapaHuasteca.astro';
+import MapaFichas from '../../components/observatorio/MapaFichas.astro';
 import ProcesoLinea from '../../components/observatorio/ProcesoLinea.astro';
 import { ESTADOS, TOTAL_PERFILES, coordinaciones, fechaLarga, municipios } from '../../data/observatorio';
 import { jsonLdFaq, jsonLdMigas } from '../../utils/seo';
@@ -34,7 +34,7 @@ const faqs = [
       <div>
         <p class="font-sans text-lg sm:text-xl text-g-400 leading-relaxed">
           Conozca quién aspira a coordinar su municipio, de dónde viene cada perfil y qué fuente lo respalda.
-          Empezamos con cinco municipios de la Huasteca.
+          Las fichas cubren la Huasteca y Pachuca, y sumamos municipios conforme hay información pública.
         </p>
         <dl class="mt-8 grid grid-cols-3 gap-4 font-sans">
           <div class="flex flex-col-reverse justify-end"><dt class="text-sm text-g-400">municipios con ficha</dt><dd class="font-bold text-4xl text-barro-pale">{municipios.length}</dd></div>
@@ -43,7 +43,7 @@ const faqs = [
         </dl>
         <p class="mt-6 font-sans text-sm text-g-400">Actualizado el {fechaLarga(ultimaActualizacion)}</p>
       </div>
-      <MapaHuasteca />
+      <MapaFichas />
     </div>
   </Hero>
 
