@@ -8,7 +8,7 @@
     { "nombre": "Campeche", "registros": 13, "universo": 13, "patron": "Cobertura completa", "detalle": "El registro de Hecelchakán completa la lista." },
     { "nombre": "Chiapas", "registros": 91, "universo": 124, "patron": "Mayoría femenina", "detalle": "57 mujeres y 34 hombres. El nuevo bloque incluye Tuxtla Gutiérrez y Tapachula.", "mujeres": 57, "hombres": 34 },
     { "nombre": "Chihuahua", "registros": 36, "universo": 67, "patron": "Mayoría femenina", "detalle": "19 mujeres y 17 hombres en la lista del 21 de diciembre.", "mujeres": 19, "hombres": 17 },
-    { "nombre": "Ciudad de México", "registros": 8, "universo": 16, "patron": "Continuidad municipal", "detalle": "7 alcaldes en funciones y una diputada federal." },
+    { "nombre": "Ciudad de México", "registros": 10, "universo": 16, "patron": "Publicación escalonada", "detalle": "Se suman Xochimilco y Tláhuac a 8 registros previos." },
     { "nombre": "Coahuila", "registros": 28, "universo": 38, "patron": "Paridad", "detalle": "14 mujeres y 14 hombres en la lista corregida.", "mujeres": 14, "hombres": 14 },
     { "nombre": "Colima", "registros": 6, "universo": 10, "patron": "Experiencia pública", "detalle": "Perfiles con cargos públicos actuales o recientes." },
     { "nombre": "Estado de México", "registros": 5, "universo": 125, "patron": "Continuidad metropolitana", "detalle": "5 presidentes municipales en funciones." },
