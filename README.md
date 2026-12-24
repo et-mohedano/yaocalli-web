@@ -62,7 +62,8 @@ Las fichas viven en `src/data/observatorio/municipios.json` y la tabla nacional 
 3. Agrega cada nota de prensa a `FUENTES` en `src/data/observatorio.ts` y pon su clave en el perfil. El build falla si una clave no existe.
 4. Cambia `corte` y `actualizado` en cada edición. Conserva `slug` y `publicado`.
 5. Si hay una encuesta publicada, usa `medicion` con población, fechas y fuente (ejemplo: Pachuca). El mapa ubica solo a cada municipio. Si un rótulo choca con otro, ajústalo en `ROTULOS` de `MapaFichas.astro`.
-6. Corre `node scripts/build-imagenes-observatorio.mjs` para regenerar las imágenes de compartir.
+6. Si Morena aprueba un registro en Hidalgo, agrégalo a `aprobados-hidalgo.json` (en orden alfabético por municipio), ajusta `mujeres` y `hombres`, y actualiza la fila de Hidalgo en `coordinaciones.json`. Si el municipio tiene ficha, cambia el `estado` del perfil a `aprobado`. Si la lámina es de una fecha anterior, guárdala en `corteLamina`.
+7. Corre `node scripts/build-imagenes-observatorio.mjs` para regenerar las imágenes de compartir.
 
 ## Cómo agregar un caso de estudio
 

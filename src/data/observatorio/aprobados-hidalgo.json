@@ -1,0 +1,24 @@
+{
+  "corte": "2026-12-23",
+  "publicado": "2026-12-23",
+  "actualizado": "2026-12-23",
+  "mujeres": 8,
+  "hombres": 7,
+  "perfiles": [
+    { "municipio": "Actopan", "nombre": "Miguel Ángel Moreno Zamora", "trayectoria": "Diputación local", "texto": "Diputado local de Morena por el Distrito VIII y presidente de la Comisión de Hacienda. Es maestro en Alta Dirección y fue secretario general municipal.", "fuentes": ["ieeh-diputaciones", "criterio-comisiones"] },
+    { "municipio": "Atitalaquia", "nombre": "Claudia Arisbée Sandoval Ramírez", "trayectoria": "Presidencia municipal", "texto": "Presidenta municipal 2024-2027 por Morena. Su gestión reporta obra pública en Tlamaco, Dendho y San José Bojay.", "fuentes": [] },
+    { "municipio": "Cuautepec de Hinojosa", "nombre": "María Nancy Hernández Escamilla", "trayectoria": "Cabildo", "texto": "Maestra y síndica hacendaria, electa en la elección extraordinaria de diciembre de 2024. Preside la Comisión de Hacienda del Cabildo.", "fuentes": [] },
+    { "municipio": "Francisco I. Madero", "nombre": "Juan José Pérez Camargo", "trayectoria": "Otra trayectoria", "texto": "Licenciado. Presidió el Concejo Municipal Interino en 2020, cuando la pandemia aplazó la elección.", "fuentes": ["milenio-concejos"] },
+    { "municipio": "Huichapan", "nombre": "Yeymi Yadira Solís Zavala", "trayectoria": "Presidencia municipal", "texto": "Presidenta municipal en funciones y maestra en Educación. Participó en su comité seccional y en la defensa del voto.", "fuentes": ["huichapan-presupuesto"] },
+    { "municipio": "Mineral de la Reforma", "nombre": "Hilda Miranda Miranda", "trayectoria": "Diputación local", "texto": "Diputada local de Morena por el Distrito XVII. Preside la Comisión de Asuntos Urbanos y Metropolitanos. Fue regidora y diputada federal, y militó en el PRD hasta 2019.", "fuentes": ["ieeh-diputaciones"] },
+    { "municipio": "Mixquiahuala de Juárez", "nombre": "Heriberto Cruz Aguilar", "trayectoria": "Cabildo", "texto": "Médico veterinario zootecnista y regidor 2024-2027. Llegó al Cabildo por Movimiento Ciudadano y dejó ese partido en octubre de 2026.", "fuentes": [] },
+    { "municipio": "San Salvador", "nombre": "Juan Carlos Escamilla Jiménez", "trayectoria": "Otra trayectoria", "texto": "Ingeniero civil por la UNAM. Refiere experiencia en gasoductos, administración pública y consultoría a ayuntamientos en finanzas e ingresos.", "fuentes": [] },
+    { "municipio": "Santiago Tulantepec de Lugo Guerrero", "nombre": "Ma. Yanet Fernández Fernández", "trayectoria": "Presidencia municipal", "texto": "Presidenta municipal 2024-2027, electa por Morena y Nueva Alianza.", "fuentes": [] },
+    { "municipio": "Tecozautla", "nombre": "Marisol Prieto Avendaño", "trayectoria": "Presidencia municipal", "texto": "Presidenta municipal por Morena y Nueva Alianza, con estudios en filosofía y derecho. Fue regidora, diputada federal suplente y candidata a la alcaldía en 2020.", "fuentes": [] },
+    { "municipio": "Tepehuacán de Guerrero", "nombre": "Francisco Martínez Enríquez", "trayectoria": "Presidencia municipal", "texto": "Presidente municipal por Morena y Nueva Alianza, originario de Acoxcatlán. Fue director de Gobernación y de Obras Públicas.", "fuentes": ["criterio-tepehuacan"] },
+    { "municipio": "Tepeji del Río de Ocampo", "nombre": "Aldo Meza Hernández", "trayectoria": "Diputación local", "texto": "Cirujano dentista y diputado local de Morena por el Distrito XV. Preside la Comisión de Planeación y Prospectiva.", "fuentes": ["ieeh-diputaciones"] },
+    { "municipio": "Tezontepec de Aldama", "nombre": "Pompeyo Aguilar Ortiz", "trayectoria": "Cabildo", "texto": "Abogado, empresario inmobiliario y regidor. En 2024 compitió por la alcaldía como candidato independiente.", "fuentes": [] },
+    { "municipio": "Tlanchinol", "nombre": "Lizeth Dalila Guillermo Tolentino", "trayectoria": "Cabildo", "texto": "Ingeniera y regidora de Morena 2024-2027.", "fuentes": ["criterio-guillermo"] },
+    { "municipio": "Tlaxcoapan", "nombre": "Yolanda Cruz Jiménez", "trayectoria": "Por documentar", "texto": "No localizamos información pública sobre su trayectoria. Si tiene una fuente, puede enviarla desde la página de contacto.", "fuentes": [] }
+  ]
+}

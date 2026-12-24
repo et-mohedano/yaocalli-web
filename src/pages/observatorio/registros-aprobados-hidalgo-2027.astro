@@ -1,0 +1,248 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Hero from '../../components/ui/Hero.astro';
+import Portico from '../../components/ui/Portico.astro';
+import BarChart from '../../components/ui/BarChart.astro';
+import FaqAccordion from '../../components/ui/FaqAccordion.astro';
+import Lamina from '../../components/observatorio/Lamina.astro';
+import ProcesoLinea from '../../components/observatorio/ProcesoLinea.astro';
+import { ESTADOS, FUENTES, FUENTES_PROCESO, RUTA_APROBADOS as ruta, aprobados, fechaLarga, municipios } from '../../data/observatorio';
+import { ORGANIZACION } from '../../data/organizacion';
+import mapa from '../../data/hidalgo-municipios.json';
+import { jsonLdArticulo, jsonLdFaq, jsonLdMigas } from '../../utils/seo';
+
+const { perfiles, mujeres, hombres } = aprobados;
+const total = perfiles.length;
+const totalMunicipios = mapa.municipios.length;
+const conRegistro = new Set(perfiles.map((p) => p.municipio));
+const fichas = new Map(municipios.map((m) => [m.nombre, m.slug]));
+
+const conteo = new Map<string, number>();
+for (const p of perfiles) conteo.set(p.trayectoria, (conteo.get(p.trayectoria) ?? 0) + 1);
+const grupos = [...conteo].sort((a, b) => b[1] - a[1]);
+const enCargo = ['Presidencia municipal', 'Cabildo', 'Diputación local'].reduce((n, g) => n + (conteo.get(g) ?? 0), 0);
+
+const clavesFuentes = [...new Set(['jornada-aprobados', 'milenio-aprobados', ...perfiles.flatMap((p) => p.fuentes), ...FUENTES_PROCESO])];
+
+const titulo = `Registros aprobados por Morena en Hidalgo: ${total} coordinaciones municipales rumbo a 2027`;
+const descripcion = `Morena aprobó ${total} registros para coordinaciones municipales en Hidalgo el 23 de diciembre de 2026. Consulte nombres, municipios y trayectoria.`;
+const imagen = '/images/observatorio/registros-aprobados-hidalgo-2027.png';
+
+const faqs = [
+  { pregunta: '¿Qué municipios de Hidalgo tienen registro aprobado?', respuesta: `${perfiles.map((p) => `${p.municipio} (${p.nombre})`).join(', ')}.` },
+  { pregunta: '¿Quienes aparecen en la lista ya son candidatos?', respuesta: 'No. Una coordinación es un encargo de organización dentro del partido. La dirigencia estatal de Morena aclaró que obtenerla no garantiza la candidatura a la presidencia municipal.' },
+  { pregunta: '¿Cuándo se conocerán los municipios que faltan?', respuesta: `Faltan ${totalMunicipios - total} de los ${totalMunicipios} municipios. La convocatoria fija el 31 de diciembre de 2026 como fecha límite. Milenio reporta que la dirigencia nacional no dio una fecha, y que en el estado se habla de enero.` },
+  { pregunta: '¿Por qué circulan listas con otros nombres?', respuesta: 'El 21 de diciembre la dirigencia estatal pidió desestimar las listas que circulaban en redes. Esta página usa la lista del 23 de diciembre, que varios medios atribuyen a la Comisión Nacional de Elecciones.' },
+];
+---
+
+<Layout
+  title="Registros aprobados de Morena en Hidalgo 2027 | Yaocalli"
+  description={descripcion}
+  imagen={imagen}
+  imagenAlt={`Mapa de Hidalgo con los ${total} municipios que tienen registro aprobado`}
+  articulo={{ publicado: aprobados.publicado, modificado: aprobados.actualizado }}
+  jsonLd={[
+    jsonLdArticulo({
+      titulo,
+      descripcion,
+      fechaPublicacion: aprobados.publicado,
+      fechaModificacion: aprobados.actualizado,
+      autor: ORGANIZACION.nombre,
+      ruta,
+      imagen,
+    }),
+    jsonLdMigas([{ nombre: 'Observatorio', ruta: '/observatorio/' }, { nombre: 'Registros aprobados en Hidalgo', ruta }]),
+    jsonLdFaq(faqs),
+  ]}
+>
+  <Hero class="py-14" containerClass="max-w-6xl mx-auto px-5 sm:px-8" segments={[{ text: titulo }]} titleClass="text-3xl sm:text-4xl max-w-3xl">
+    <p slot="eyebrow" class="font-sans text-sm font-medium mb-3 text-g-400">
+      <a href="/observatorio/" class="text-barro-pale hover:underline">Observatorio</a> / Registros aprobados en Hidalgo
+    </p>
+    <div class="mt-6 grid lg:grid-cols-2 gap-10 items-start">
+      <div>
+        <p class="font-sans text-lg sm:text-xl text-g-300 leading-relaxed">
+          Consulte quién tiene registro aprobado en su municipio y de dónde viene. La Comisión Nacional de Elecciones publicó la primera lista el {fechaLarga(aprobados.corte)}.
+        </p>
+        <dl class="mt-8 grid grid-cols-3 gap-4 font-sans">
+          <div class="flex flex-col-reverse justify-end"><dt class="text-sm text-g-400">de {totalMunicipios} municipios</dt><dd class="font-bold text-4xl sm:text-5xl text-barro-pale">{total}</dd></div>
+          <div class="flex flex-col-reverse justify-end"><dt class="text-sm text-g-400">mujeres</dt><dd class="font-bold text-4xl sm:text-5xl text-barro-pale">{mujeres}</dd></div>
+          <div class="flex flex-col-reverse justify-end"><dt class="text-sm text-g-400">hombres</dt><dd class="font-bold text-4xl sm:text-5xl text-barro-pale">{hombres}</dd></div>
+        </dl>
+        <p class="mt-6 font-sans text-sm text-g-400">
+          Fecha de corte: <time datetime={aprobados.corte}>{fechaLarga(aprobados.corte)}</time>
+        </p>
+      </div>
+      <div>
+        <svg viewBox={mapa.viewBox} role="group" aria-label="Mapa de Hidalgo con los municipios que tienen registro aprobado" class="w-full max-w-lg mx-auto h-auto">
+          <g aria-hidden="true">
+            {mapa.municipios.filter((m) => !conRegistro.has(m.nombre)).map((m) => <path d={m.path} class="vecino" />)}
+          </g>
+          {perfiles.map((p, i) => (
+            <a href={`#registro-${i + 1}`} class="aprobado" aria-label={`${p.municipio}: ${p.nombre}`}>
+              <title>{p.municipio}: {p.nombre}</title>
+              <path d={p.territorio.path} />
+              <text x={p.territorio.cx} y={p.territorio.cy + 8} aria-hidden="true">{i + 1}</text>
+            </a>
+          ))}
+        </svg>
+        <p class="mt-3 hidden sm:block text-center font-sans text-sm text-g-400">Los números corresponden a las tarjetas de abajo.</p>
+      </div>
+    </div>
+  </Hero>
+
+  <section class="bg-cal py-14">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana">Perfiles por municipio</h2>
+      <p class="mt-2 mb-6 font-sans text-g-700">En orden alfabético por municipio. Un registro aprobado no equivale a una candidatura.</p>
+      <ol class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        {perfiles.map((p, i) => (
+          <li id={`registro-${i + 1}`} class="tarjeta scroll-mt-28 flex flex-col bg-white border border-g-300 rounded-sm p-6">
+            <div class="flex items-start gap-4">
+              <span class="shrink-0 w-12 h-12 rounded-full bg-jade-deep text-cal font-serif font-bold text-xl flex items-center justify-center" aria-hidden="true">{i + 1}</span>
+              <div>
+                <p class="font-sans text-sm font-medium text-barro-deep">{p.municipio}</p>
+                <h3 class="mt-0.5 font-serif font-bold text-xl text-obsidiana leading-tight">{p.nombre}</h3>
+              </div>
+            </div>
+            <p class="mt-4 font-sans text-[17px] text-g-700 leading-relaxed">{p.texto}</p>
+            <div class="mt-auto pt-5 font-sans text-sm text-g-600">
+              <p><span class="inline-block rounded-full px-2.5 py-0.5 font-medium bg-jade-wash text-jade-deep">{p.trayectoria}</span></p>
+              {p.trayectoria !== 'Por documentar' && <p class="mt-2">
+                Trayectoria:{' '}
+                {p.fuentes.length > 0
+                  ? p.fuentes.map((clave, j) => (
+                      <>
+                        {j > 0 && ', '}
+                        <a href={FUENTES[clave].url} target="_blank" rel="noopener" class="underline text-barro-deep" title={FUENTES[clave].titulo}>{FUENTES[clave].medio.split(',')[0]}</a>
+                      </>
+                    ))
+                  : 'recopilación de Yaocalli en fuentes abiertas'}
+              </p>}
+              {fichas.has(p.municipio) && (
+                <p class="mt-2"><a href={`/observatorio/${fichas.get(p.municipio)}/`} class="underline text-barro-deep">Ver la ficha de {p.municipio}</a></p>
+              )}
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="bg-white py-14 border-y border-g-300">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-10">
+      <div>
+        <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana">De qué cargo viene cada perfil</h2>
+        <p class="mt-4 text-lg text-g-800 leading-relaxed">
+          {enCargo} de los {total} perfiles ocupan hoy un cargo de elección: {conteo.get('Presidencia municipal')} gobiernan su municipio, {conteo.get('Cabildo')} integran
+          un cabildo y {conteo.get('Diputación local')} están en el Congreso del estado.
+        </p>
+        <p class="mt-4 text-g-800 leading-relaxed">
+          Dos perfiles llegaron desde otra vía electoral: en Mixquiahuala, un regidor que entró por Movimiento Ciudadano, y en Tezontepec de Aldama, quien compitió como independiente en 2024.
+        </p>
+      </div>
+      <div class="bg-cal border border-g-300 rounded-sm p-6">
+        <BarChart datos={grupos.map(([etiqueta, valor]) => ({ etiqueta, valor }))} />
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-cal py-14">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana mb-8">En qué va el proceso</h2>
+      <ProcesoLinea />
+    </div>
+  </section>
+
+  <section class="bg-white py-14 border-y border-g-300">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana mb-6">Láminas de los registros aprobados</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        {[0, 1, 2].map((i) => {
+          const grupo = perfiles.slice(i * 5, i * 5 + 5);
+          return (
+            <Lamina
+              nombre={`registros-aprobados-hidalgo-2027-lamina-${i + 1}`}
+              alt={`Lámina ${i + 1} de 3: registros aprobados en ${grupo.map((p) => p.municipio).join(', ')}`}
+              pie={`Lámina ${i + 1} de 3, de ${grupo[0].municipio} a ${grupo.at(-1)!.municipio}.`}
+            />
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-cal py-14">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-12">
+      <div>
+        <h2 class="font-serif font-bold text-2xl text-obsidiana mb-6">Preguntas frecuentes</h2>
+        <FaqAccordion items={faqs} />
+      </div>
+      <div class="font-sans">
+        <h2 class="font-serif font-bold text-2xl text-obsidiana mb-6">Fuentes y criterios</h2>
+        <ul class="space-y-3 text-base">
+          {clavesFuentes.map((clave) => (
+            <li>
+              <a href={FUENTES[clave].url} target="_blank" rel="noopener" class="underline">{FUENTES[clave].titulo}</a>
+              <span class="block text-sm text-g-600">{FUENTES[clave].medio}</span>
+            </li>
+          ))}
+        </ul>
+        <p class="mt-5 text-sm text-g-700"><strong class="font-medium">{ESTADOS.aprobado.etiqueta}:</strong> {ESTADOS.aprobado.significado}</p>
+        <p class="mt-5 text-base text-g-700">
+          Si hay un dato por corregir, <a href="/contacto/" class="underline">escríbanos con el enlace a la fuente</a>.
+          También puede ver las <a href="/observatorio/" class="underline">fichas por municipio</a> y el <a href="/observatorio/coordinaciones-municipales-2027/" class="underline">avance nacional</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <Portico
+    titulo="Conozca qué piensa la gente en su municipio"
+    texto="Medimos conocimiento, imagen y prioridades con encuestas municipales de método auditable."
+    cta={{ etiqueta: 'Solicitar propuesta', href: '/contacto/' }}
+  />
+</Layout>
+
+<style>
+  .vecino {
+    fill: rgba(127, 165, 147, 0.06);
+    stroke: rgba(127, 165, 147, 0.35);
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+  }
+  .aprobado path {
+    fill: #8c4a2f;
+    stroke: #c98f72;
+    stroke-width: 1.4;
+    vector-effect: non-scaling-stroke;
+    transition: fill 0.2s ease;
+  }
+  .aprobado:hover path,
+  .aprobado:focus-visible path {
+    fill: #a65a3b;
+    stroke: #efe9de;
+  }
+  .aprobado:focus-visible {
+    outline: none;
+  }
+  .aprobado text {
+    font-family: var(--font-sans);
+    font-weight: 700;
+    font-size: 25px;
+    fill: #efe9de;
+    text-anchor: middle;
+    pointer-events: none;
+  }
+  /* A ese ancho los números quedan ilegibles. Las tarjetas siguen el mismo orden. */
+  @media (max-width: 639px) {
+    .aprobado text {
+      display: none;
+    }
+  }
+  .tarjeta:target {
+    border-color: var(--color-barro);
+    box-shadow: 0 0 0 1px var(--color-barro);
+  }
+</style>

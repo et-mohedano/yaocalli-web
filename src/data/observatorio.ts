@@ -3,10 +3,11 @@
 // Cómo agregar o actualizar un municipio: ver README.md.
 import datosMunicipios from './observatorio/municipios.json';
 import datosCoordinaciones from './observatorio/coordinaciones.json';
+import datosAprobados from './observatorio/aprobados-hidalgo.json';
 import mapa from './hidalgo-municipios.json';
 
-/** `registro`: la persona o la prensa difundió su solicitud. `aspiracion`: se reporta el interés, sin solicitud difundida. */
-export type EstadoPerfil = 'registro' | 'aspiracion';
+/** `aprobado`: está en la lista oficial del partido. `registro`: la persona o la prensa difundió su solicitud. `aspiracion`: se reporta el interés, sin solicitud difundida. */
+export type EstadoPerfil = 'aprobado' | 'registro' | 'aspiracion';
 
 export interface Perfil {
   nombre: string;
@@ -26,6 +27,8 @@ export interface MunicipioObservatorio {
   nombre: string;
   nombreCorto: string;
   corte: string;
+  /** Corte impreso en la lámina, si la ficha se actualizó después. */
+  corteLamina?: string;
   publicado: string;
   actualizado: string;
   /** Nombre de archivo en src/assets/observatorio/, sin extensión. */
@@ -182,6 +185,46 @@ export const FUENTES: Record<string, { medio: string; titulo: string; url: strin
     titulo: 'Morena publica lista de 100 perfiles aprobados para coordinaciones municipales en Puebla; excluye a la capital',
     url: 'https://retodiario.com/politica/2026/12/23/morena-publica-lista-de-100-perfiles-aprobados-para-coordinaciones-municipales-en-puebla-excluye-a-la-capital',
   },
+  'jornada-aprobados': {
+    medio: 'La Jornada Hidalgo, 23 de diciembre de 2026',
+    titulo: 'Morena aprueba registros para coordinaciones en 15 municipios de Hidalgo',
+    url: 'https://lajornadahidalgo.com/morena-aprueba-registros-para-coordinaciones-en-15-municipios-de-hidalgo/',
+  },
+  'milenio-aprobados': {
+    medio: 'Milenio, 23 de diciembre de 2026',
+    titulo: 'Define Morena Hidalgo los primeros 15 coordinadores municipales para encarar comicios de 2027',
+    url: 'https://www.milenio.com/politica/morena-hidalgo-15-coordinadores-municipales-2027',
+  },
+  'ieeh-diputaciones': {
+    medio: 'Instituto Estatal Electoral de Hidalgo',
+    titulo: 'Integración de la LXVI Legislatura del Congreso local 2024-2027 (PDF)',
+    url: 'https://ieehidalgo.org.mx/images/procesos/Proceso_2023-2024/Fin/Integracion_Diputaciones_2024.pdf',
+  },
+  'criterio-comisiones': {
+    medio: 'Criterio Hidalgo',
+    titulo: '¿Cuántas comisiones del Congreso de Hidalgo presidirán Morena y sus aliados?',
+    url: 'https://criteriohidalgo.com/noticias/hidalgo/cuantas-comisiones-del-congreso-de-hidalgo-presidiran-morena-y-sus-aliados',
+  },
+  'milenio-concejos': {
+    medio: 'Milenio',
+    titulo: 'Concejos municipales: conoce a los integrantes que han sido definidos',
+    url: 'https://www.milenio.com/politica/concejos-municipales-conoce-a-los-integrantes-que-han-sido-definidos',
+  },
+  'huichapan-presupuesto': {
+    medio: 'Ayuntamiento de Huichapan',
+    titulo: 'Presupuesto de Egresos 2025 (PDF)',
+    url: 'https://www.huichapan.gob.mx/contable/2025/files/PresupuestodeEgresos2025.pdf',
+  },
+  'criterio-tepehuacan': {
+    medio: 'Criterio Hidalgo',
+    titulo: 'Exige el alcalde trabajo constante de regidores',
+    url: 'https://criteriohidalgo.com/noticias/hidalgo/exige-el-alcalde-trabajo-constante-de-regidores',
+  },
+  'criterio-guillermo': {
+    medio: 'Criterio Hidalgo',
+    titulo: 'Hay “aviadores” en la alcaldía de Tlanchinol, acusa regidora',
+    url: 'https://criteriohidalgo.com/noticias/regiones/huasteca/hay-aviadores-en-la-alcaldia-de-tlanchinol-acusa-regidora',
+  },
   convocatoria: {
     medio: 'Morena, 6 de octubre de 2026',
     titulo: 'Convocatoria para las coordinaciones municipales en Hidalgo (PDF)',
@@ -205,9 +248,13 @@ export const FUENTES: Record<string, { medio: string; titulo: string; url: strin
 };
 
 /** Respaldan el calendario del proceso, común a todos los municipios. */
-export const FUENTES_PROCESO = ['convocatoria', 'criterio-convocatoria', 'vanguardia-convocatoria', 'silla-desmiente'];
+export const FUENTES_PROCESO = ['convocatoria', 'criterio-convocatoria', 'vanguardia-convocatoria', 'silla-desmiente', 'jornada-aprobados', 'milenio-aprobados'];
 
 export const ESTADOS: Record<EstadoPerfil, { etiqueta: string; significado: string }> = {
+  aprobado: {
+    etiqueta: 'Registro aprobado',
+    significado: 'La Comisión Nacional de Elecciones de Morena publicó su registro para la coordinación. La candidatura se define en otro proceso.',
+  },
   registro: {
     etiqueta: 'Solicitud difundida',
     significado: 'La persona o la prensa hizo pública su solicitud de registro. Falta que el partido la apruebe.',
@@ -221,9 +268,22 @@ export const ESTADOS: Record<EstadoPerfil, { etiqueta: string; significado: stri
 export const PROCESO: { fecha: string; titulo: string; texto: string; hecho: boolean }[] = [
   { fecha: '6 de octubre de 2026', titulo: 'Convocatoria', texto: 'El Comité Ejecutivo Nacional de Morena aprueba la convocatoria para Hidalgo.', hecho: true },
   { fecha: '8 al 18 de octubre', titulo: 'Registro en línea', texto: 'Cada persona puede solicitar una sola coordinación municipal.', hecho: true },
-  { fecha: '21 de diciembre', titulo: 'Sin lista oficial en Hidalgo', texto: 'La dirigencia estatal pide desestimar las listas que circulan en redes.', hecho: true },
-  { fecha: '31 de diciembre', titulo: 'Fecha límite', texto: 'Plazo para que Morena publique los registros aprobados en morena.org.', hecho: false },
+  { fecha: '21 de diciembre', titulo: 'Listas desmentidas', texto: 'La dirigencia estatal pide desestimar las listas que circulan en redes.', hecho: true },
+  { fecha: '23 de diciembre', titulo: 'Primera lista oficial', texto: 'La Comisión Nacional de Elecciones publica 15 registros aprobados en Hidalgo.', hecho: true },
+  { fecha: '31 de diciembre', titulo: 'Fecha límite', texto: 'Plazo de la convocatoria para publicar los registros aprobados. Faltan 69 municipios.', hecho: false },
 ];
+
+/** Primera lista oficial de Hidalgo, en orden alfabético por municipio. */
+export const aprobados = {
+  ...datosAprobados,
+  perfiles: datosAprobados.perfiles.map((p) => {
+    const territorio = mapa.municipios.find((t) => t.nombre === p.municipio);
+    if (!territorio) throw new Error(`Observatorio: "${p.municipio}" no existe en hidalgo-municipios.json`);
+    for (const clave of p.fuentes) if (!FUENTES[clave]) throw new Error(`Observatorio: falta la fuente "${clave}" (${p.municipio})`);
+    return { ...p, territorio };
+  }),
+};
+export const RUTA_APROBADOS = '/observatorio/registros-aprobados-hidalgo-2027/';
 
 const comparar = new Intl.Collator('es-MX').compare;
 

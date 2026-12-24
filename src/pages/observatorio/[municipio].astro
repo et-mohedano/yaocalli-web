@@ -8,7 +8,7 @@ import MunicipioSilueta from '../../components/ui/MunicipioSilueta.astro';
 import PerfilesGrid from '../../components/observatorio/PerfilesGrid.astro';
 import ProcesoLinea from '../../components/observatorio/ProcesoLinea.astro';
 import Lamina from '../../components/observatorio/Lamina.astro';
-import { ESTADOS, FUENTES, FUENTES_PROCESO, fechaLarga, municipios, type MunicipioConTerritorio } from '../../data/observatorio';
+import { ESTADOS, FUENTES, FUENTES_PROCESO, RUTA_APROBADOS, aprobados, fechaLarga, municipios, type MunicipioConTerritorio } from '../../data/observatorio';
 import { ORGANIZACION } from '../../data/organizacion';
 import mapa from '../../data/hidalgo-municipios.json';
 import { jsonLdArticulo, jsonLdFaq, jsonLdMigas } from '../../utils/seo';
@@ -28,6 +28,7 @@ const descripcion = `Quiénes aspiran a la coordinación municipal de Morena en 
 const imagen = `/images/observatorio/${m.slug}-2027.png`;
 const imagenAlt = `Observatorio electoral Hidalgo 2027: ${m.perfiles.length} perfiles en ${m.nombre}`;
 
+const aprobado = aprobados.perfiles.find((p) => p.municipio === m.nombre);
 const conRegistro = m.perfiles.filter((p) => p.estado === 'registro');
 const agregados = m.perfiles.filter((p) => p.agregado);
 const clavesFuentes = [...new Set([...m.perfiles.flatMap((p) => p.fuentes), ...m.otros.map((o) => o.fuente), ...(m.medicion ? [m.medicion.fuente] : []), ...FUENTES_PROCESO])];
@@ -38,7 +39,9 @@ const faqs = [
   { pregunta: `¿Quiénes han difundido su solicitud de registro en ${m.nombre}?`, respuesta: conRegistro.length
       ? `${lista.format(conRegistro.map((p) => p.nombre))}. Una solicitud no equivale a una designación ni a una candidatura.`
       : 'No localizamos solicitudes de registro difundidas públicamente a la fecha de corte. Los perfiles de esta ficha provienen de aspiraciones reportadas en prensa.' },
-  { pregunta: `¿Ya hay coordinación municipal definida en ${m.nombre}?`, respuesta: 'No localizamos una lista oficial de registros aprobados para Hidalgo. La convocatoria fija el 31 de diciembre de 2026 como fecha límite para publicarla.' },
+  { pregunta: `¿Ya hay coordinación municipal definida en ${m.nombre}?`, respuesta: aprobado
+      ? `Sí. Morena publicó el ${fechaLarga(aprobados.corte)} el registro aprobado de ${aprobado.nombre}. Una coordinación no equivale a una candidatura.`
+      : `Todavía no. La primera lista oficial, del ${fechaLarga(aprobados.corte)}, incluye ${aprobados.perfiles.length} municipios de Hidalgo, y ${m.nombre} no figura en ella. La convocatoria fija el 31 de diciembre de 2026 como fecha límite.` },
 ];
 ---
 
@@ -84,6 +87,7 @@ const faqs = [
         En orden alfabético por apellido. Una solicitud no equivale a una designación ni a una candidatura.
       </p>
       <PerfilesGrid perfiles={m.perfiles} />
+      <p class="mt-6 font-sans text-g-700"><a href={RUTA_APROBADOS} class="underline text-barro-deep">Ver los {aprobados.perfiles.length} registros aprobados en Hidalgo</a></p>
     </div>
   </section>
 
@@ -159,8 +163,8 @@ const faqs = [
       <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana mb-6">Lámina de {m.nombre}</h2>
       <Lamina
         nombre={m.lamina}
-        alt={`Lámina del Observatorio Político-Electoral con los aspirantes a la coordinación municipal de Morena en ${m.nombre}, corte del ${fechaLarga(m.corte)}`}
-        pie={`Lámina publicada en Facebook, con corte del ${fechaLarga(m.corte)}.${agregados.length ? ` Después se agregó a esta página a ${lista.format(agregados.map((p) => p.nombre))}.` : ''}`}
+        alt={`Lámina del Observatorio Político-Electoral con los aspirantes a la coordinación municipal de Morena en ${m.nombre}, corte del ${fechaLarga(m.corteLamina ?? m.corte)}`}
+        pie={`Lámina publicada en Facebook, con corte del ${fechaLarga(m.corteLamina ?? m.corte)}.${agregados.length ? ` Después se agregó a esta página a ${lista.format(agregados.map((p) => p.nombre))}.` : ''}`}
       />
     </div>
   </section>
@@ -199,6 +203,7 @@ const faqs = [
         {otrosMunicipios.map((o) => (
           <li><a href={`/observatorio/${o.slug}/`} class="inline-flex items-center min-h-11 px-4 border border-g-300 rounded-full hover:border-barro">Aspirantes en {o.nombreCorto}</a></li>
         ))}
+        <li><a href={RUTA_APROBADOS} class="inline-flex items-center min-h-11 px-4 border border-g-300 rounded-full hover:border-barro">Registros aprobados</a></li>
         <li><a href="/observatorio/coordinaciones-municipales-2027/" class="inline-flex items-center min-h-11 px-4 border border-g-300 rounded-full hover:border-barro">Avance nacional</a></li>
       </ul>
     </div>

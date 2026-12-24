@@ -12,6 +12,7 @@ const leer = async (ruta) => JSON.parse(await readFile(new URL(ruta, RAIZ), 'utf
 
 const municipios = await leer('src/data/observatorio/municipios.json');
 const coordinaciones = await leer('src/data/observatorio/coordinaciones.json');
+const aprobados = await leer('src/data/observatorio/aprobados-hidalgo.json');
 const mapa = await leer('src/data/hidalgo-municipios.json');
 
 const fecha = (iso) => new Date(iso).toLocaleDateString('es-MX', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
@@ -60,6 +61,21 @@ await Promise.all(
       `${m.slug}-2027`,
     );
   }),
+);
+
+const conRegistro = new Set(aprobados.perfiles.map((p) => p.municipio));
+const estado = mapa.municipios
+  .map((t) => `<path d="${t.path}" fill="${conRegistro.has(t.nombre) ? '#8C4A2F' : '#1E1A17'}" stroke="#C98F72" stroke-width="1.5"/>`)
+  .join('');
+await guardar(
+  lienzo({
+    titulo: 'Primera lista',
+    cifra: aprobados.perfiles.length,
+    detalle: 'registros aprobados',
+    corte: aprobados.corte,
+    dibujo: `<g transform="translate(740,95) scale(0.43)">${estado}</g>`,
+  }),
+  'registros-aprobados-hidalgo-2027',
 );
 
 const { entidades } = coordinaciones;
