@@ -117,6 +117,11 @@ del manual de identidad (`1_Manual_de_Identidad_Yaocalli.html`):
 47. **Atlapexco.** La lámina dice que Alipio Flores formalizó su registro. La nota enlazada solo recoge su aspiración. También afirma que una familia
     gobernó al menos cinco administraciones, dato sin fuente que se omitió en el HTML.
 48. **Nuevo León.** El paso de 3 a 13 registros viene de la lámina del 23 de diciembre. Falta enlazar el comunicado.
+49. **Primera lista oficial de Hidalgo (23 de diciembre).** Los 15 nombres coinciden con La Jornada Hidalgo y Milenio. Las trayectorias con `"fuentes": []`
+    en `aprobados-hidalgo.json` se apoyan en la lámina: falta la nota original. De Yolanda Cruz Jiménez (Tlaxcoapan) no hay trayectoria localizada.
+50. **Datos de las láminas de Hidalgo que el HTML omite por falta de fuente:** "primera mujer en gobernar Huichapan", la reducción de 50% de dietas en
+    Cuautepec, la distancia de votos en Tezontepec y los señalamientos sobre la nómina de Tlanchinol. Las láminas sí los muestran.
+51. **Total nacional.** La tabla suma 722 (707 de las láminas más 15 de Hidalgo). Las láminas nacionales todavía no incluyen a Hidalgo.
 
 ## Notas técnicas de la construcción
 

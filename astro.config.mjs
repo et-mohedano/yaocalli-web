@@ -16,12 +16,15 @@ const leerJson = (/** @type {string} */ archivo) => JSON.parse(readFileSync(new 
 const fichas = leerJson('municipios.json');
 /** @type {string} */
 const fechaNacional = leerJson('coordinaciones.json').actualizado;
-const fechaObservatorio = [fechaNacional, ...fichas.map((m) => m.actualizado)].sort().at(-1);
+/** @type {string} */
+const fechaAprobados = leerJson('aprobados-hidalgo.json').actualizado;
+const fechaObservatorio = [fechaNacional, fechaAprobados, ...fichas.map((m) => m.actualizado)].sort().at(-1);
 
 /** @type {Map<string, string | undefined>} */
 const fechasPaginas = new Map([
   ['/observatorio/', fechaObservatorio],
   ['/observatorio/coordinaciones-municipales-2027/', fechaNacional],
+  ['/observatorio/registros-aprobados-hidalgo-2027/', fechaAprobados],
   ...fichas.map((m) => /** @type {[string, string]} */ ([`/observatorio/${m.slug}/`, m.actualizado])),
   ...readdirSync(DIR_BLOG).filter((archivo) => archivo.endsWith('.md')).map((archivo) => {
     const texto = readFileSync(new URL(archivo, DIR_BLOG), 'utf8');

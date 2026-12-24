@@ -4,7 +4,7 @@ import Hero from '../../components/ui/Hero.astro';
 import Portico from '../../components/ui/Portico.astro';
 import TablaCoordinaciones from '../../components/observatorio/TablaCoordinaciones.astro';
 import Lamina from '../../components/observatorio/Lamina.astro';
-import { FUENTES, coordinaciones, fechaLarga } from '../../data/observatorio';
+import { FUENTES, RUTA_APROBADOS, aprobados, coordinaciones, fechaLarga } from '../../data/observatorio';
 import { ORGANIZACION } from '../../data/organizacion';
 import { jsonLdArticulo, jsonLdConjuntoDatos, jsonLdMigas } from '../../utils/seo';
 
@@ -67,7 +67,8 @@ const imagen = '/images/observatorio/coordinaciones-municipales-2027.png';
       <TablaCoordinaciones entidades={entidades} />
       <p class="mt-4 font-sans text-base text-g-700">
         Fuente: base Yaocalli y documentos del Comité Ejecutivo Nacional de Morena. Una coordinación no equivale a candidatura.
-        En la Ciudad de México el universo son las 16 alcaldías. Notas de los registros más recientes: Xochimilco y Tláhuac en{' '}
+        En la Ciudad de México el universo son las 16 alcaldías. Notas de los registros más recientes: Hidalgo en{' '}
+        <a href={FUENTES['jornada-aprobados'].url} target="_blank" rel="noopener" class="underline">La Jornada Hidalgo</a>, Xochimilco y Tláhuac en{' '}
         <a href={FUENTES['ejecentral-cdmx'].url} target="_blank" rel="noopener" class="underline">Eje Central</a>, y Puebla en{' '}
         <a href={FUENTES['reto-puebla'].url} target="_blank" rel="noopener" class="underline">Reto Diario</a>.
       </p>
@@ -83,10 +84,10 @@ const imagen = '/images/observatorio/coordinaciones-municipales-2027.png';
         </p>
         <h2 class="mt-10 font-serif font-bold text-2xl text-obsidiana">Hidalgo en este corte</h2>
         <p class="mt-3 text-g-800 leading-relaxed">
-          Hidalgo no figura entre las entidades con registros aprobados. El 21 de diciembre la dirigencia estatal pidió desestimar las
-          listas que circulan en redes, según <a href={FUENTES['silla-desmiente'].url} target="_blank" rel="noopener" class="underline">La Silla Rota Hidalgo</a>.
+          Morena publicó el {fechaLarga(aprobados.corte)} sus primeros {aprobados.perfiles.length} registros aprobados en el estado, para{' '}
+          {aprobados.mujeres} mujeres y {aprobados.hombres} hombres. Faltan {84 - aprobados.perfiles.length} de los 84 municipios.
         </p>
-        <p class="mt-3 text-g-800"><a href="/observatorio/" class="underline">Ver las fichas por municipio de Hidalgo</a></p>
+        <p class="mt-3 text-g-800"><a href={RUTA_APROBADOS} class="underline">Ver los registros aprobados en Hidalgo</a></p>
       </div>
       <ul class="lg:col-span-3 space-y-4 font-sans">
         {conSexo.map((e) => (
@@ -108,7 +109,8 @@ const imagen = '/images/observatorio/coordinaciones-municipales-2027.png';
 
   <section class="bg-cal py-14">
     <div class="max-w-6xl mx-auto px-5 sm:px-8">
-      <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana mb-6">Láminas del corte</h2>
+      <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana">Láminas del corte</h2>
+      <p class="mt-2 mb-6 font-sans text-g-700">Las láminas se elaboraron antes de la lista de Hidalgo y suman 707 registros. La tabla de esta página ya incluye los {aprobados.perfiles.length} de Hidalgo.</p>
       <div class="grid lg:grid-cols-2 gap-8">
         <Lamina nombre="coordinaciones-municipales-2027-lamina-1" alt="Lámina 1 de 2: registros aprobados de Aguascalientes a Jalisco, 369 registros en 12 entidades" pie="Lámina 1 de 2, de Aguascalientes a Jalisco." />
         <Lamina nombre="coordinaciones-municipales-2027-lamina-2" alt="Lámina 2 de 2: registros aprobados de Morelos a Yucatán, 338 registros en 12 entidades" pie="Lámina 2 de 2, de Morelos a Yucatán." />

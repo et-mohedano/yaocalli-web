@@ -2,7 +2,7 @@
 import { PROCESO } from '../../data/observatorio';
 ---
 
-<ol class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+<ol class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
   {PROCESO.map((paso) => (
     <li class:list={['border rounded-sm p-5', paso.hecho ? 'bg-white border-g-300' : 'bg-barro-wash border-barro border-dashed']}>
       <p class="font-sans text-sm font-medium text-barro-deep flex items-center gap-2">

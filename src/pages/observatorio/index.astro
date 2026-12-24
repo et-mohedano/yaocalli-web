@@ -5,10 +5,10 @@ import Portico from '../../components/ui/Portico.astro';
 import FaqAccordion from '../../components/ui/FaqAccordion.astro';
 import MapaFichas from '../../components/observatorio/MapaFichas.astro';
 import ProcesoLinea from '../../components/observatorio/ProcesoLinea.astro';
-import { ESTADOS, TOTAL_PERFILES, coordinaciones, fechaLarga, municipios } from '../../data/observatorio';
+import { ESTADOS, RUTA_APROBADOS, TOTAL_PERFILES, aprobados, coordinaciones, fechaLarga, municipios } from '../../data/observatorio';
 import { jsonLdFaq, jsonLdMigas } from '../../utils/seo';
 
-const ultimaActualizacion = municipios.map((m) => m.actualizado).sort().at(-1)!;
+const ultimaActualizacion = [aprobados.actualizado, ...municipios.map((m) => m.actualizado)].sort().at(-1)!;
 
 const criterios = [
   { titulo: 'Fuente pública', texto: 'Cada perfil parte de notas de prensa o de publicaciones abiertas de la propia persona. Cuando localizamos la nota original, la enlazamos.' },
@@ -18,6 +18,7 @@ const criterios = [
 ];
 
 const faqs = [
+  { pregunta: '¿Quiénes tienen ya un registro aprobado en Hidalgo?', respuesta: `Morena publicó el ${fechaLarga(aprobados.corte)} una primera lista con ${aprobados.perfiles.length} municipios: ${aprobados.perfiles.map((p) => `${p.municipio} (${p.nombre})`).join(', ')}.` },
   { pregunta: '¿Una coordinación municipal es una candidatura?', respuesta: 'No. Es un encargo de organización interna de Morena. La convocatoria aclara que el registro no garantiza una postulación para 2027.' },
   { pregunta: '¿Por qué el Observatorio empieza con Morena?', respuesta: 'Porque su convocatoria para Hidalgo ya abrió y cerró registros, así que hay solicitudes públicas que documentar. Las aspiraciones de otros partidos se suman a la misma ficha del municipio conforme se hacen públicas, como ya ocurre en Huejutla.' },
   { pregunta: '¿Cómo se corrige un dato o se agrega a una persona?', respuesta: 'Escríbanos desde la página de contacto con el enlace a la fuente. Revisamos el dato y anotamos la nueva fecha de actualización en la ficha.' },
@@ -39,13 +40,28 @@ const faqs = [
         <dl class="mt-8 grid grid-cols-3 gap-4 font-sans">
           <div class="flex flex-col-reverse justify-end"><dt class="text-sm text-g-400">municipios con ficha</dt><dd class="font-bold text-4xl text-barro-pale">{municipios.length}</dd></div>
           <div class="flex flex-col-reverse justify-end"><dt class="text-sm text-g-400">perfiles documentados</dt><dd class="font-bold text-4xl text-barro-pale">{TOTAL_PERFILES}</dd></div>
-          <div class="flex flex-col-reverse justify-end"><dt class="text-sm text-g-400">entidades en la tabla nacional</dt><dd class="font-bold text-4xl text-barro-pale">{coordinaciones.entidades.length}</dd></div>
+          <div class="flex flex-col-reverse justify-end"><dt class="text-sm text-g-400">registros aprobados en Hidalgo</dt><dd class="font-bold text-4xl text-barro-pale">{aprobados.perfiles.length}</dd></div>
         </dl>
         <p class="mt-6 font-sans text-sm text-g-400">Actualizado el {fechaLarga(ultimaActualizacion)}</p>
       </div>
       <MapaFichas />
     </div>
   </Hero>
+
+  <section class="bg-white py-14 border-b border-g-300">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana">Primeros registros aprobados en Hidalgo</h2>
+      <p class="mt-3 text-lg text-g-800 leading-relaxed max-w-3xl">
+        Morena publicó el {fechaLarga(aprobados.corte)} los registros de {aprobados.perfiles.length} municipios, para {aprobados.mujeres} mujeres y {aprobados.hombres} hombres.
+      </p>
+      <ul class="mt-6 flex flex-wrap gap-2 font-sans">
+        {aprobados.perfiles.map((p, i) => (
+          <li><a href={`${RUTA_APROBADOS}#registro-${i + 1}`} class="inline-flex items-center min-h-11 px-4 border border-g-300 rounded-full hover:border-barro">{p.municipio}</a></li>
+        ))}
+      </ul>
+      <a href={RUTA_APROBADOS} class="mt-6 inline-flex items-center min-h-11 font-sans font-medium text-barro-deep underline">Ver los {aprobados.perfiles.length} perfiles y su trayectoria</a>
+    </div>
+  </section>
 
   <section class="bg-cal py-14">
     <div class="max-w-6xl mx-auto px-5 sm:px-8">

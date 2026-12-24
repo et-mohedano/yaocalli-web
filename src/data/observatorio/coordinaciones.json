@@ -14,6 +14,7 @@
     { "nombre": "Estado de México", "registros": 5, "universo": 125, "patron": "Continuidad metropolitana", "detalle": "5 presidentes municipales en funciones." },
     { "nombre": "Guanajuato", "registros": 28, "universo": 46, "patron": "Publicación escalonada", "detalle": "12 registros previos y 16 nuevos (9 mujeres y 7 hombres)." },
     { "nombre": "Guerrero", "registros": 43, "universo": 85, "patron": "Ampliación territorial", "detalle": "6 registros previos y 37 del 20 de diciembre." },
+    { "nombre": "Hidalgo", "registros": 15, "universo": 84, "patron": "Primera lista", "detalle": "8 mujeres y 7 hombres en la lista del 23 de diciembre.", "mujeres": 8, "hombres": 7 },
     { "nombre": "Jalisco", "registros": 93, "universo": 125, "patron": "Publicación escalonada", "detalle": "50 previos y 43 del bloque corregido. La fe de erratas del 21 de diciembre dejó cuatro municipios sin designación y cambió la titular de Jamay." },
     { "nombre": "Morelos", "registros": 27, "universo": 36, "patron": "Mayoría femenina", "detalle": "18 mujeres y 9 hombres.", "mujeres": 18, "hombres": 9 },
     { "nombre": "Nayarit", "registros": 1, "universo": 20, "patron": "Continuidad municipal", "detalle": "Alcalde de Bahía de Banderas." },

@@ -1,7 +1,7 @@
 [
   {
     "slug": "huejutla-de-reyes", "nombre": "Huejutla de Reyes", "nombreCorto": "Huejutla",
-    "corte": "2026-12-20", "publicado": "2026-12-22", "actualizado": "2026-12-22",
+    "corte": "2026-12-20", "publicado": "2026-12-22", "actualizado": "2026-12-23",
     "lamina": "aspirantes-morena-huejutla-de-reyes-2027",
     "resumen": "Cuatro personas difundieron su solicitud para la coordinación municipal de Morena en Huejutla de Reyes: Antonio Mandujano Sevilla, Mayra Orta Hernández, Gabriel Ramos Moguel y Jaime Redondo Salinas. Tres vienen de la empresa y una de la educación.",
     "lectura": "Los cuatro perfiles documentados llegan desde su actividad profesional: tres son empresarios y una dirige un plantel educativo. Milenio contó ocho registros en el municipio, sin confirmación oficial del partido, así que la lista puede crecer.",
@@ -18,16 +18,16 @@
   },
   {
     "slug": "tlanchinol", "nombre": "Tlanchinol", "nombreCorto": "Tlanchinol",
-    "corte": "2026-12-21", "publicado": "2026-12-22", "actualizado": "2026-12-22",
+    "corte": "2026-12-23", "corteLamina": "2026-12-21", "publicado": "2026-12-22", "actualizado": "2026-12-23",
     "lamina": "aspirantes-morena-tlanchinol-2027",
-    "resumen": "El Observatorio identificó siete perfiles que aspiran a la coordinación municipal de Morena en Tlanchinol. Hay trabajo comunitario, una regiduría en funciones, trayectorias previas en el PAN y el PT, y un capitán retirado.",
+    "resumen": "Morena aprobó el 23 de diciembre el registro de la regidora Lizeth Dalila Guillermo Tolentino para la coordinación municipal en Tlanchinol. El Observatorio documentó siete perfiles que aspiraban a ella. Hay trabajo comunitario, una regiduría en funciones, trayectorias previas en el PAN y el PT, y un capitán retirado.",
     "lectura": "Dos perfiles vienen de la estructura de Morena (Benito Ángeles y Lizeth Guillermo) y dos tienen trayectoria previa en otros partidos (Mariana Bautista y Juan Oliver Regino). Los otros tres llegan desde la docencia, la vida ciudadana y el Ejército.",
     "perfiles": [
       { "nombre": "Alejandro Agustín Rivera", "trayectoria": "Educación", "texto": "Profesor normalista de Citlala y hablante de náhuatl.", "estado": "registro", "fecha": "Difundido en noviembre de 2026", "fuentes": [] },
       { "nombre": "Juan Carlos Ángeles Alonso", "trayectoria": "Fuerzas armadas", "texto": "Capitán retirado del Ejército.", "estado": "aspiracion", "fuentes": [] },
       { "nombre": "Benito Ángeles Medina", "trayectoria": "Militancia", "texto": "Ingeniero. Declara seis años de trabajo en comunidades y haber sido el primero en registrarse en el municipio.", "estado": "registro", "fecha": "Declarado el 13 de octubre de 2026", "fuentes": ["zunoticia-benito"] },
       { "nombre": "Mariana Bautista", "trayectoria": "Otro partido", "texto": "Exdiputada local del PAN.", "estado": "registro", "fecha": "Difundido en noviembre de 2026", "fuentes": [] },
-      { "nombre": "Lizeth Dalila Guillermo Tolentino", "trayectoria": "Cabildo", "texto": "Regidora de Morena. Inició su carrera política en 2024.", "estado": "aspiracion", "fuentes": [] },
+      { "nombre": "Lizeth Dalila Guillermo Tolentino", "trayectoria": "Cabildo", "texto": "Ingeniera y regidora de Morena 2024-2027. Inició su carrera política en 2024.", "estado": "aprobado", "fecha": "Aprobado el 23 de diciembre de 2026", "fuentes": ["jornada-aprobados", "milenio-aprobados"] },
       { "nombre": "José Luis Medina", "trayectoria": "Ciudadana", "texto": "Perfil ciudadano, con trayectoria pública todavía poco documentada.", "estado": "registro", "fecha": "Difundido en diciembre de 2026", "fuentes": [] },
       { "nombre": "Juan Oliver Regino", "trayectoria": "Otro partido", "texto": "Exsecretario municipal, con trayectoria en el PAN. Fue suplente por el PT en 2024.", "estado": "aspiracion", "fuentes": [] }
     ],
@@ -36,7 +36,7 @@
   },
   {
     "slug": "huazalingo", "nombre": "Huazalingo", "nombreCorto": "Huazalingo",
-    "corte": "2026-12-20", "publicado": "2026-12-22", "actualizado": "2026-12-22",
+    "corte": "2026-12-20", "publicado": "2026-12-22", "actualizado": "2026-12-23",
     "lamina": "aspirantes-morena-huazalingo-2027",
     "resumen": "El Observatorio identificó ocho perfiles que aspiran a la coordinación municipal de Morena en Huazalingo. Cinco ocupan hoy un cargo en el gobierno municipal, entre ellos la presidenta Vanessa Mejía Hernández.",
     "lectura": "La administración municipal en funciones concentra cinco de los ocho perfiles: presidencia, DIF, secretaría general, tesorería y eventos. Los otros tres son una regidora que ya compitió por Morena, un excandidato del PRI y el delegado de la cabecera.",
@@ -55,7 +55,7 @@
   },
   {
     "slug": "xochiatipan", "nombre": "Xochiatipan", "nombreCorto": "Xochiatipan",
-    "corte": "2026-12-20", "publicado": "2026-12-22", "actualizado": "2026-12-22",
+    "corte": "2026-12-20", "publicado": "2026-12-22", "actualizado": "2026-12-23",
     "lamina": "aspirantes-morena-xochiatipan-2027",
     "resumen": "El Observatorio identificó cinco perfiles principales en torno a la coordinación municipal de Morena en Xochiatipan. Hay dos exalcaldes, dos integrantes del cabildo y un perfil de trabajo territorial.",
     "lectura": "La conversación pública gira en torno a quién debe representar a Morena: regidores del partido han cuestionado la incorporación de un exalcalde que gobernó por el PAN. También se menciona como aspirantes a Francisco Hernández, Pedro Hernández y Dionisio Martínez.",
@@ -71,7 +71,7 @@
   },
   {
     "slug": "yahualica", "nombre": "Yahualica", "nombreCorto": "Yahualica",
-    "corte": "2026-12-21", "publicado": "2026-12-22", "actualizado": "2026-12-22",
+    "corte": "2026-12-21", "publicado": "2026-12-22", "actualizado": "2026-12-23",
     "lamina": "aspirantes-morena-yahualica-2027",
     "resumen": "El Observatorio identificó cinco perfiles que aspiran a la coordinación municipal de Morena en Yahualica, Hidalgo: el síndico y un regidor en funciones, una ingeniera, una maestra y un suplente de diputado local.",
     "lectura": "Dos perfiles integran el cabildo en funciones (Hugo Hernández y Benjamín Larragoiti). Los otros tres llegan desde el trabajo comunitario, la docencia y la formación política.",

@@ -10,7 +10,12 @@ const iniciales = perfil.nombre
   .filter((_, i, partes) => i === 0 || i === Math.max(1, partes.length - 2))
   .map((p) => p[0])
   .join('');
-const esRegistro = perfil.estado === 'registro';
+const ESTILOS = {
+  aprobado: { chip: 'bg-jade-deep text-cal', punto: 'bg-cal border-cal' },
+  registro: { chip: 'bg-jade-wash text-jade-deep', punto: 'bg-jade border-jade' },
+  aspiracion: { chip: 'bg-barro-wash text-barro-deep', punto: 'border-barro' },
+};
+const estilo = ESTILOS[perfil.estado];
 ---
 
 <li
@@ -31,8 +36,8 @@ const esRegistro = perfil.estado === 'registro';
 
   <div class="mt-auto pt-5 font-sans text-sm">
     <p class="flex flex-wrap items-center gap-x-2 gap-y-1">
-      <span class:list={['inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 font-medium', esRegistro ? 'bg-jade-wash text-jade-deep' : 'bg-barro-wash text-barro-deep']}>
-        <span class:list={['w-2 h-2 rounded-full border', esRegistro ? 'bg-jade border-jade' : 'border-barro']} aria-hidden="true"></span>
+      <span class:list={['inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 font-medium', estilo.chip]}>
+        <span class:list={['w-2 h-2 rounded-full border', estilo.punto]} aria-hidden="true"></span>
         {ESTADOS[perfil.estado].etiqueta}
       </span>
       {perfil.agregado && <span class="text-g-600">Agregado en la versión web</span>}
