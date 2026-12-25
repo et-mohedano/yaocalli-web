@@ -22,6 +22,28 @@ export interface Perfil {
   agregado?: boolean;
 }
 
+/** Un hecho de la trayectoria. `fuente` es una clave de FUENTES, o null si falta enlazar la nota original. */
+export interface HitoTrayecto {
+  periodo: string;
+  texto: string;
+  fuente: string | null;
+}
+
+/** Persona con registro aprobado en Hidalgo. Cada una tiene página propia. */
+export interface PerfilAprobado {
+  municipio: string;
+  municipioCorto: string;
+  nombre: string;
+  slug: string;
+  trayectoria: string;
+  cargo: string;
+  texto: string;
+  foto: { credito: string; url?: string };
+  trayecto: HitoTrayecto[];
+  /** Al publicar el video, basta con agregar esto: la página lo muestra y lo declara en JSON-LD. */
+  video?: { youtube: string; publicado: string; segundos: number };
+}
+
 export interface MunicipioObservatorio {
   slug: string;
   nombre: string;
@@ -279,6 +301,101 @@ export const FUENTES: Record<string, { medio: string; titulo: string; url: strin
     titulo: 'Hay “aviadores” en la alcaldía de Tlanchinol, acusa regidora',
     url: 'https://criteriohidalgo.com/noticias/regiones/huasteca/hay-aviadores-en-la-alcaldia-de-tlanchinol-acusa-regidora',
   },
+  'silla-perfiles': {
+    medio: 'La Silla Rota Hidalgo, 24 de diciembre de 2026',
+    titulo: 'A esto se dedican los perfiles aprobados por Morena para candidatos a alcaldes en Hidalgo',
+    url: 'https://lasillarota.com/hidalgo/estado/2026/12/24/a-esto-se-dedican-los-perfiles-aprobados-por-morena-para-candidatos-543019.html',
+  },
+  'silla-quince': {
+    medio: 'La Silla Rota Hidalgo, 23 de diciembre de 2026',
+    titulo: 'Morena define 15 coordinaciones municipales en Hidalgo; deja fuera a Eduardo Medécigo',
+    url: 'https://lasillarota.com/hidalgo/estado/2026/12/23/morena-define-15-coordinaciones-municipales-en-hidalgo-hilda-va-en-mr-542970.html',
+  },
+  'jornada-listas': {
+    medio: 'La Jornada Hidalgo, 23 de diciembre de 2026',
+    titulo: 'Listas, 15 coordinaciones municipales de Morena',
+    url: 'https://lajornadahidalgo.com/listas-15-coordinaciones-municipales-de-morena/',
+  },
+  'congreso-moreno': {
+    medio: 'Congreso del Estado de Hidalgo',
+    titulo: 'Diputado Miguel Ángel Moreno Zamora',
+    url: 'https://congresohidalgo.gob.mx/diputado-miguel-angel-moreno-zamora/',
+  },
+  'congreso-miranda': {
+    medio: 'Congreso del Estado de Hidalgo',
+    titulo: 'Diputada Hilda Miranda Miranda',
+    url: 'https://congresohidalgo.gob.mx/diputada-hilda-miranda-miranda/',
+  },
+  'congreso-meza': {
+    medio: 'Congreso del Estado de Hidalgo',
+    titulo: 'Diputado Aldo Meza Hernández',
+    url: 'https://congresohidalgo.gob.mx/diputado-aldo-meza-hernandez/',
+  },
+  'criterio-legislatura': {
+    medio: 'Criterio Hidalgo, 4 de septiembre de 2024',
+    titulo: 'Hidalgo ya tiene nuevos diputados: toma protesta la LXVI Legislatura',
+    url: 'https://criteriohidalgo.com/noticias/hidalgo/hidalgo-ya-tiene-nuevos-diputados-toma-protesta-la-lxvi-legislatura-conocelos',
+  },
+  'boveda-atitalaquia': {
+    medio: 'Bóveda Informativa, 20 de diciembre de 2024',
+    titulo: 'Atitalaquia avanza: Informe de los primeros 100 días de la administración municipal',
+    url: 'https://bovedainformativa.com.mx/atitalaquia-avanza-informe-de-los-primeros-100-dias-de-la-administracion-municipal/',
+  },
+  'centinela-cuautepec': {
+    medio: 'La Silla Rota Hidalgo, columna El Centinela, 10 de diciembre de 2024',
+    titulo: 'El Centinela',
+    url: 'https://lasillarota.com/hidalgo/el-centinela/2024/12/10/el-centinela-425648.html',
+  },
+  'criterio-huichapan-dietas': {
+    medio: 'Criterio Hidalgo, 4 de junio de 2026',
+    titulo: 'Se bajan el sueldo: municipio de Hidalgo recorta 50 por ciento las dietas de funcionarios',
+    url: 'https://criteriohidalgo.com/noticias/hidalgo/se-bajan-el-sueldo-municipio-de-hidalgo-recorta-50-por-ciento-las-dietas-de-funcionarios',
+  },
+  'criterio-miranda': {
+    medio: 'Criterio Hidalgo, 4 de junio de 2025',
+    titulo: 'Buscará diputada de Mineral de la Reforma retomar entubamiento del río de las avenidas, a la altura de Tuzos',
+    url: 'https://criteriohidalgo.com/noticias/hidalgo/buscara-diputada-de-mineral-de-la-reforma-retomar-entubamiento-del-rio-de-las-avenidas-a-la-altura-de-tuzos',
+  },
+  'excelsior-miranda': {
+    medio: 'Excélsior, 23 de diciembre de 2025',
+    titulo: 'Diputada en Hidalgo defiende ley para que solo mujeres sean candidatas',
+    url: 'https://www.excelsior.com.mx/nacional/diputada-hidalgo-defiende-ley-que-solo-mujeres-sean-candidatas-no-es-ley-esposa',
+  },
+  'mixquiahuala-gobierno': {
+    medio: 'Gobierno Municipal de Mixquiahuala',
+    titulo: 'Integrantes del Ayuntamiento 2024-2027',
+    url: 'https://gobiernomixquiahuala.gob.mx/gobierno/',
+  },
+  'criterio-tulantepec-dietas': {
+    medio: 'Criterio Hidalgo, 26 de septiembre de 2024',
+    titulo: 'Solo el Cabildo de Tulantepec aprobó disminuir 15% su dieta, en la región Tulancingo',
+    url: 'https://criteriohidalgo.com/noticias/regiones/solo-el-cabildo-de-tulantepec-aprobo-disminuir-15-su-dieta-en-la-region-tulancingo',
+  },
+  'criterio-prieto': {
+    medio: 'Criterio Hidalgo, 17 de mayo de 2024',
+    titulo: 'Marisol Prieto cuenta con experiencia para gobernar Tecozautla',
+    url: 'https://criteriohidalgo.com/noticias/politica/marisol-prieto-cuenta-con-experiencia-para-gobernar-tecozautla',
+  },
+  'milenio-tecozautla': {
+    medio: 'Milenio, 18 de septiembre de 2020',
+    titulo: 'IEEH modifica candidaturas de Morena y MC; no saldrán en planillas',
+    url: 'https://www.milenio.com/politica/ieeh-modifica-candidaturas-morena-mc-saldran-planillas',
+  },
+  'criterio-tepehuacan-salud': {
+    medio: 'Criterio Hidalgo, 4 de junio de 2026',
+    titulo: 'En Tepehuacán es reto prioritario el desabasto de medicamentos, asegura alcalde',
+    url: 'https://criteriohidalgo.com/noticias/regiones/en-tepehuacan-es-reto-prioritario-el-desabasto-de-medicamentos-asegura-alcalde',
+  },
+  'noti7-meza': {
+    medio: 'Diario Noti7, 8 de agosto de 2025',
+    titulo: 'Primer Informe de Actividades del Diputado Aldo Meza',
+    url: 'https://www.diarionoti7.com.mx/?p=86884',
+  },
+  'ieeh-independientes': {
+    medio: 'Instituto Estatal Electoral de Hidalgo',
+    titulo: 'Acuerdo IEEH/CG/202/2024 (PDF)',
+    url: 'https://ieehidalgo.org.mx/images/sesiones/2024/Mayo/IEEH-CG-202-2024.pdf',
+  },
   convocatoria: {
     medio: 'Morena, 6 de octubre de 2026',
     titulo: 'Convocatoria para las coordinaciones municipales en Hidalgo (PDF)',
@@ -330,13 +447,15 @@ export const PROCESO: { fecha: string; titulo: string; texto: string; hecho: boo
 /** Primera lista oficial de Hidalgo, en orden alfabético por municipio. */
 export const aprobados = {
   ...datosAprobados,
-  perfiles: datosAprobados.perfiles.map((p) => {
+  perfiles: (datosAprobados.perfiles as PerfilAprobado[]).map((p) => {
+    const fuentes = [...new Set(p.trayecto.flatMap((h) => h.fuente ?? []))];
     const territorio = mapa.municipios.find((t) => t.nombre === p.municipio);
     if (!territorio) throw new Error(`Observatorio: "${p.municipio}" no existe en hidalgo-municipios.json`);
-    for (const clave of p.fuentes) if (!FUENTES[clave]) throw new Error(`Observatorio: falta la fuente "${clave}" (${p.municipio})`);
-    return { ...p, territorio };
+    for (const clave of fuentes) if (!FUENTES[clave]) throw new Error(`Observatorio: falta la fuente "${clave}" (${p.municipio})`);
+    return { ...p, territorio, fuentes, ruta: `/observatorio/registros-aprobados-hidalgo-2027/${p.slug}/`, documentado: p.trayecto.length > 0 };
   }),
 };
+export type AprobadoConTerritorio = (typeof aprobados.perfiles)[number];
 export const RUTA_APROBADOS = '/observatorio/registros-aprobados-hidalgo-2027/';
 
 const comparar = new Intl.Collator('es-MX').compare;
@@ -369,6 +488,14 @@ export function fechaLarga(iso: string) {
 }
 
 const LAMINAS = import.meta.glob<{ default: ImageMetadata }>('../assets/observatorio/*.jpg', { eager: true });
+
+const RETRATOS = import.meta.glob<{ default: ImageMetadata }>('../assets/observatorio/retratos/*.jpg', { eager: true });
+
+export function getRetrato(slug: string): ImageMetadata {
+  const modulo = RETRATOS[`../assets/observatorio/retratos/${slug}.jpg`];
+  if (!modulo) throw new Error(`Observatorio: falta el retrato ${slug}.jpg`);
+  return modulo.default;
+}
 
 export function getLamina(nombre: string): ImageMetadata {
   const modulo = LAMINAS[`../assets/observatorio/${nombre}.jpg`];

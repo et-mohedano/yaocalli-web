@@ -16,15 +16,20 @@ const leerJson = (/** @type {string} */ archivo) => JSON.parse(readFileSync(new 
 const fichas = leerJson('municipios.json');
 /** @type {string} */
 const fechaNacional = leerJson('coordinaciones.json').actualizado;
-/** @type {string} */
-const fechaAprobados = leerJson('aprobados-hidalgo.json').actualizado;
+/** @type {{ actualizado: string, perfiles: { slug: string, trayecto: unknown[] }[] }} */
+const aprobados = leerJson('aprobados-hidalgo.json');
+const fechaAprobados = aprobados.actualizado;
+const RUTA_APROBADOS = '/observatorio/registros-aprobados-hidalgo-2027/';
+// Sin trayectoria documentada, la página lleva noindex y queda fuera del sitemap.
+const sinDocumentar = aprobados.perfiles.filter((p) => p.trayecto.length === 0).map((p) => `${RUTA_APROBADOS}${p.slug}/`);
 const fechaObservatorio = [fechaNacional, fechaAprobados, ...fichas.map((m) => m.actualizado)].sort().at(-1);
 
 /** @type {Map<string, string | undefined>} */
 const fechasPaginas = new Map([
   ['/observatorio/', fechaObservatorio],
   ['/observatorio/coordinaciones-municipales-2027/', fechaNacional],
-  ['/observatorio/registros-aprobados-hidalgo-2027/', fechaAprobados],
+  [RUTA_APROBADOS, fechaAprobados],
+  ...aprobados.perfiles.map((p) => /** @type {[string, string]} */ ([`${RUTA_APROBADOS}${p.slug}/`, fechaAprobados])),
   ...fichas.map((m) => /** @type {[string, string]} */ ([`/observatorio/${m.slug}/`, m.actualizado])),
   ...readdirSync(DIR_BLOG).filter((archivo) => archivo.endsWith('.md')).map((archivo) => {
     const texto = readFileSync(new URL(archivo, DIR_BLOG), 'utf8');
@@ -45,7 +50,7 @@ export default defineConfig({
   integrations: [
     sitemap({
       // Páginas de prospección privada para un cliente específico: no se listan.
-      filter: (page) => !page.includes('/propuestas/'),
+      filter: (page) => !page.includes('/propuestas/') && !sinDocumentar.some((ruta) => page.endsWith(ruta)),
       serialize(item) {
         const fecha = fechasPaginas.get(new URL(item.url).pathname);
         return fecha ? { ...item, lastmod: new Date(fecha).toISOString() } : item;
