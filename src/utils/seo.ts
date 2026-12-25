@@ -1,7 +1,7 @@
 import { ORGANIZACION } from '../data/organizacion';
 import { REDES_SOCIALES } from './contacto';
 
-const SITIO = 'https://www.yaocalli.mx';
+const SITIO = 'https://consultorayaocalli.com';
 const LOGO = `${SITIO}/icon-512.png`;
 
 /** Imagen destacada de toda página que no define la suya. Se genera con scripts/build-imagenes-marca.mjs. */
