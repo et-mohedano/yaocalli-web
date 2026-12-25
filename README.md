@@ -57,7 +57,7 @@ Los seis servicios son fijos (documento 02, mapa del sitio) — no se agregan ni
 
 Las fichas viven en `src/data/observatorio/municipios.json` y la tabla nacional en `coordinaciones.json`. Las páginas de `/observatorio/`, el mapa, el sitemap y las preguntas frecuentes se generan de ahí.
 
-1. Para un municipio nuevo, copia una ficha existente. `nombre` debe coincidir con `src/data/hidalgo-municipios.json`. Guarda la lámina en `src/assets/observatorio/<lamina>.jpg`.
+1. Para un municipio nuevo, copia una ficha existente. `nombre` debe coincidir con `src/data/hidalgo-municipios.json`. Guarda la lámina en `src/assets/observatorio/<lamina>.jpg`. Si son dos, agrega `lamina2` (ejemplo: Huautla).
 2. Escribe los perfiles en orden alfabético por apellido, con etiquetas descriptivas (actividad o cargo). Usa `registro` solo si hay una solicitud difundida, y `aspiracion` en los demás casos.
 3. Agrega cada nota de prensa a `FUENTES` en `src/data/observatorio.ts` y pon su clave en el perfil. El build falla si una clave no existe.
 4. Cambia `corte` y `actualizado` en cada edición. Conserva `slug` y `publicado`.

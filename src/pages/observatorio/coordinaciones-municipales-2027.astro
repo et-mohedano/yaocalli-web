@@ -67,11 +67,22 @@ const imagen = '/images/observatorio/coordinaciones-municipales-2027.png';
       <TablaCoordinaciones entidades={entidades} />
       <p class="mt-4 font-sans text-base text-g-700">
         Fuente: base Yaocalli y documentos del Comité Ejecutivo Nacional de Morena. Una coordinación no equivale a candidatura.
-        En la Ciudad de México el universo son las 16 alcaldías. Notas de los registros más recientes: Hidalgo en{' '}
+        En la Ciudad de México el universo son las 16 alcaldías. Notas de los registros más recientes: Oaxaca en{' '}
+        <a href={FUENTES['ramales-oaxaca'].url} target="_blank" rel="noopener" class="underline">Rosy Ramales</a>, Tamaulipas en{' '}
+        <a href={FUENTES['elefante-tamaulipas'].url} target="_blank" rel="noopener" class="underline">Elefante Blanco</a>, Nogales en{' '}
+        <a href={FUENTES['infobae-nogales'].url} target="_blank" rel="noopener" class="underline">Infobae</a>, Hidalgo en{' '}
         <a href={FUENTES['jornada-aprobados'].url} target="_blank" rel="noopener" class="underline">La Jornada Hidalgo</a>, Xochimilco y Tláhuac en{' '}
         <a href={FUENTES['ejecentral-cdmx'].url} target="_blank" rel="noopener" class="underline">Eje Central</a>, y Puebla en{' '}
         <a href={FUENTES['reto-puebla'].url} target="_blank" rel="noopener" class="underline">Reto Diario</a>.
       </p>
+      <div class="mt-6 bg-white border border-g-300 rounded-sm p-6 font-sans">
+        <h3 class="font-serif font-bold text-xl text-obsidiana">Estado de México: 35 registros por confirmar</h3>
+        <p class="mt-2 text-g-800 leading-relaxed">
+          El 24 de diciembre Morena difundió una segunda lista con 35 registros para el Estado de México y después la retiró de su plataforma.
+          La tabla conserva los 5 registros previos. Con esa lista, la entidad llegaría a 40 de 125.{' '}
+          <a href={FUENTES['jornada-edomex'].url} target="_blank" rel="noopener" class="underline">Nota de La Jornada Estado de México</a>
+        </p>
+      </div>
     </div>
   </section>
 
@@ -110,10 +121,10 @@ const imagen = '/images/observatorio/coordinaciones-municipales-2027.png';
   <section class="bg-cal py-14">
     <div class="max-w-6xl mx-auto px-5 sm:px-8">
       <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana">Láminas del corte</h2>
-      <p class="mt-2 mb-6 font-sans text-g-700">Las láminas se elaboraron antes de la lista de Hidalgo y suman 707 registros. La tabla de esta página ya incluye los {aprobados.perfiles.length} de Hidalgo.</p>
+      <p class="mt-2 mb-6 font-sans text-g-700">Las dos láminas suman los mismos {totalRegistros} registros de la tabla.</p>
       <div class="grid lg:grid-cols-2 gap-8">
-        <Lamina nombre="coordinaciones-municipales-2027-lamina-1" alt="Lámina 1 de 2: registros aprobados de Aguascalientes a Jalisco, 369 registros en 12 entidades" pie="Lámina 1 de 2, de Aguascalientes a Jalisco." />
-        <Lamina nombre="coordinaciones-municipales-2027-lamina-2" alt="Lámina 2 de 2: registros aprobados de Morelos a Yucatán, 338 registros en 12 entidades" pie="Lámina 2 de 2, de Morelos a Yucatán." />
+        <Lamina nombre="coordinaciones-municipales-2027-lamina-1" alt="Lámina 1 de 2: registros aprobados de Aguascalientes a Jalisco, 384 registros en 13 entidades" pie="Lámina 1 de 2, de Aguascalientes a Jalisco." />
+        <Lamina nombre="coordinaciones-municipales-2027-lamina-2" alt="Lámina 2 de 2: registros aprobados de Morelos a Yucatán, 459 registros en 13 entidades" pie="Lámina 2 de 2, de Morelos a Yucatán." />
       </div>
     </div>
   </section>

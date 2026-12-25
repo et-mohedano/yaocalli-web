@@ -33,6 +33,10 @@ export interface MunicipioObservatorio {
   actualizado: string;
   /** Nombre de archivo en src/assets/observatorio/, sin extensión. */
   lamina: string;
+  /** Segunda lámina, cuando los perfiles no caben en una. */
+  lamina2?: string;
+  /** Claves de FUENTES que respaldan la lectura y no están en ningún perfil. */
+  fuentesLectura?: string[];
   resumen: string;
   lectura: string;
   /** En orden alfabético por apellido. */
@@ -175,6 +179,56 @@ export const FUENTES: Record<string, { medio: string; titulo: string; url: strin
     titulo: 'Cabildo de Jaltocán: cinco integrantes no acreditan estudios superiores',
     url: 'https://criteriohidalgo.com/noticias/hidalgo/cabildo-de-jaltocan-cinco-integrantes-no-acreditan-estudios-superiores',
   },
+  'zunoticia-natanael': {
+    medio: 'Zunoticia, 11 de octubre de 2026',
+    titulo: 'Natanael Hernández Vite se registra como aspirante de Morena a la alcaldía de Huautla',
+    url: 'https://www.zunoticia.com/noticias-de-hidalgo/2026/10/11/natanael-hernandez-vite-se-registra-como-aspirante-de-morena-a-la-alcaldia-de-huautla/',
+  },
+  'silla-huautla': {
+    medio: 'La Silla Rota Hidalgo, columna El Centinela, 13 de diciembre de 2026',
+    titulo: 'El Centinela',
+    url: 'https://lasillarota.com/hidalgo/el-centinela/2026/12/13/el-centinela-541647.html',
+  },
+  'universal-doralicia': {
+    medio: 'El Universal Hidalgo, 19 de abril de 2024',
+    titulo: 'Tumban a candidato de Morena y registran a exdiputada',
+    url: 'https://www.eluniversalhidalgo.com.mx/municipios/tumban-a-candidato-de-morena-y-registran-a-exdiputada/',
+  },
+  'congreso-doralicia': {
+    medio: 'Congreso de Hidalgo',
+    titulo: 'Segundo informe de la diputada Doralicia Martínez Bautista, LXIV Legislatura (PDF)',
+    url: 'https://www.congreso-hidalgo.gob.mx/trabajo_legislativo/trabajo_diputados/archivos/SEGUNDO-INFORME-DORALICIA-MARTINEZ.pdf',
+  },
+  'huautla-cronologia': {
+    medio: 'Ayuntamiento de Huautla',
+    titulo: 'Cronología de presidentes municipales',
+    url: 'https://huautla.gob.mx/tu-municipio/cronologia-de-presidentes',
+  },
+  'zunoticia-verde-huautla': {
+    medio: 'Zunoticia, columna Espejeando, 26 de noviembre de 2026',
+    titulo: 'Espejeando',
+    url: 'https://www.zunoticia.com/noticias-de-hidalgo/2026/11/26/espejeando-243/',
+  },
+  'ramales-oaxaca': {
+    medio: 'Rosy Ramales, 24 de diciembre de 2026',
+    titulo: 'Morena aprueba 68 registros definitivos para coordinaciones municipales en Oaxaca',
+    url: 'https://rosyramales.com/morena-aprueba-68-registros-definitivos-para-coordinaciones-municipales-en-oaxaca/',
+  },
+  'elefante-tamaulipas': {
+    medio: 'Elefante Blanco, 24 de diciembre de 2026',
+    titulo: 'Morena define coordinaciones en 18 municipios rumbo a 2027',
+    url: 'https://elefanteblanco.mx/2026/12/24/morena-define-coordinaciones-en-18-municipios-rumbo-a-2027/',
+  },
+  'infobae-nogales': {
+    medio: 'Infobae, 24 de diciembre de 2026',
+    titulo: 'Morena define Sonora: Marcela Valenzuela se queda con la coordinación en Nogales',
+    url: 'https://www.infobae.com/mexico/2026/12/24/morena-define-sonora-marcela-valenzuela-se-queda-con-la-coordinacion-en-nogales/',
+  },
+  'jornada-edomex': {
+    medio: 'La Jornada Estado de México, 24 de diciembre de 2026',
+    titulo: 'Morena revela segunda lista de coordinaciones de la transformación, pero después la baja',
+    url: 'https://lajornadaestadodemexico.com/morena-revela-segunda-lista-de-coordinaciones-de-la-transformacion-pero-despues-la-baja/',
+  },
   'ejecentral-cdmx': {
     medio: 'Eje Central, 23 de diciembre de 2026',
     titulo: 'Morena aprueba a Erika Rosales y Roberto Mejía como coordinadores de Xochimilco y Tláhuac en CDMX; perfil y trayectoria',
@@ -291,7 +345,7 @@ export const municipios = (datosMunicipios as MunicipioObservatorio[])
   .map((m) => {
     const territorio = mapa.municipios.find((t) => t.nombre === m.nombre);
     if (!territorio) throw new Error(`Observatorio: "${m.nombre}" no existe en hidalgo-municipios.json`);
-    for (const clave of [...m.perfiles.flatMap((p) => p.fuentes), ...m.otros.map((o) => o.fuente), ...(m.medicion ? [m.medicion.fuente] : [])]) {
+    for (const clave of [...m.perfiles.flatMap((p) => p.fuentes), ...(m.fuentesLectura ?? []), ...m.otros.map((o) => o.fuente), ...(m.medicion ? [m.medicion.fuente] : [])]) {
       if (!FUENTES[clave]) throw new Error(`Observatorio: falta la fuente "${clave}" (${m.nombre})`);
     }
     return { ...m, territorio };

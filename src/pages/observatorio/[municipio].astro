@@ -31,7 +31,8 @@ const imagenAlt = `Observatorio electoral Hidalgo 2027: ${m.perfiles.length} per
 const aprobado = aprobados.perfiles.find((p) => p.municipio === m.nombre);
 const conRegistro = m.perfiles.filter((p) => p.estado === 'registro');
 const agregados = m.perfiles.filter((p) => p.agregado);
-const clavesFuentes = [...new Set([...m.perfiles.flatMap((p) => p.fuentes), ...m.otros.map((o) => o.fuente), ...(m.medicion ? [m.medicion.fuente] : []), ...FUENTES_PROCESO])];
+const clavesFuentes = [...new Set([...m.perfiles.flatMap((p) => p.fuentes), ...(m.fuentesLectura ?? []), ...m.otros.map((o) => o.fuente), ...(m.medicion ? [m.medicion.fuente] : []), ...FUENTES_PROCESO])];
+const laminas = [m.lamina, ...(m.lamina2 ? [m.lamina2] : [])];
 const otrosMunicipios = municipios.filter((o) => o.slug !== m.slug);
 
 const faqs = [
@@ -159,13 +160,15 @@ const faqs = [
   </section>
 
   <section class="bg-white py-14 border-y border-g-300">
-    <div class="max-w-4xl mx-auto px-5 sm:px-8">
-      <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana mb-6">Lámina de {m.nombre}</h2>
-      <Lamina
-        nombre={m.lamina}
-        alt={`Lámina del Observatorio Político-Electoral con los aspirantes a la coordinación municipal de Morena en ${m.nombre}, corte del ${fechaLarga(m.corteLamina ?? m.corte)}`}
-        pie={`Lámina publicada en Facebook, con corte del ${fechaLarga(m.corteLamina ?? m.corte)}.${agregados.length ? ` Después se agregó a esta página a ${lista.format(agregados.map((p) => p.nombre))}.` : ''}`}
-      />
+    <div class:list={[laminas.length > 1 ? 'max-w-6xl' : 'max-w-4xl', 'mx-auto px-5 sm:px-8']}>
+      <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana mb-6">{laminas.length > 1 ? 'Láminas' : 'Lámina'} de {m.nombre}</h2>
+      <div class:list={['grid gap-8', laminas.length > 1 && 'lg:grid-cols-2']}>
+      {laminas.map((nombre, i) => <Lamina
+        nombre={nombre}
+        alt={`Lámina${laminas.length > 1 ? ` ${i + 1} de ${laminas.length}` : ''} del Observatorio Político-Electoral con los aspirantes a la coordinación municipal de Morena en ${m.nombre}, corte del ${fechaLarga(m.corteLamina ?? m.corte)}`}
+        pie={`Lámina${laminas.length > 1 ? ` ${i + 1} de ${laminas.length},` : ''} publicada en Facebook, con corte del ${fechaLarga(m.corteLamina ?? m.corte)}.${agregados.length ? ` Después se agregó a esta página a ${lista.format(agregados.map((p) => p.nombre))}.` : ''}`}
+      />)}
+      </div>
     </div>
   </section>
 
