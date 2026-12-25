@@ -112,7 +112,7 @@ mapa — pero eso es independiente de la confidencialidad de los casos de client
 
 Este build no incluye configuración de despliegue (no se pidió en el alcance). Al elegir hosting (Netlify, Vercel, Cloudflare Pages u otro con soporte para Astro estático):
 
-1. Registra el dominio real y actualiza `site` en `astro.config.mjs` (hoy usa el marcador `https://www.yaocalli.mx`).
+1. El dominio es `https://consultorayaocalli.com`. Si cambia, actualiza `site` en `astro.config.mjs`, `SITIO` en `src/utils/seo.ts` y `public/robots.txt`.
 2. Resuelve todos los puntos de `../PENDIENTES.md` marcados como "bloquean el lanzamiento".
 3. `pnpm build` y sube el contenido de `dist/`.
 4. Verifica que `sitemap-index.xml` y `robots.txt` respondan con el dominio final, no con el marcador.

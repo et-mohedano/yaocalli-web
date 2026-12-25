@@ -34,9 +34,9 @@ const fechasPaginas = new Map([
 ]);
 
 // https://astro.build/config
-// NOTA: "site" es un dominio provisional — PENDIENTE registrar el dominio real (ver PENDIENTES.md).
+// "site" es el dominio de producción. También está en src/utils/seo.ts y public/robots.txt.
 export default defineConfig({
-  site: 'https://www.yaocalli.mx',
+  site: 'https://consultorayaocalli.com',
   trailingSlash: 'always',
   vite: {
     plugins: [tailwindcss()]

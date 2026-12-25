@@ -4,7 +4,7 @@ Todo lo que hace falta del cliente, todo lo que se asumió al construir y todo l
 
 ## Bloquean el lanzamiento (el sitio compila y funciona, pero con datos de marcador)
 
-1. **Dominio.** No existe todavía (confirmado en los tres documentos de especificación). El sitio usa `https://www.yaocalli.mx` como marcador en `astro.config.mjs` (`site`), en el `Layout.astro` (canonical, Open Graph) y en los JSON-LD. **Sustituir en cuanto se registre** y volver a generar `sitemap.xml`.
+1. ~~Dominio~~: **resuelto.** El sitio usa `https://consultorayaocalli.com` en canonical, Open Graph, JSON-LD, sitemap y robots.txt.
 2. ~~Número de WhatsApp~~ — **retirado.** Se quitaron los botones y la barra de WhatsApp a petición del cliente.
 3. ~~Correo institucional~~ — **retirado.** El sitio no publica correo; el contacto es solo por formulario.
 4. ~~Teléfono de contacto~~ — **retirado** a petición del cliente, junto con el horario de atención.
