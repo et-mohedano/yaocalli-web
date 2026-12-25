@@ -1,0 +1,190 @@
+---
+// Una página por persona con registro aprobado en Hidalgo. Los datos viven en src/data/observatorio/aprobados-hidalgo.json.
+import { Image } from 'astro:assets';
+import Layout from '../../../layouts/Layout.astro';
+import Hero from '../../../components/ui/Hero.astro';
+import Portico from '../../../components/ui/Portico.astro';
+import FaqAccordion from '../../../components/ui/FaqAccordion.astro';
+import BarChart from '../../../components/ui/BarChart.astro';
+import MunicipioSilueta from '../../../components/ui/MunicipioSilueta.astro';
+import { ESTADOS, FUENTES, RUTA_APROBADOS, aprobados, fechaLarga, getRetrato, municipios, type AprobadoConTerritorio } from '../../../data/observatorio';
+import { ORGANIZACION } from '../../../data/organizacion';
+import mapa from '../../../data/hidalgo-municipios.json';
+import { jsonLdArticulo, jsonLdFaq, jsonLdMigas, jsonLdVideo } from '../../../utils/seo';
+
+export function getStaticPaths() {
+  return aprobados.perfiles.map((p, i) => ({
+    params: { perfil: p.slug },
+    props: { p, anterior: aprobados.perfiles.at(i - 1)!, siguiente: aprobados.perfiles[(i + 1) % aprobados.perfiles.length] },
+  }));
+}
+
+const { p, anterior, siguiente } = Astro.props as Record<'p' | 'anterior' | 'siguiente', AprobadoConTerritorio>;
+const retrato = getRetrato(p.slug);
+const ficha = municipios.find((m) => m.nombre === p.municipio);
+const nf = new Intl.NumberFormat('es-MX');
+const corte = fechaLarga(aprobados.corte);
+
+const censo = p.territorio.censo!;
+const porcentaje = (n: number) => Math.round((n / censo.pobtot!) * 1000) / 10;
+const lugar = 1 + mapa.municipios.filter((m) => (m.censo?.pobtot ?? 0) > censo.pobtot!).length;
+const edades = [
+  { etiqueta: '0 a 14 años', valor: porcentaje(censo.pob0a14!) },
+  { etiqueta: '15 a 64 años', valor: porcentaje(censo.pob15a64!) },
+  { etiqueta: '65 años y más', valor: porcentaje(censo.pob65mas!) },
+].map((d) => ({ ...d, valorTexto: `${d.valor.toFixed(1)}%` }));
+
+const titulo = `Quién es ${p.nombre}, registro aprobado de Morena en ${p.municipioCorto}`;
+const tituloLargo = `${p.nombre}, ${p.municipioCorto} 2027 | Yaocalli`;
+const tituloSEO = tituloLargo.length > 60 ? tituloLargo.replace(' 2027', '') : tituloLargo;
+const descripcion = `${p.nombre} tiene el registro aprobado de Morena en ${p.municipioCorto}, Hidalgo, rumbo a 2027. ${p.documentado ? 'Vea su trayectoria y fuentes.' : 'Vea los datos del municipio.'}`;
+const imagen = `/images/observatorio/perfiles/${p.slug}.png`;
+
+const faqs = [
+  { pregunta: `¿Quién es ${p.nombre}?`, respuesta: p.texto },
+  { pregunta: `¿${p.nombre} ya tiene la candidatura de Morena en ${p.municipioCorto}?`, respuesta: `Todavía no. Morena aprobó su registro para la coordinación municipal el ${corte}. La dirigencia estatal aclaró que obtenerla no garantiza la candidatura a la presidencia municipal.` },
+  { pregunta: `¿Cuántos habitantes tiene ${p.municipio}?`, respuesta: `${nf.format(censo.pobtot!)} habitantes, según el Censo de Población y Vivienda 2020 del INEGI. Ocupa el lugar ${lugar} de ${mapa.municipios.length} municipios de Hidalgo por población.` },
+];
+const claves = ['jornada-aprobados', 'milenio-aprobados', ...p.fuentes];
+---
+
+<Layout
+  title={tituloSEO}
+  description={descripcion}
+  imagen={imagen}
+  imagenAlt={`${p.nombre}, registro aprobado de Morena en ${p.municipio}`}
+  articulo={{ publicado: '2026-12-24', modificado: aprobados.actualizado }}
+  noindex={!p.documentado}
+  jsonLd={[
+    jsonLdArticulo({
+      titulo,
+      descripcion,
+      fechaPublicacion: '2026-12-24',
+      fechaModificacion: aprobados.actualizado,
+      autor: ORGANIZACION.nombre,
+      ruta: p.ruta,
+      imagen,
+      sobre: { nombre: p.nombre, cargo: p.cargo },
+    }),
+    jsonLdMigas([{ nombre: 'Observatorio', ruta: '/observatorio/' }, { nombre: 'Registros aprobados en Hidalgo', ruta: RUTA_APROBADOS }, { nombre: p.nombre, ruta: p.ruta }]),
+    jsonLdFaq(faqs),
+    ...(p.video ? [jsonLdVideo({ titulo, descripcion, ...p.video })] : []),
+  ]}
+>
+  <Hero class="py-14" containerClass="max-w-6xl mx-auto px-5 sm:px-8" segments={[{ text: titulo }]} titleClass="text-3xl sm:text-4xl max-w-3xl">
+    <p slot="eyebrow" class="font-sans text-sm font-medium mb-3 text-g-400">
+      <a href="/observatorio/" class="text-barro-pale hover:underline">Observatorio</a> /{' '}
+      <a href={RUTA_APROBADOS} class="text-barro-pale hover:underline">Registros aprobados</a> / {p.municipioCorto}
+    </p>
+    <div class="mt-8 grid md:grid-cols-[auto_1fr] gap-8 lg:gap-12 items-start">
+      <figure class="m-0" style={`width:${Math.min(retrato.width, 300)}px;max-width:100%`}>
+        <Image src={retrato} alt={`Retrato de ${p.nombre}`} loading="eager" class="w-full h-auto rounded-sm border border-g-700" />
+        <figcaption class="mt-2 font-sans text-sm text-g-400">
+          Foto: {p.foto.url ? <a href={p.foto.url} target="_blank" rel="noopener" class="text-barro-pale underline">{p.foto.credito}</a> : p.foto.credito}
+        </figcaption>
+      </figure>
+      <div>
+        <p class="font-sans font-medium text-xl text-barro-pale">{p.cargo}</p>
+        <p class="mt-3 font-sans text-lg sm:text-xl text-g-300 leading-relaxed">{p.texto}</p>
+        <p class="mt-6 font-sans text-sm text-g-400">
+          Registro aprobado: <time datetime={aprobados.corte}>{corte}</time> · Actualizado: <time datetime={aprobados.actualizado}>{fechaLarga(aprobados.actualizado)}</time>
+        </p>
+      </div>
+    </div>
+  </Hero>
+
+  {p.video && (
+    <section class="bg-white py-14 border-b border-g-300">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana mb-6">Video del perfil</h2>
+        <iframe
+          src={`https://www.youtube-nocookie.com/embed/${p.video.youtube}`}
+          title={`Video: ${titulo}`}
+          loading="lazy"
+          allow="encrypted-media; picture-in-picture; fullscreen"
+          class="block w-full max-w-sm aspect-[9/16] mx-auto border border-g-300 rounded-sm"
+        ></iframe>
+      </div>
+    </section>
+  )}
+
+  {p.documentado && (
+    <section class="bg-cal py-14">
+      <div class="max-w-4xl mx-auto px-5 sm:px-8">
+        <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana mb-8">Trayectoria pública</h2>
+        <ol class="space-y-5">
+          {p.trayecto.map((h) => (
+            <li class="grid sm:grid-cols-[11rem_1fr] gap-x-6 gap-y-1 bg-white border border-g-300 rounded-sm p-5 font-sans">
+              <p class="font-bold text-barro-deep">{h.periodo}</p>
+              <div>
+                <p class="text-[17px] text-g-800 leading-relaxed">{h.texto}</p>
+                <p class="mt-1 text-sm text-g-600">
+                  Fuente: {h.fuente
+                    ? <a href={FUENTES[h.fuente].url} target="_blank" rel="noopener" class="underline text-barro-deep" title={FUENTES[h.fuente].titulo}>{FUENTES[h.fuente].medio}</a>
+                    : 'recopilación de Yaocalli en fuentes abiertas'}
+                </p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  )}
+
+  <section class="bg-white py-14 border-y border-g-300">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="font-serif font-bold text-2xl sm:text-3xl text-obsidiana">{p.municipio} en datos</h2>
+        <p class="mt-4 text-lg text-g-800 leading-relaxed">
+          Viven {nf.format(censo.pobtot!)} personas, {porcentaje(censo.pobfem!).toFixed(1)}% mujeres. Es el lugar {lugar} de {mapa.municipios.length} municipios de Hidalgo por población, con una escolaridad promedio de {censo.graproes} años.
+        </p>
+        <div class="mt-6 bg-cal border border-g-300 rounded-sm p-6">
+          <h3 class="font-sans font-medium text-base text-obsidiana mb-2">Población por edad</h3>
+          <BarChart datos={edades} max={100} />
+        </div>
+        <p class="mt-3 font-sans text-sm text-g-600">{mapa.fuenteCenso}</p>
+      </div>
+      <MunicipioSilueta path={p.territorio.path} nombre={p.municipio} class="max-w-72 mx-auto w-full" />
+    </div>
+  </section>
+
+  <section class="bg-cal py-14">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-12">
+      <div>
+        <h2 class="font-serif font-bold text-2xl text-obsidiana mb-6">Preguntas frecuentes</h2>
+        <FaqAccordion items={faqs} />
+      </div>
+      <div class="font-sans">
+        <h2 class="font-serif font-bold text-2xl text-obsidiana mb-6">Fuentes y criterios</h2>
+        <ul class="space-y-3 text-base">
+          {claves.map((clave) => (
+            <li>
+              <a href={FUENTES[clave].url} target="_blank" rel="noopener" class="underline">{FUENTES[clave].titulo}</a>
+              <span class="block text-sm text-g-600">{FUENTES[clave].medio}</span>
+            </li>
+          ))}
+        </ul>
+        <p class="mt-5 text-sm text-g-700"><strong class="font-medium">{ESTADOS.aprobado.etiqueta}:</strong> {ESTADOS.aprobado.significado}</p>
+        <p class="mt-5 text-base text-g-700">
+          Si hay un dato por corregir, <a href="/contacto/" class="underline">escríbanos con el enlace a la fuente</a>.
+          {ficha && <> También puede ver a <a href={`/observatorio/${ficha.slug}/`} class="underline">quiénes aspiraban en {ficha.nombreCorto}</a>.</>}
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <nav aria-label="Otros registros aprobados" class="bg-white py-12 border-t border-g-300">
+    <ul class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-wrap gap-3 font-sans">
+      {[anterior, siguiente].map((o) => (
+        <li><a href={o.ruta} class="inline-flex items-center min-h-11 px-4 border border-g-300 rounded-full hover:border-barro">{o.municipioCorto}: {o.nombre}</a></li>
+      ))}
+      <li><a href={RUTA_APROBADOS} class="inline-flex items-center min-h-11 px-4 border border-g-300 rounded-full hover:border-barro">Ver los {aprobados.perfiles.length} registros</a></li>
+    </ul>
+  </nav>
+
+  <Portico
+    titulo={`Conozca qué piensa la gente en ${p.municipioCorto}`}
+    texto="Medimos conocimiento, imagen y prioridades con encuestas municipales de método auditable."
+    cta={{ etiqueta: 'Solicitar propuesta', href: '/contacto/' }}
+  />
+</Layout>

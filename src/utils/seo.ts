@@ -79,6 +79,8 @@ export function jsonLdArticulo(opts: {
   autor: string;
   ruta: string;
   imagen?: string;
+  /** Persona de la que trata la página. */
+  sobre?: { nombre: string; cargo: string };
 }) {
   return {
     '@context': 'https://schema.org',
@@ -95,6 +97,22 @@ export function jsonLdArticulo(opts: {
       logo: { '@type': 'ImageObject', url: LOGO },
     },
     mainEntityOfPage: `${SITIO}${opts.ruta}`,
+    ...(opts.sobre && { about: { '@type': 'Person', name: opts.sobre.nombre, jobTitle: opts.sobre.cargo } }),
+  };
+}
+
+/** JSON-LD de video de YouTube, en la página donde se reproduce. */
+export function jsonLdVideo(opts: { titulo: string; descripcion: string; youtube: string; publicado: string; segundos: number }) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: opts.titulo,
+    description: opts.descripcion,
+    thumbnailUrl: `https://i.ytimg.com/vi/${opts.youtube}/hqdefault.jpg`,
+    uploadDate: opts.publicado,
+    duration: `PT${opts.segundos}S`,
+    embedUrl: `https://www.youtube-nocookie.com/embed/${opts.youtube}`,
+    inLanguage: 'es-MX',
   };
 }
 

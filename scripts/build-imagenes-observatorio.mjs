@@ -78,6 +78,38 @@ await guardar(
   'registros-aprobados-hidalgo-2027',
 );
 
+// Una imagen por persona con registro aprobado: retrato a la derecha, nombre en dos líneas a la izquierda.
+await mkdir(new URL('perfiles/', SALIDA), { recursive: true });
+await Promise.all(
+  aprobados.perfiles.map(async (p) => {
+    const palabras = p.nombre.split(' ');
+    const corte = palabras.length - 2;
+    const lineas = [palabras.slice(0, corte).join(' '), palabras.slice(corte).join(' ')];
+    const retrato = await sharp(fileURLToPath(new URL(`src/assets/observatorio/retratos/${p.slug}.jpg`, RAIZ)))
+      .resize(380, 380, { fit: 'cover', position: 'top' })
+      .png()
+      .toBuffer();
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#14110F"/>
+  <path d="${reticula}" stroke="#EFE9DE" stroke-opacity="0.07"/>
+  <g transform="translate(70,56) scale(0.6)" fill="none" stroke-linejoin="round">
+    <path d="M70 106 H106 V14 H14 V106 H50" stroke="#EFE9DE" stroke-width="11"/>
+    <path d="M36 86 V70 H60 V54 H84" stroke="#C98F72" stroke-width="10"/>
+  </g>
+  <text x="156" y="104" font-family="Georgia, serif" font-size="38" fill="#EFE9DE">Yaocalli</text>
+  <text x="78" y="222" font-family="Arial, sans-serif" font-size="24" fill="#C98F72">Observatorio electoral Hidalgo 2027</text>
+  ${lineas.map((l, i) => `<text x="76" y="${300 + i * 68}" font-family="Georgia, serif" font-weight="bold" font-size="56" fill="#EFE9DE">${l}</text>`).join('')}
+  <text x="78" y="440" font-family="Arial, sans-serif" font-size="34" fill="#C98F72">${p.municipioCorto}</text>
+  <text x="78" y="492" font-family="Arial, sans-serif" font-size="26" fill="#EFE9DE">Registro aprobado de Morena</text>
+  <text x="78" y="560" font-family="Arial, sans-serif" font-size="24" fill="#B0A99B">Corte: ${fecha(aprobados.corte)}</text>
+</svg>`;
+    await sharp(Buffer.from(svg))
+      .composite([{ input: retrato, left: 750, top: 125 }])
+      .png({ compressionLevel: 9, palette: true })
+      .toFile(fileURLToPath(new URL(`perfiles/${p.slug}.png`, SALIDA)));
+  }),
+);
+
 const { entidades } = coordinaciones;
 const barras = [...entidades]
   .sort((a, b) => b.registros / b.universo - a.registros / a.universo)

@@ -129,6 +129,11 @@ del manual de identidad (`1_Manual_de_Identidad_Yaocalli.html`):
 54. **Huautla.** Siete de los diez perfiles se apoyan solo en la lámina. Falta la nota original de cada solicitud, también la de Noel Medecigo y Doralicia Martínez.
     La lámina ubica a Noel Medecigo como alcalde en 2009-2012, y la cronología del Ayuntamiento en 2006-2009, así que la ficha omite el periodo.
     El cargo de regidora de Doralicia Martínez también viene de la lámina.
+55. **Páginas por persona (24 de diciembre).** Once retratos salen de las láminas, a 234 px: hacen falta fotos de al menos 1080 px con permiso de uso. Los de
+    Actopan, Mineral de la Reforma, Tepeji y Mixquiahuala vienen de sitios oficiales.
+56. **Datos por confirmar en esas páginas.** Escamilla Jiménez (San Salvador): La Silla Rota dice que fue regidor y la lámina dice que no tuvo cargo de elección.
+    Prieto Avendaño (Tecozautla): los medios difieren en su formación. Hernández Escamilla (Cuautepec): se quitó "maestra", porque la prensa reporta estudios de
+    técnico superior. Miranda Miranda: se corrigió a diputada federal suplente. Los hitos con `"fuente": null` siguen sin nota original.
 
 ## Notas técnicas de la construcción
 

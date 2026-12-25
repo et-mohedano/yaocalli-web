@@ -55,8 +55,8 @@ const faqs = [
         Morena publicó el {fechaLarga(aprobados.corte)} los registros de {aprobados.perfiles.length} municipios, para {aprobados.mujeres} mujeres y {aprobados.hombres} hombres.
       </p>
       <ul class="mt-6 flex flex-wrap gap-2 font-sans">
-        {aprobados.perfiles.map((p, i) => (
-          <li><a href={`${RUTA_APROBADOS}#registro-${i + 1}`} class="inline-flex items-center min-h-11 px-4 border border-g-300 rounded-full hover:border-barro">{p.municipio}</a></li>
+        {aprobados.perfiles.map((p) => (
+          <li><a href={p.ruta} class="inline-flex items-center min-h-11 px-4 border border-g-300 rounded-full hover:border-barro">{p.municipioCorto}: {p.nombre}</a></li>
         ))}
       </ul>
       <a href={RUTA_APROBADOS} class="mt-6 inline-flex items-center min-h-11 font-sans font-medium text-barro-deep underline">Ver los {aprobados.perfiles.length} perfiles y su trayectoria</a>

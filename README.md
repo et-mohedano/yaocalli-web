@@ -63,6 +63,7 @@ Las fichas viven en `src/data/observatorio/municipios.json` y la tabla nacional 
 4. Cambia `corte` y `actualizado` en cada edición. Conserva `slug` y `publicado`.
 5. Si hay una encuesta publicada, usa `medicion` con población, fechas y fuente (ejemplo: Pachuca). El mapa ubica solo a cada municipio. Si un rótulo choca con otro, ajústalo en `ROTULOS` de `MapaFichas.astro`.
 6. Si Morena aprueba un registro en Hidalgo, agrégalo a `aprobados-hidalgo.json` (en orden alfabético por municipio), ajusta `mujeres` y `hombres`, y actualiza la fila de Hidalgo en `coordinaciones.json`. Si el municipio tiene ficha, cambia el `estado` del perfil a `aprobado`. Si la lámina es de una fecha anterior, guárdala en `corteLamina`.
+   Cada persona de ese archivo genera su página en `/observatorio/registros-aprobados-hidalgo-2027/<slug>/`. Guarda su retrato en `src/assets/observatorio/retratos/<slug>.jpg` y llena `trayecto` con hechos y su fuente. Con `trayecto` vacío, la página lleva `noindex` y queda fuera del sitemap. Los guiones y el prompt de video están en `videos/registros-aprobados-hidalgo-2027/`.
 7. Corre `node scripts/build-imagenes-observatorio.mjs` para regenerar las imágenes de compartir.
 
 ## Cómo agregar un caso de estudio

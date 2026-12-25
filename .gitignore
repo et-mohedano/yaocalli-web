@@ -1,5 +1,7 @@
 # build output
 dist/
+# videos renderizados
+videos/salida/
 # generated types
 .astro/
 

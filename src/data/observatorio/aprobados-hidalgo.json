@@ -1,24 +1,189 @@
 {
   "corte": "2026-12-23",
   "publicado": "2026-12-23",
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "mujeres": 8,
   "hombres": 7,
   "perfiles": [
-    { "municipio": "Actopan", "nombre": "Miguel Ángel Moreno Zamora", "trayectoria": "Diputación local", "texto": "Diputado local de Morena por el Distrito VIII y presidente de la Comisión de Hacienda. Es maestro en Alta Dirección y fue secretario general municipal.", "fuentes": ["ieeh-diputaciones", "criterio-comisiones"] },
-    { "municipio": "Atitalaquia", "nombre": "Claudia Arisbée Sandoval Ramírez", "trayectoria": "Presidencia municipal", "texto": "Presidenta municipal 2024-2027 por Morena. Su gestión reporta obra pública en Tlamaco, Dendho y San José Bojay.", "fuentes": [] },
-    { "municipio": "Cuautepec de Hinojosa", "nombre": "María Nancy Hernández Escamilla", "trayectoria": "Cabildo", "texto": "Maestra y síndica hacendaria, electa en la elección extraordinaria de diciembre de 2024. Preside la Comisión de Hacienda del Cabildo.", "fuentes": [] },
-    { "municipio": "Francisco I. Madero", "nombre": "Juan José Pérez Camargo", "trayectoria": "Otra trayectoria", "texto": "Licenciado. Presidió el Concejo Municipal Interino en 2020, cuando la pandemia aplazó la elección.", "fuentes": ["milenio-concejos"] },
-    { "municipio": "Huichapan", "nombre": "Yeymi Yadira Solís Zavala", "trayectoria": "Presidencia municipal", "texto": "Presidenta municipal en funciones y maestra en Educación. Participó en su comité seccional y en la defensa del voto.", "fuentes": ["huichapan-presupuesto"] },
-    { "municipio": "Mineral de la Reforma", "nombre": "Hilda Miranda Miranda", "trayectoria": "Diputación local", "texto": "Diputada local de Morena por el Distrito XVII. Preside la Comisión de Asuntos Urbanos y Metropolitanos. Fue regidora y diputada federal, y militó en el PRD hasta 2019.", "fuentes": ["ieeh-diputaciones"] },
-    { "municipio": "Mixquiahuala de Juárez", "nombre": "Heriberto Cruz Aguilar", "trayectoria": "Cabildo", "texto": "Médico veterinario zootecnista y regidor 2024-2027. Llegó al Cabildo por Movimiento Ciudadano y dejó ese partido en octubre de 2026.", "fuentes": [] },
-    { "municipio": "San Salvador", "nombre": "Juan Carlos Escamilla Jiménez", "trayectoria": "Otra trayectoria", "texto": "Ingeniero civil por la UNAM. Refiere experiencia en gasoductos, administración pública y consultoría a ayuntamientos en finanzas e ingresos.", "fuentes": [] },
-    { "municipio": "Santiago Tulantepec de Lugo Guerrero", "nombre": "Ma. Yanet Fernández Fernández", "trayectoria": "Presidencia municipal", "texto": "Presidenta municipal 2024-2027, electa por Morena y Nueva Alianza.", "fuentes": [] },
-    { "municipio": "Tecozautla", "nombre": "Marisol Prieto Avendaño", "trayectoria": "Presidencia municipal", "texto": "Presidenta municipal por Morena y Nueva Alianza, con estudios en filosofía y derecho. Fue regidora, diputada federal suplente y candidata a la alcaldía en 2020.", "fuentes": [] },
-    { "municipio": "Tepehuacán de Guerrero", "nombre": "Francisco Martínez Enríquez", "trayectoria": "Presidencia municipal", "texto": "Presidente municipal por Morena y Nueva Alianza, originario de Acoxcatlán. Fue director de Gobernación y de Obras Públicas.", "fuentes": ["criterio-tepehuacan"] },
-    { "municipio": "Tepeji del Río de Ocampo", "nombre": "Aldo Meza Hernández", "trayectoria": "Diputación local", "texto": "Cirujano dentista y diputado local de Morena por el Distrito XV. Preside la Comisión de Planeación y Prospectiva.", "fuentes": ["ieeh-diputaciones"] },
-    { "municipio": "Tezontepec de Aldama", "nombre": "Pompeyo Aguilar Ortiz", "trayectoria": "Cabildo", "texto": "Abogado, empresario inmobiliario y regidor. En 2024 compitió por la alcaldía como candidato independiente.", "fuentes": [] },
-    { "municipio": "Tlanchinol", "nombre": "Lizeth Dalila Guillermo Tolentino", "trayectoria": "Cabildo", "texto": "Ingeniera y regidora de Morena 2024-2027.", "fuentes": ["criterio-guillermo"] },
-    { "municipio": "Tlaxcoapan", "nombre": "Yolanda Cruz Jiménez", "trayectoria": "Por documentar", "texto": "No localizamos información pública sobre su trayectoria. Si tiene una fuente, puede enviarla desde la página de contacto.", "fuentes": [] }
+    {
+      "municipio": "Actopan", "municipioCorto": "Actopan", "nombre": "Miguel Ángel Moreno Zamora", "slug": "miguel-angel-moreno-zamora",
+      "trayectoria": "Diputación local", "cargo": "Diputado local, Distrito VIII",
+      "texto": "Diputado local de Morena por el Distrito VIII y presidente de la Comisión de Hacienda y Presupuesto. Es maestro en Alta Dirección de Personal, fue secretario general municipal de Actopan y árbitro de futbol profesional.",
+      "foto": {"credito":"Congreso del Estado de Hidalgo","url":"https://congresohidalgo.gob.mx/diputado-miguel-angel-moreno-zamora/"},
+      "trayecto": [
+        { "periodo": "Formación", "texto": "Maestro en Alta Dirección de Personal por el Cenhies.", "fuente": "congreso-moreno" },
+        { "periodo": "Antes", "texto": "Secretario general municipal de Actopan y árbitro de futbol profesional.", "fuente": "congreso-moreno" },
+        { "periodo": "2023-2024", "texto": "Coordinador de Operación Institucional de la Secretaría del Despacho.", "fuente": "congreso-moreno" },
+        { "periodo": "2024", "texto": "Toma protesta como diputado local por el Distrito VIII.", "fuente": "criterio-legislatura" },
+        { "periodo": "Hoy", "texto": "Preside la Comisión de Hacienda y Presupuesto del Congreso.", "fuente": "congreso-moreno" }
+      ]
+    },
+    {
+      "municipio": "Atitalaquia", "municipioCorto": "Atitalaquia", "nombre": "Claudia Arisbée Sandoval Ramírez", "slug": "claudia-arisbee-sandoval-ramirez",
+      "trayectoria": "Presidencia municipal", "cargo": "Presidenta municipal 2024-2027",
+      "texto": "Presidenta municipal 2024-2027 por Morena y licenciada en Derecho. Trabajó en una notaría pública de 2019 a 2023. Su gestión reporta obra pública en Tlamaco, Dendho y San José Bojay.",
+      "foto": {"credito":"Lámina del Observatorio, 23 de diciembre de 2026"},
+      "trayecto": [
+        { "periodo": "Formación", "texto": "Licenciada en Derecho.", "fuente": "silla-perfiles" },
+        { "periodo": "2019-2023", "texto": "Jefa del área de gestores en una notaría pública.", "fuente": "silla-perfiles" },
+        { "periodo": "2024", "texto": "Inicia su periodo como presidenta municipal, electa por Morena.", "fuente": "silla-perfiles" },
+        { "periodo": "Diciembre de 2024", "texto": "Presenta el informe de sus primeros 100 días de gobierno.", "fuente": "boveda-atitalaquia" },
+        { "periodo": "Hoy", "texto": "Su gestión reporta obra pública en Tlamaco, Dendho y San José Bojay.", "fuente": null }
+      ]
+    },
+    {
+      "municipio": "Cuautepec de Hinojosa", "municipioCorto": "Cuautepec", "nombre": "María Nancy Hernández Escamilla", "slug": "maria-nancy-hernandez-escamilla",
+      "trayectoria": "Cabildo", "cargo": "Síndica hacendaria",
+      "texto": "Síndica hacendaria, emanada de Morena tras la elección extraordinaria de diciembre de 2024. Cuenta con estudios de técnico superior universitario y preside la Comisión de Hacienda del Cabildo.",
+      "foto": {"credito":"Lámina del Observatorio, 23 de diciembre de 2026"},
+      "trayecto": [
+        { "periodo": "Formación", "texto": "Estudios de técnico superior universitario.", "fuente": "silla-perfiles" },
+        { "periodo": "Diciembre de 2024", "texto": "Cuautepec repite su elección municipal y ella llega al Cabildo como síndica hacendaria por Morena.", "fuente": "centinela-cuautepec" },
+        { "periodo": "Hoy", "texto": "Síndica hacendaria en la planilla del alcalde Jorge Hernández Araus.", "fuente": "silla-perfiles" },
+        { "periodo": "Hoy", "texto": "Preside la Comisión de Hacienda del Cabildo.", "fuente": null }
+      ]
+    },
+    {
+      "municipio": "Francisco I. Madero", "municipioCorto": "Francisco I. Madero", "nombre": "Juan José Pérez Camargo", "slug": "juan-jose-perez-camargo",
+      "trayectoria": "Otra trayectoria", "cargo": "Expresidente del Concejo Municipal Interino",
+      "texto": "Licenciado. Presidió el Concejo Municipal Interino del 5 de septiembre al 14 de diciembre de 2020, cuando la pandemia aplazó la elección.",
+      "foto": {"credito":"Lámina del Observatorio, 23 de diciembre de 2026"},
+      "trayecto": [
+        { "periodo": "Formación", "texto": "Licenciado.", "fuente": null },
+        { "periodo": "Septiembre de 2020", "texto": "Queda al frente del Concejo Municipal Interino.", "fuente": "milenio-concejos" },
+        { "periodo": "5 de septiembre al 14 de diciembre de 2020", "texto": "Encabeza el Concejo mientras se realiza la elección aplazada por la pandemia. Tenía 30 años.", "fuente": "silla-perfiles" }
+      ]
+    },
+    {
+      "municipio": "Huichapan", "municipioCorto": "Huichapan", "nombre": "Yeymi Yadira Solís Zavala", "slug": "yeymi-yadira-solis-zavala",
+      "trayectoria": "Presidencia municipal", "cargo": "Presidenta municipal 2024-2027",
+      "texto": "Presidenta municipal 2024-2027 por Morena y maestra de primaria y secundaria. Participó en las campañas de Julio Menchaca y Claudia Sheinbaum, en su comité seccional y en la defensa del voto.",
+      "foto": {"credito":"Lámina del Observatorio, 23 de diciembre de 2026"},
+      "trayecto": [
+        { "periodo": "Profesión", "texto": "Maestra de primaria y secundaria.", "fuente": "silla-perfiles" },
+        { "periodo": "Antes", "texto": "Participa en las campañas de Julio Menchaca y Claudia Sheinbaum.", "fuente": "silla-perfiles" },
+        { "periodo": "2024", "texto": "Inicia su periodo como presidenta municipal, electa por Morena.", "fuente": "silla-perfiles" },
+        { "periodo": "Junio de 2026", "texto": "Su voto de calidad rompe un empate 7 a 7 y aprueba bajar 50% las dietas de regidores, síndico y alcaldesa.", "fuente": "criterio-huichapan-dietas" }
+      ]
+    },
+    {
+      "municipio": "Mineral de la Reforma", "municipioCorto": "Mineral de la Reforma", "nombre": "Hilda Miranda Miranda", "slug": "hilda-miranda-miranda",
+      "trayectoria": "Diputación local", "cargo": "Diputada local, Distrito XVII",
+      "texto": "Diputada local de Morena por el Distrito XVII. Preside la Comisión de Asuntos Urbanos y Metropolitanos. Fue regidora, diputada suplente local y federal, y candidata a la alcaldía en 2020. Militó en el PRD hasta 2019.",
+      "foto": {"credito":"Congreso del Estado de Hidalgo","url":"https://congresohidalgo.gob.mx/diputada-hilda-miranda-miranda/"},
+      "trayecto": [
+        { "periodo": "Antes", "texto": "Integra el Cabildo de Mineral de la Reforma.", "fuente": "criterio-miranda" },
+        { "periodo": "Hasta 2019", "texto": "Milita en el PRD.", "fuente": null },
+        { "periodo": "2020", "texto": "Candidata a la presidencia municipal de Mineral de la Reforma.", "fuente": "congreso-miranda" },
+        { "periodo": "LXV Legislatura", "texto": "Diputada local suplente. También fue suplente en la Cámara de Diputados.", "fuente": "silla-perfiles" },
+        { "periodo": "2024", "texto": "Toma protesta como diputada local por el Distrito XVII.", "fuente": "criterio-legislatura" },
+        { "periodo": "Diciembre de 2025", "texto": "Defiende la reforma para que solo mujeres compitan por la gubernatura en 2028.", "fuente": "excelsior-miranda" }
+      ]
+    },
+    {
+      "municipio": "Mixquiahuala de Juárez", "municipioCorto": "Mixquiahuala", "nombre": "Heriberto Cruz Aguilar", "slug": "heriberto-cruz-aguilar",
+      "trayectoria": "Cabildo", "cargo": "Regidor 2024-2027",
+      "texto": "Médico veterinario zootecnista y regidor 2024-2027, presidente de la Comisión de Agua Potable. Fue candidato de Movimiento Ciudadano en 2024 y dejó ese partido en octubre de 2026.",
+      "foto": {"credito":"Gobierno Municipal de Mixquiahuala","url":"https://gobiernomixquiahuala.gob.mx/gobierno/"},
+      "trayecto": [
+        { "periodo": "Profesión", "texto": "Médico veterinario zootecnista.", "fuente": "mixquiahuala-gobierno" },
+        { "periodo": "2024", "texto": "Candidato de Movimiento Ciudadano, conocido como Beto Arilespor. Llega al Cabildo como regidor.", "fuente": "silla-perfiles" },
+        { "periodo": "Hoy", "texto": "Preside la Comisión de Agua Potable del Cabildo.", "fuente": "mixquiahuala-gobierno" },
+        { "periodo": "Octubre de 2026", "texto": "Anuncia su salida de Movimiento Ciudadano.", "fuente": "silla-quince" }
+      ]
+    },
+    {
+      "municipio": "San Salvador", "municipioCorto": "San Salvador", "nombre": "Juan Carlos Escamilla Jiménez", "slug": "juan-carlos-escamilla-jimenez",
+      "trayectoria": "Otra trayectoria", "cargo": "Ingeniero civil",
+      "texto": "Ingeniero civil por la UNAM. Refiere experiencia en gasoductos, administración pública y consultoría a ayuntamientos en finanzas e ingresos. La Silla Rota reporta que ha sido regidor en San Salvador.",
+      "foto": {"credito":"Lámina del Observatorio, 23 de diciembre de 2026"},
+      "trayecto": [
+        { "periodo": "Profesión", "texto": "Ingeniero civil.", "fuente": "silla-perfiles" },
+        { "periodo": "Formación", "texto": "Estudios en la UNAM.", "fuente": null },
+        { "periodo": "Experiencia", "texto": "Refiere trabajo en gasoductos, administración pública y consultoría a ayuntamientos en finanzas e ingresos.", "fuente": null },
+        { "periodo": "Cabildo", "texto": "La Silla Rota reporta que ha sido regidor de San Salvador.", "fuente": "silla-perfiles" }
+      ]
+    },
+    {
+      "municipio": "Santiago Tulantepec de Lugo Guerrero", "municipioCorto": "Santiago Tulantepec", "nombre": "Ma. Yanet Fernández Fernández", "slug": "ma-yanet-fernandez-fernandez",
+      "trayectoria": "Presidencia municipal", "cargo": "Presidenta municipal 2024-2027",
+      "texto": "Presidenta municipal 2024-2027, electa por Morena y Nueva Alianza. En su primer mes de gobierno, el Cabildo aprobó por unanimidad su propuesta de bajar 15% las dietas.",
+      "foto": {"credito":"Lámina del Observatorio, 23 de diciembre de 2026"},
+      "trayecto": [
+        { "periodo": "Formación", "texto": "Preparatoria concluida.", "fuente": "silla-perfiles" },
+        { "periodo": "2024", "texto": "Inicia su periodo como presidenta municipal, electa por Morena.", "fuente": "silla-perfiles" },
+        { "periodo": "9 de septiembre de 2024", "texto": "El Cabildo aprueba por unanimidad su propuesta de bajar 15% las dietas. La de la presidencia pasa de 39,892 a 33,909 pesos al mes.", "fuente": "criterio-tulantepec-dietas" }
+      ]
+    },
+    {
+      "municipio": "Tecozautla", "municipioCorto": "Tecozautla", "nombre": "Marisol Prieto Avendaño", "slug": "marisol-prieto-avendano",
+      "trayectoria": "Presidencia municipal", "cargo": "Presidenta municipal 2024-2027",
+      "texto": "Presidenta municipal por Morena y Nueva Alianza, con formación en Filosofía y Derecho. Fue regidora, diputada federal suplente y candidata a la alcaldía en 2020.",
+      "foto": {"credito":"Lámina del Observatorio, 23 de diciembre de 2026"},
+      "trayecto": [
+        { "periodo": "Formación", "texto": "Filosofía y Derecho, según Criterio Hidalgo. La Silla Rota la reporta como licenciada en Administración Pública.", "fuente": "criterio-prieto" },
+        { "periodo": "Antes", "texto": "Trabaja en Sagarpa, en las secretarías de Economía y de Energía, y en la alcaldía Cuauhtémoc de la Ciudad de México.", "fuente": "criterio-prieto" },
+        { "periodo": "2018-2021", "texto": "Diputada federal suplente.", "fuente": "silla-perfiles" },
+        { "periodo": "2020", "texto": "Candidata de Morena a la alcaldía, tras una resolución del tribunal electoral local.", "fuente": "milenio-tecozautla" },
+        { "periodo": "Antes de 2024", "texto": "Regidora de Tecozautla durante un año.", "fuente": "silla-perfiles" },
+        { "periodo": "2024", "texto": "Inicia su periodo como presidenta municipal.", "fuente": "silla-perfiles" }
+      ]
+    },
+    {
+      "municipio": "Tepehuacán de Guerrero", "municipioCorto": "Tepehuacán", "nombre": "Francisco Martínez Enríquez", "slug": "francisco-martinez-enriquez",
+      "trayectoria": "Presidencia municipal", "cargo": "Presidente municipal 2024-2027",
+      "texto": "Presidente municipal por Morena y Nueva Alianza, originario de Acoxcatlán. Fue contratista de obra y director de Gobernación y de Obras Públicas.",
+      "foto": {"credito":"Lámina del Observatorio, 23 de diciembre de 2026"},
+      "trayecto": [
+        { "periodo": "Formación", "texto": "Bachillerato.", "fuente": "silla-perfiles" },
+        { "periodo": "Antes", "texto": "Contratista de obra, director de Gobernación y director de Obras Públicas.", "fuente": "silla-perfiles" },
+        { "periodo": "2024", "texto": "Inicia su periodo como presidente municipal, tras ganar en candidatura común de Morena y Nueva Alianza.", "fuente": "silla-perfiles" },
+        { "periodo": "Junio de 2026", "texto": "Señala el desabasto de medicamentos como reto prioritario del municipio.", "fuente": "criterio-tepehuacan-salud" }
+      ]
+    },
+    {
+      "municipio": "Tepeji del Río de Ocampo", "municipioCorto": "Tepeji del Río", "nombre": "Aldo Meza Hernández", "slug": "aldo-meza-hernandez",
+      "trayectoria": "Diputación local", "cargo": "Diputado local, Distrito XV",
+      "texto": "Dentista y diputado local de Morena por el Distrito XV. Preside la Comisión de Planeación y Prospectiva. Fue titular de la Coordinación Territorial de Tepeji.",
+      "foto": {"credito":"Congreso del Estado de Hidalgo","url":"https://congresohidalgo.gob.mx/diputado-aldo-meza-hernandez/"},
+      "trayecto": [
+        { "periodo": "Profesión", "texto": "Dentista, egresado de la Universidad de Cuautitlán Izcalli.", "fuente": "congreso-meza" },
+        { "periodo": "Antes", "texto": "Titular de la Coordinación Territorial de Tepeji del Río.", "fuente": "congreso-meza" },
+        { "periodo": "2022", "texto": "Se suma al proyecto de Julio Menchaca, hoy gobernador.", "fuente": "silla-perfiles" },
+        { "periodo": "2024", "texto": "Toma protesta como diputado local por el Distrito XV.", "fuente": "criterio-legislatura" },
+        { "periodo": "Agosto de 2025", "texto": "Reporta 40 iniciativas en su primer informe de actividades.", "fuente": "noti7-meza" },
+        { "periodo": "Hoy", "texto": "Preside la Comisión de Planeación y Prospectiva.", "fuente": "congreso-meza" }
+      ]
+    },
+    {
+      "municipio": "Tezontepec de Aldama", "municipioCorto": "Tezontepec de Aldama", "nombre": "Pompeyo Aguilar Ortiz", "slug": "pompeyo-aguilar-ortiz",
+      "trayectoria": "Cabildo", "cargo": "Regidor",
+      "texto": "Licenciado en Derecho, empresario inmobiliario y regidor. En 2024 compitió por la alcaldía como candidato independiente.",
+      "foto": {"credito":"Lámina del Observatorio, 23 de diciembre de 2026"},
+      "trayecto": [
+        { "periodo": "Formación", "texto": "Licenciado en Derecho.", "fuente": "silla-perfiles" },
+        { "periodo": "Actividad", "texto": "Empresario inmobiliario.", "fuente": null },
+        { "periodo": "2024", "texto": "Candidato independiente a la presidencia municipal.", "fuente": "ieeh-independientes" },
+        { "periodo": "Hoy", "texto": "Regidor de Tezontepec de Aldama.", "fuente": "jornada-listas" }
+      ]
+    },
+    {
+      "municipio": "Tlanchinol", "municipioCorto": "Tlanchinol", "nombre": "Lizeth Dalila Guillermo Tolentino", "slug": "lizeth-dalila-guillermo-tolentino",
+      "trayectoria": "Cabildo", "cargo": "Regidora 2024-2027",
+      "texto": "Ingeniera y regidora de Morena 2024-2027. Fue candidata suplente en 2024.",
+      "foto": {"credito":"Lámina del Observatorio, 23 de diciembre de 2026"},
+      "trayecto": [
+        { "periodo": "Formación", "texto": "Ingeniera.", "fuente": null },
+        { "periodo": "2024", "texto": "Candidata suplente en la elección municipal.", "fuente": "silla-perfiles" },
+        { "periodo": "Hoy", "texto": "Regidora de Morena, en la oposición a un gobierno municipal del PAN.", "fuente": "silla-perfiles" }
+      ]
+    },
+    {
+      "municipio": "Tlaxcoapan", "municipioCorto": "Tlaxcoapan", "nombre": "Yolanda Cruz Jiménez", "slug": "yolanda-cruz-jimenez",
+      "trayectoria": "Por documentar", "cargo": "Trayectoria por documentar",
+      "texto": "Encontramos su nombre en la lista oficial, y su trayectoria pública está por documentarse. Si tiene una fuente, puede enviarla desde la página de contacto.",
+      "foto": {"credito":"Lámina del Observatorio, 23 de diciembre de 2026"},
+      "trayecto": []
+    }
   ]
 }

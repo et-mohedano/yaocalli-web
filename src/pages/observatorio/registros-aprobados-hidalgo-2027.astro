@@ -1,4 +1,5 @@
 ---
+import { Image } from 'astro:assets';
 import Layout from '../../layouts/Layout.astro';
 import Hero from '../../components/ui/Hero.astro';
 import Portico from '../../components/ui/Portico.astro';
@@ -6,7 +7,7 @@ import BarChart from '../../components/ui/BarChart.astro';
 import FaqAccordion from '../../components/ui/FaqAccordion.astro';
 import Lamina from '../../components/observatorio/Lamina.astro';
 import ProcesoLinea from '../../components/observatorio/ProcesoLinea.astro';
-import { ESTADOS, FUENTES, FUENTES_PROCESO, RUTA_APROBADOS as ruta, aprobados, fechaLarga, municipios } from '../../data/observatorio';
+import { ESTADOS, FUENTES, FUENTES_PROCESO, RUTA_APROBADOS as ruta, aprobados, fechaLarga, getRetrato, municipios } from '../../data/observatorio';
 import { ORGANIZACION } from '../../data/organizacion';
 import mapa from '../../data/hidalgo-municipios.json';
 import { jsonLdArticulo, jsonLdFaq, jsonLdMigas } from '../../utils/seo';
@@ -100,10 +101,13 @@ const faqs = [
         {perfiles.map((p, i) => (
           <li id={`registro-${i + 1}`} class="tarjeta scroll-mt-28 flex flex-col bg-white border border-g-300 rounded-sm p-6">
             <div class="flex items-start gap-4">
-              <span class="shrink-0 w-12 h-12 rounded-full bg-jade-deep text-cal font-serif font-bold text-xl flex items-center justify-center" aria-hidden="true">{i + 1}</span>
+              <span class="relative shrink-0">
+                <Image src={getRetrato(p.slug)} alt={`Retrato de ${p.nombre}`} width={160} height={160} fit="cover" position="top" class="w-20 h-20 rounded-full object-cover" />
+                <span class="absolute -bottom-1 -right-1 w-8 h-8 rounded-full bg-jade-deep text-cal font-sans font-bold text-sm flex items-center justify-center" aria-hidden="true">{i + 1}</span>
+              </span>
               <div>
                 <p class="font-sans text-sm font-medium text-barro-deep">{p.municipio}</p>
-                <h3 class="mt-0.5 font-serif font-bold text-xl text-obsidiana leading-tight">{p.nombre}</h3>
+                <h3 class="mt-0.5 font-serif font-bold text-xl text-obsidiana leading-tight"><a href={p.ruta} class="text-obsidiana hover:underline">{p.nombre}</a></h3>
               </div>
             </div>
             <p class="mt-4 font-sans text-[17px] text-g-700 leading-relaxed">{p.texto}</p>
@@ -120,6 +124,7 @@ const faqs = [
                     ))
                   : 'recopilación de Yaocalli en fuentes abiertas'}
               </p>}
+              <p class="mt-2"><a href={p.ruta} class="underline text-barro-deep">{p.documentado ? 'Ver trayectoria completa' : 'Ver la ficha'}</a></p>
               {fichas.has(p.municipio) && (
                 <p class="mt-2"><a href={`/observatorio/${fichas.get(p.municipio)}/`} class="underline text-barro-deep">Ver la ficha de {p.municipio}</a></p>
               )}
