@@ -121,7 +121,14 @@ del manual de identidad (`1_Manual_de_Identidad_Yaocalli.html`):
     en `aprobados-hidalgo.json` se apoyan en la lámina: falta la nota original. De Yolanda Cruz Jiménez (Tlaxcoapan) no hay trayectoria localizada.
 50. **Datos de las láminas de Hidalgo que el HTML omite por falta de fuente:** "primera mujer en gobernar Huichapan", la reducción de 50% de dietas en
     Cuautepec, la distancia de votos en Tezontepec y los señalamientos sobre la nómina de Tlanchinol. Las láminas sí los muestran.
-51. **Total nacional.** La tabla suma 722 (707 de las láminas más 15 de Hidalgo). Las láminas nacionales todavía no incluyen a Hidalgo.
+51. ~~Total nacional de 722 sin Hidalgo en las láminas~~: **resuelto** con las láminas del 24 de diciembre, que suman 843 en 26 entidades.
+52. **Estado de México.** Morena difundió y retiró una lista de 35 registros el 24 de diciembre. La tabla conserva 5. Si la vuelve a publicar, sube a 40.
+53. **Diferencias con las láminas nacionales del 24 de diciembre.** Tamaulipas: la lámina dice "capitales pendientes", y Ciudad Victoria sí está en la lista.
+    Guanajuato: la lámina cuenta 10 mujeres y 6 hombres en la tanda, y Milenio y Correo reportan 9 y 7. La página usa los datos de prensa.
+    Jalisco: la lámina da 92, y Campaigns and Elections suma 88. Confirmar con el documento de Morena.
+54. **Huautla.** Siete de los diez perfiles se apoyan solo en la lámina. Falta la nota original de cada solicitud, también la de Noel Medecigo y Doralicia Martínez.
+    La lámina ubica a Noel Medecigo como alcalde en 2009-2012, y la cronología del Ayuntamiento en 2006-2009, así que la ficha omite el periodo.
+    El cargo de regidora de Doralicia Martínez también viene de la lámina.
 
 ## Notas técnicas de la construcción
 

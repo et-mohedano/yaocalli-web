@@ -148,5 +148,28 @@
     ],
     "otros": [],
     "fuentesLamina": "Zunoticia, Criterio Hidalgo, Canal Doce Huejutla, Ayuntamiento de Jaltocán y prensa local"
+  },
+  {
+    "slug": "huautla", "nombre": "Huautla", "nombreCorto": "Huautla",
+    "corte": "2026-12-24", "publicado": "2026-12-24", "actualizado": "2026-12-24",
+    "lamina": "aspirantes-morena-huautla-2027", "lamina2": "aspirantes-morena-huautla-2027-lamina-2", "fuentesLectura": ["milenio-promedio"],
+    "resumen": "El Observatorio identificó diez perfiles con solicitud de registro difundida para la coordinación municipal de Morena en Huautla. Tres son mujeres y siete son hombres.",
+    "lectura": "Los diez perfiles llegan desde la vida comunitaria, el campo, la empresa, el derecho y los cargos públicos. Doralicia Martínez fue candidata de Morena a la alcaldía en 2024 y Noel Medecigo ya fue presidente municipal. El municipio lo gobierna hoy el PT. Milenio recogió menciones en redes de hasta 26 registros en Huautla, cifra que el medio no pudo confirmar.",
+    "perfiles": [
+      { "nombre": "Emer Angeles Castro", "trayectoria": "Profesional", "texto": "Profesionista con trabajo de campo. Se presenta como un perfil cercano a productores y comunidades rurales.", "estado": "registro", "fuentes": [] },
+      { "nombre": "Tomás de la Cruz Hernández", "trayectoria": "Profesional", "texto": "Abogado indígena y hablante de náhuatl, con trabajo en asesoría jurídica comunitaria.", "estado": "registro", "fuentes": [] },
+      { "nombre": "Demetrio Hernández Ramírez", "trayectoria": "Profesional", "texto": "Médico veterinario. Participó en procesos internos anteriores de Morena y fue representante de la ruta de transporte Huautla-Huejutla.", "estado": "registro", "fuentes": [] },
+      { "nombre": "Natanael Hernández Vite", "trayectoria": "Empresa", "texto": "Empresario con presencia en comunidades y barrios del municipio. Presentó su solicitud y la difundió en sus redes.", "estado": "registro", "fecha": "Publicado el 11 de octubre de 2026", "fuentes": ["zunoticia-natanael","silla-huautla"] },
+      { "nombre": "Doralicia Martínez Bautista", "trayectoria": "Legislativa", "texto": "Abogada y regidora. Fue diputada local por el distrito de Huejutla de 2018 a 2021 y candidata de Morena a la presidencia municipal en 2024.", "estado": "registro", "fuentes": ["congreso-doralicia","universal-doralicia","silla-huautla"] },
+      { "nombre": "Noel Medecigo Sánchez", "trayectoria": "Gobierno municipal", "texto": "Médico veterinario zootecnista y expresidente municipal de Huautla.", "estado": "registro", "fuentes": ["huautla-cronologia"] },
+      { "nombre": "Amalia Montiel Noguera", "trayectoria": "Comunitaria", "texto": "Recorre comunidades y el mercado municipal, donde distribuye el periódico Regeneración.", "estado": "registro", "fuentes": [] },
+      { "nombre": "Galdino Osorio Vite", "trayectoria": "Campo", "texto": "Productor de maíz y naranja, originario de El Aguacate.", "estado": "registro", "fuentes": [] },
+      { "nombre": "Gloria Vite Hernández", "trayectoria": "Militancia", "texto": "Participa en asambleas informativas de Morena y en recorridos casa por casa.", "estado": "registro", "fuentes": [] },
+      { "nombre": "Rigoberto Vite Hernández", "trayectoria": "Comunitaria", "texto": "Profesor originario de Tepeco y presidente del Consejo Permanente Indígena de Huautla. Centra su propuesta en educación y representación de comunidades indígenas.", "estado": "registro", "fuentes": [] }
+    ],
+    "otros": [
+      { "texto": "En el Partido Verde, la prensa menciona a Armando Escudero y a Alondra Vite como perfiles que buscan encabezar la candidatura.", "fuente": "zunoticia-verde-huautla" }
+    ],
+    "fuentesLamina": "Zunoticia, Visión Huasteca, La Sultana de la Huasteca, Noticias Huautla Hidalgo y Milenio"
   }
 ]
