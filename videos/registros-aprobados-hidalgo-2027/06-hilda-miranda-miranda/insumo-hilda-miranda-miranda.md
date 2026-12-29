@@ -1,10 +1,10 @@
 # Hilda Miranda Miranda, Mineral de la Reforma
 
 - **Cargo o situación actual:** Diputada local, Distrito XVII
-- **Duración:** 59 segundos
+- **Duración:** 78 segundos
 - **Foto:** `src/assets/observatorio/retratos/hilda-miranda-miranda.jpg` (crédito en pantalla: Congreso del Estado de Hidalgo)
 - **Página:** https://consultorayaocalli.com/observatorio/registros-aprobados-hidalgo-2027/hilda-miranda-miranda/
-- **Cómo producirlo:** use este archivo junto con [PROMPT.md](PROMPT.md)
+- **Cómo producirlo:** use [prompt-hilda-miranda-miranda.md](prompt-hilda-miranda-miranda.md) en NotebookLM, o [PROMPT-REMOTION.md](../PROMPT-REMOTION.md) en Claude Code
 
 ## Guion
 
@@ -12,17 +12,18 @@
 |---|---|---|
 | 0 a 11 s | Defiende que en 2028 solo mujeres compitan por la gubernatura de Hidalgo. Es Hilda Miranda Miranda, diputada por Mineral de la Reforma. | Foto con nombre y municipio. Recurso propio: Línea de tiempo que sube como escalinata, tomada del símbolo de Yaocalli: Cabildo, candidatura, suplencias, Congreso. |
 | 11 a 20 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Mapa de Hidalgo con los 15 municipios en barro y contador de 0 a 15. Mineral de la Reforma queda resaltado. |
-| 20 a 39 s | Integró el Cabildo de su municipio y en 2020 fue candidata a la alcaldía. Después fue diputada suplente, local y federal. Desde 2024 es diputada local por el Distrito Diecisiete y preside la Comisión de Asuntos Urbanos y Metropolitanos. | Línea de tiempo con los hitos de abajo, uno por uno. |
-| 39 a 48 s | Mineral de la Reforma tiene 203 mil habitantes y es el lugar 2 de 84 municipios por población. | Silueta del municipio, contador de población y barras por edad. |
-| 48 a 54 s | Un registro aprobado todavía no es una candidatura: esa decisión viene después. | Dos pasos: "Registro aprobado" encendido y "Candidatura" en contorno. |
-| 54 a 59 s | Consulte la ficha completa y sus fuentes en el Observatorio Yaocalli. | Logo de Yaocalli y consultorayaocalli.com/observatorio |
+| 20 a 58 s | En 2020 fue candidata a la alcaldía de Mineral de la Reforma. En la legislatura que terminó en 2024 fue diputada suplente, tanto en el Congreso de Hidalgo como en la Cámara de Diputados. También fue regidora de su municipio, cargo que ocupaba en junio de 2024, cuando ya era diputada electa. Desde septiembre de ese año es diputada local por el Distrito Diecisiete y preside la Comisión de Asuntos Urbanos y Metropolitanos. En 2025 defendió la reforma para que solo mujeres compitan por la gubernatura en 2028. | Línea de tiempo con los hitos de abajo, uno por uno. |
+| 58 a 67 s | Mineral de la Reforma tiene 203 mil habitantes y es el lugar 2 de 84 municipios por población. | Silueta del municipio, contador de población y barras por edad. |
+| 67 a 73 s | Un registro aprobado todavía no es una candidatura: esa decisión viene después. | Dos pasos: "Registro aprobado" encendido y "Candidatura" en contorno. |
+| 73 a 78 s | Consulte la ficha completa y sus fuentes en el Observatorio Yaocalli. | Logo de Yaocalli y consultorayaocalli.com/observatorio |
 
 ## Hitos para la línea de tiempo
 
-- **Antes:** Integra el Cabildo de Mineral de la Reforma.
 - **2020:** Candidata a la presidencia municipal de Mineral de la Reforma.
-- **LXV Legislatura:** Diputada local suplente. También fue suplente en la Cámara de Diputados.
-- **2024:** Toma protesta como diputada local por el Distrito XVII.
+- **LXV Legislatura, hasta 2024:** Diputada suplente en el Congreso de Hidalgo y en la Cámara de Diputados, por Morena en la federal.
+- **Junio de 2024:** Es regidora de Mineral de la Reforma y diputada local electa.
+- **Septiembre de 2024:** Toma protesta como diputada local por el Distrito XVII.
+- **Hoy:** Preside la Comisión de Asuntos Urbanos y Metropolitanos.
 - **Diciembre de 2025:** Defiende la reforma para que solo mujeres compitan por la gubernatura en 2028.
 
 ## Datos para las gráficas
@@ -43,6 +44,7 @@ Crédito en pantalla: INEGI, Censo de Población y Vivienda 2020.
 
 - Confirme el permiso de uso de la foto: [Congreso del Estado de Hidalgo](https://congresohidalgo.gob.mx/diputada-hilda-miranda-miranda/).
 - La lámina dice "diputada federal". La fuente dice suplente, y así va en el video. La militancia en el PRD hasta 2019 sigue sin nota enlazada, por eso queda fuera.
+- El Sistema de Información Legislativa la registra como suplente "sin toma de protesta": el video nunca debe llamarla exdiputada federal.
 
 ## Fuentes
 
@@ -53,3 +55,5 @@ Crédito en pantalla: INEGI, Censo de Población y Vivienda 2020.
 - [La Silla Rota Hidalgo, 24 de diciembre de 2026: A esto se dedican los perfiles aprobados por Morena para candidatos a alcaldes en Hidalgo](https://lasillarota.com/hidalgo/estado/2026/12/24/a-esto-se-dedican-los-perfiles-aprobados-por-morena-para-candidatos-543019.html)
 - [Criterio Hidalgo, 4 de septiembre de 2024: Hidalgo ya tiene nuevos diputados: toma protesta la LXVI Legislatura](https://criteriohidalgo.com/noticias/hidalgo/hidalgo-ya-tiene-nuevos-diputados-toma-protesta-la-lxvi-legislatura-conocelos)
 - [Excélsior, 23 de diciembre de 2025: Diputada en Hidalgo defiende ley para que solo mujeres sean candidatas](https://www.excelsior.com.mx/nacional/diputada-hidalgo-defiende-ley-que-solo-mujeres-sean-candidatas-no-es-ley-esposa)
+- [Sistema de Información Legislativa: Hilda Miranda Miranda, diputada suplente, LXV Legislatura](http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?Referencia=9228044)
+- [La Silla Rota Hidalgo, 29 de junio de 2024: Hilda Miranda levanta la mano para coordinar bancada de Morena](https://lasillarota.com/hidalgo/estado/2024/6/29/hilda-miranda-levanta-la-mano-para-coordinar-bancada-de-morena-en-en-siguiente-legislatura-402276.html)

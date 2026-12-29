@@ -1,7 +1,7 @@
 {
   "corte": "2026-12-23",
   "publicado": "2026-12-23",
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-29",
   "mujeres": 8,
   "hombres": 7,
   "perfiles": [
@@ -46,12 +46,17 @@
     {
       "municipio": "Francisco I. Madero", "municipioCorto": "Francisco I. Madero", "nombre": "Juan José Pérez Camargo", "slug": "juan-jose-perez-camargo",
       "trayectoria": "Otra trayectoria", "cargo": "Expresidente del Concejo Municipal Interino",
-      "texto": "Licenciado. Presidió el Concejo Municipal Interino del 5 de septiembre al 14 de diciembre de 2020, cuando la pandemia aplazó la elección.",
+      "texto": "Presidió el Concejo Municipal Interino del 5 de septiembre al 14 de diciembre de 2020, cuando la pandemia aplazó la elección. Según su perfil de LinkedIn, estudió en la Escuela Libre de Derecho y trabajó en Walmart, AT&T México, el Congreso de Hidalgo y Pemex.",
       "foto": {"credito":"Lámina del Observatorio, 23 de diciembre de 2026"},
       "trayecto": [
-        { "periodo": "Formación", "texto": "Licenciado.", "fuente": null },
-        { "periodo": "Septiembre de 2020", "texto": "Queda al frente del Concejo Municipal Interino.", "fuente": "milenio-concejos" },
-        { "periodo": "5 de septiembre al 14 de diciembre de 2020", "texto": "Encabeza el Concejo mientras se realiza la elección aplazada por la pandemia. Tenía 30 años.", "fuente": "silla-perfiles" }
+        { "periodo": "2009 a 2014", "texto": "Estudia en la Escuela Libre de Derecho, en la Ciudad de México, según su perfil.", "fuente": "linkedin-perez-camargo" },
+        { "periodo": "2010 a 2014", "texto": "Hace prácticas en las notarías 98 y 116 del Distrito Federal y en la Cámara de Diputados, según su perfil.", "fuente": "linkedin-perez-camargo" },
+        { "periodo": "2014 a 2017", "texto": "Especialista en cumplimiento ambiental en Walmart, Ciudad de México, según su perfil.", "fuente": "linkedin-perez-camargo" },
+        { "periodo": "2018", "texto": "Abogado en AT&T México, Ciudad de México, y después asesor jurídico en el Congreso de Hidalgo, Pachuca, según su perfil.", "fuente": "linkedin-perez-camargo" },
+        { "periodo": "2019 a 2020", "texto": "Coordinador especial en Pemex, Villahermosa, Tabasco, según su perfil.", "fuente": "linkedin-perez-camargo" },
+        { "periodo": "4 de septiembre de 2020", "texto": "El Congreso del Estado lo designa presidente del Concejo Municipal Interino de su municipio natal.", "fuente": "grito-perez-camargo" },
+        { "periodo": "5 de septiembre al 14 de diciembre de 2020", "texto": "Encabeza el Concejo mientras se realiza la elección aplazada por la pandemia. Tenía 30 años.", "fuente": "silla-perfiles" },
+        { "periodo": "2022", "texto": "La Silla Rota reporta que aparece como sancionado en el portal de la Contraloría de Hidalgo, por presentar tarde su declaración patrimonial.", "fuente": "silla-sancion-2022" }
       ]
     },
     {

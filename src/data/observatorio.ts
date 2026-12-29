@@ -306,6 +306,21 @@ export const FUENTES: Record<string, { medio: string; titulo: string; url: strin
     titulo: 'A esto se dedican los perfiles aprobados por Morena para candidatos a alcaldes en Hidalgo',
     url: 'https://lasillarota.com/hidalgo/estado/2026/12/24/a-esto-se-dedican-los-perfiles-aprobados-por-morena-para-candidatos-543019.html',
   },
+  'silla-sancion-2022': {
+    medio: 'La Silla Rota Hidalgo, 2022 (copia archivada)',
+    titulo: 'Inhabilitan por un año a exalcalde de Francisco I. Madero (el título se refiere a Lucas Pablo Guzmán Isidro)',
+    url: 'https://web.archive.org/web/20220307235435/https://hidalgo.lasillarota.com/estados/inhabilitan-por-un-ano-a-exalcalde-de-francisco-i-madero/625040',
+  },
+  'linkedin-perez-camargo': {
+    medio: 'LinkedIn, consultado el 29 de diciembre de 2026',
+    titulo: 'Perfil de Juan José Pérez Camargo',
+    url: 'https://www.linkedin.com/in/juan-jos%C3%A9-p%C3%A9rez-camargo-70974814a/',
+  },
+  'grito-perez-camargo': {
+    medio: 'Grito Informativo, 12 de noviembre de 2020',
+    titulo: 'Joven presidente del Concejo Municipal de Francisco I. Madero pone el ejemplo',
+    url: 'https://periodicogritoinformativo.com/2020/11/12/joven-presidente-del-concejo-municipal-de-francisco-i-madero-pone-el-ejemplo/',
+  },
   'silla-quince': {
     medio: 'La Silla Rota Hidalgo, 23 de diciembre de 2026',
     titulo: 'Morena define 15 coordinaciones municipales en Hidalgo; deja fuera a Eduardo Medécigo',

@@ -4,7 +4,7 @@
 - **Duración:** 56 segundos
 - **Foto:** `src/assets/observatorio/retratos/claudia-arisbee-sandoval-ramirez.jpg` (crédito en pantalla: Lámina del Observatorio, 23 de diciembre de 2026)
 - **Página:** https://consultorayaocalli.com/observatorio/registros-aprobados-hidalgo-2027/claudia-arisbee-sandoval-ramirez/
-- **Cómo producirlo:** use este archivo junto con [PROMPT.md](PROMPT.md)
+- **Cómo producirlo:** use [prompt-claudia-arisbee-sandoval-ramirez.md](prompt-claudia-arisbee-sandoval-ramirez.md) en NotebookLM, o [PROMPT-REMOTION.md](../PROMPT-REMOTION.md) en Claude Code
 
 ## Guion
 

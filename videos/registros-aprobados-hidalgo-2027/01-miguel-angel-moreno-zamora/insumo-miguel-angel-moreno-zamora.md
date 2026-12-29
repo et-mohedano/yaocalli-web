@@ -4,13 +4,13 @@
 - **Duración:** 57 segundos
 - **Foto:** `src/assets/observatorio/retratos/miguel-angel-moreno-zamora.jpg` (crédito en pantalla: Congreso del Estado de Hidalgo)
 - **Página:** https://consultorayaocalli.com/observatorio/registros-aprobados-hidalgo-2027/miguel-angel-moreno-zamora/
-- **Cómo producirlo:** use este archivo junto con [PROMPT.md](PROMPT.md)
+- **Cómo producirlo:** use [prompt-miguel-angel-moreno-zamora.md](prompt-miguel-angel-moreno-zamora.md) en NotebookLM, o [PROMPT-REMOTION.md](../PROMPT-REMOTION.md) en Claude Code
 
 ## Guion
 
 | Tiempo | Voz en off | Pantalla |
 |---|---|---|
-| 0 a 11 s | Fue árbitro profesional de futbol y hoy preside la Comisión de Hacienda del Congreso de Hidalgo. Es Miguel Ángel Moreno Zamora, de Actopan. | Foto con nombre y municipio. Recurso propio: Silbato y tarjeta de árbitro en trazo lineal que se transforman en el edificio del Congreso. |
+| 0 a 11 s | Es diputado local y preside la Comisión de Hacienda y Presupuesto del Congreso de Hidalgo. Es Miguel Ángel Moreno Zamora, de Actopan. | Foto con nombre y municipio. Recurso propio: Edificio del Congreso en trazo lineal que se dibuja solo. |
 | 11 a 20 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Mapa de Hidalgo con los 15 municipios en barro y contador de 0 a 15. Actopan queda resaltado. |
 | 20 a 38 s | Es maestro en Alta Dirección de Personal y fue secretario general municipal de Actopan. Entre 2023 y 2024 coordinó la operación institucional de la Secretaría del Despacho. Desde septiembre de 2024 es diputado local por el Distrito Ocho. | Línea de tiempo con los hitos de abajo, uno por uno. |
 | 38 a 46 s | Actopan tiene 61 mil habitantes y es el lugar 10 de 84 municipios por población. | Silueta del municipio, contador de población y barras por edad. |
@@ -20,7 +20,7 @@
 ## Hitos para la línea de tiempo
 
 - **Formación:** Maestro en Alta Dirección de Personal por el Cenhies.
-- **Antes:** Secretario general municipal de Actopan y árbitro de futbol profesional.
+- **Antes:** Secretario general municipal de Actopan.
 - **2023-2024:** Coordinador de Operación Institucional de la Secretaría del Despacho.
 - **2024:** Toma protesta como diputado local por el Distrito VIII.
 - **Hoy:** Preside la Comisión de Hacienda y Presupuesto del Congreso.

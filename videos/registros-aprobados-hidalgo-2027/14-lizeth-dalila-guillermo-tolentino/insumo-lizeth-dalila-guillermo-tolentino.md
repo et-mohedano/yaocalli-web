@@ -4,7 +4,7 @@
 - **Duración:** 59 segundos
 - **Foto:** `src/assets/observatorio/retratos/lizeth-dalila-guillermo-tolentino.jpg` (crédito en pantalla: Lámina del Observatorio, 23 de diciembre de 2026)
 - **Página:** https://consultorayaocalli.com/observatorio/registros-aprobados-hidalgo-2027/lizeth-dalila-guillermo-tolentino/
-- **Cómo producirlo:** use este archivo junto con [PROMPT.md](PROMPT.md)
+- **Cómo producirlo:** use [prompt-lizeth-dalila-guillermo-tolentino.md](prompt-lizeth-dalila-guillermo-tolentino.md) en NotebookLM, o [PROMPT-REMOTION.md](../PROMPT-REMOTION.md) en Claude Code
 
 ## Guion
 
@@ -40,6 +40,7 @@ Crédito en pantalla: INEGI, Censo de Población y Vivienda 2020.
 
 - La foto mide 234 × 127 px porque sale de la lámina. Reemplácela en la misma ruta por una de al menos 1080 px, con permiso de uso.
 - En 2025 denunció presuntas irregularidades en la nómina municipal. El guion lo omite porque involucra a terceros y falta una resolución. La prensa escribe su nombre de varias formas: use el de esta ficha.
+- La búsqueda del 25 de diciembre de 2026 no encontró más trayectoria pública. Pídala a la persona o al Ayuntamiento.
 
 ## Fuentes
 

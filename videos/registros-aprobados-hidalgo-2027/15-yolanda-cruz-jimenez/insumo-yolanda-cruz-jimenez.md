@@ -4,7 +4,7 @@
 - **Duración:** 52 segundos
 - **Foto:** `src/assets/observatorio/retratos/yolanda-cruz-jimenez.jpg` (crédito en pantalla: Lámina del Observatorio, 23 de diciembre de 2026)
 - **Página:** https://consultorayaocalli.com/observatorio/registros-aprobados-hidalgo-2027/yolanda-cruz-jimenez/
-- **Cómo producirlo:** use este archivo junto con [PROMPT.md](PROMPT.md)
+- **Cómo producirlo:** use [prompt-yolanda-cruz-jimenez.md](prompt-yolanda-cruz-jimenez.md) en NotebookLM, o [PROMPT-REMOTION.md](../PROMPT-REMOTION.md) en Claude Code
 
 ## Guion
 
@@ -35,6 +35,7 @@ Crédito en pantalla: INEGI, Censo de Población y Vivienda 2020.
 
 - La foto mide 234 × 127 px porque sale de la lámina. Reemplácela en la misma ruta por una de al menos 1080 px, con permiso de uso.
 - Grabe este video cuando cuente con su trayectoria. Pídala a la persona o al partido, agréguela al JSON y vuelva a escribir la escena 3.
+- La búsqueda del 25 de diciembre de 2026 no encontró su trayectoria. Un resultado del buscador la llama "actual regidora", pero no pudimos abrir la nota. Confírmelo con el Ayuntamiento de Tlaxcoapan.
 
 ## Fuentes
 

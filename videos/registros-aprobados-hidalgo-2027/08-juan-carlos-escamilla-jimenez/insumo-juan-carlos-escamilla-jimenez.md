@@ -4,7 +4,7 @@
 - **Duración:** 59 segundos
 - **Foto:** `src/assets/observatorio/retratos/juan-carlos-escamilla-jimenez.jpg` (crédito en pantalla: Lámina del Observatorio, 23 de diciembre de 2026)
 - **Página:** https://consultorayaocalli.com/observatorio/registros-aprobados-hidalgo-2027/juan-carlos-escamilla-jimenez/
-- **Cómo producirlo:** use este archivo junto con [PROMPT.md](PROMPT.md)
+- **Cómo producirlo:** use [prompt-juan-carlos-escamilla-jimenez.md](prompt-juan-carlos-escamilla-jimenez.md) en NotebookLM, o [PROMPT-REMOTION.md](../PROMPT-REMOTION.md) en Claude Code
 
 ## Guion
 
@@ -40,6 +40,7 @@ Crédito en pantalla: INEGI, Censo de Población y Vivienda 2020.
 
 - La foto mide 234 × 127 px porque sale de la lámina. Reemplácela en la misma ruta por una de al menos 1080 px, con permiso de uso.
 - Dato en conflicto: La Silla Rota dice que ha sido regidor y la lámina dice "sin cargo de elección previo". El guion atribuye el dato al medio. Confirme antes de grabar.
+- La búsqueda del 25 de diciembre de 2026 no encontró más trayectoria pública. Pídala a la persona o al partido.
 
 ## Fuentes
 
