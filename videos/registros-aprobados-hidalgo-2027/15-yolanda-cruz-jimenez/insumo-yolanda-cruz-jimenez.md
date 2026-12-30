@@ -4,16 +4,16 @@
 - **Duración:** 52 segundos
 - **Foto:** `src/assets/observatorio/retratos/yolanda-cruz-jimenez.jpg` (crédito en pantalla: Lámina del Observatorio, 23 de diciembre de 2026)
 - **Página:** https://consultorayaocalli.com/observatorio/registros-aprobados-hidalgo-2027/yolanda-cruz-jimenez/
-- **Cómo producirlo:** use este archivo junto con [PROMPT.md](PROMPT.md)
+- **Cómo producirlo:** use [prompt-yolanda-cruz-jimenez.md](prompt-yolanda-cruz-jimenez.md) en NotebookLM, o [PROMPT-REMOTION.md](../PROMPT-REMOTION.md) en Claude Code
 
 ## Guion
 
 | Tiempo | Voz en off | Pantalla |
 |---|---|---|
 | 0 a 6 s | Morena aprobó un registro en Tlaxcoapan. Es el de Yolanda Cruz Jiménez. | Foto con nombre y municipio. Recurso propio: Ficha con renglones vacíos y el texto Trayectoria por documentar. |
-| 6 a 15 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Mapa de Hidalgo con los 15 municipios en barro y contador de 0 a 15. Tlaxcoapan queda resaltado. |
+| 6 a 15 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Lista de los 15 municipios en texto y contador de 0 a 15. Tlaxcoapan queda resaltado. |
 | 15 a 33 s | Al 24 de diciembre, las notas que revisamos publican su nombre y su municipio, y La Silla Rota señala que falta una trayectoria pública documentada. Si usted la conoce o tiene una fuente, escríbanos para completar su ficha. | Ficha con el renglón "Trayectoria por documentar". |
-| 33 a 41 s | Tlaxcoapan tiene 29 mil habitantes y es el lugar 31 de 84 municipios por población. | Silueta del municipio, contador de población y barras por edad. |
+| 33 a 41 s | Tlaxcoapan tiene 29 mil habitantes y es el lugar 31 de 84 municipios por población. | Nombre del municipio, contador de población y barras por edad. |
 | 41 a 47 s | Un registro aprobado todavía no es una candidatura: esa decisión viene después. | Dos pasos: "Registro aprobado" encendido y "Candidatura" en contorno. |
 | 47 a 52 s | Consulte la ficha completa y sus fuentes en el Observatorio Yaocalli. | Logo de Yaocalli y consultorayaocalli.com/observatorio |
 
@@ -35,6 +35,7 @@ Crédito en pantalla: INEGI, Censo de Población y Vivienda 2020.
 
 - La foto mide 234 × 127 px porque sale de la lámina. Reemplácela en la misma ruta por una de al menos 1080 px, con permiso de uso.
 - Grabe este video cuando cuente con su trayectoria. Pídala a la persona o al partido, agréguela al JSON y vuelva a escribir la escena 3.
+- La búsqueda del 25 de diciembre de 2026 no encontró su trayectoria. Un resultado del buscador la llama "actual regidora", pero no pudimos abrir la nota. Confírmelo con el Ayuntamiento de Tlaxcoapan.
 
 ## Fuentes
 

@@ -1,6 +1,6 @@
 # Prompt: video de perfil, Observatorio Yaocalli
 
-Produce un video vertical de cerca de un minuto a partir de la ficha que te indique (`NN-nombre.md`, en esta carpeta). La ficha manda en guion, tiempos y datos.
+Produce un video vertical de entre 1 minuto y 1 minuto y medio, según la duración que marque la ficha, a partir de la ficha que te indique (`NN-nombre/insumo-nombre.md`, en esta carpeta). La ficha manda en guion, tiempos y datos.
 
 ## Entrega
 
@@ -19,7 +19,7 @@ Produce un video vertical de cerca de un minuto a partir de la ficha que te indi
 ## Animación
 
 - **Foto:** entra con una máscara que se abre como la escalinata del logo y un acercamiento lento de 100 a 106%. Si mide menos de 800 px, muéstrala en un marco de 480 px de ancho como máximo.
-- **Mapa y silueta:** trazos reales de `src/data/hidalgo-municipios.json` (`path` de cada municipio). El contorno se dibuja y luego se rellena.
+- **Lugares:** solo con su nombre en texto. No uses mapas ni siluetas de municipios o estados.
 - **Trayectoria:** línea de tiempo vertical. Cada hito aparece cuando la voz lo menciona.
 - **Gráficas:** contador de población y barras por edad que crecen desde cero, con su valor escrito y la fuente al pie.
 - **Recurso propio:** la escena 1 de cada ficha describe un dibujo en trazo lineal que distingue ese video.
@@ -46,5 +46,5 @@ Produce un video vertical de cerca de un minuto a partir de la ficha que te indi
 
 1. Extrae un cuadro de cada escena y revisa que el texto quepa, se lea y respete los márgenes.
 2. Compara cada nombre, fecha y cifra con la ficha.
-3. Confirma la duración con `ffprobe`: entre 45 y 70 segundos.
+3. Confirma la duración con `ffprobe`: entre 45 y 100 segundos, cerca de la que marca la ficha.
 4. Dime qué puntos de "Revisar antes de publicar" siguen abiertos.

@@ -306,6 +306,76 @@ export const FUENTES: Record<string, { medio: string; titulo: string; url: strin
     titulo: 'A esto se dedican los perfiles aprobados por Morena para candidatos a alcaldes en Hidalgo',
     url: 'https://lasillarota.com/hidalgo/estado/2026/12/24/a-esto-se-dedican-los-perfiles-aprobados-por-morena-para-candidatos-543019.html',
   },
+  'silla-sancion-2022': {
+    medio: 'La Silla Rota Hidalgo, 2022 (copia archivada)',
+    titulo: 'Inhabilitan por un año a exalcalde de Francisco I. Madero (el título se refiere a Lucas Pablo Guzmán Isidro)',
+    url: 'https://web.archive.org/web/20220307235435/https://hidalgo.lasillarota.com/estados/inhabilitan-por-un-ano-a-exalcalde-de-francisco-i-madero/625040',
+  },
+  'linkedin-perez-camargo': {
+    medio: 'LinkedIn, consultado el 29 de diciembre de 2026',
+    titulo: 'Perfil de Juan José Pérez Camargo',
+    url: 'https://www.linkedin.com/in/juan-jos%C3%A9-p%C3%A9rez-camargo-70974814a/',
+  },
+  'grito-perez-camargo': {
+    medio: 'Grito Informativo, 12 de noviembre de 2020',
+    titulo: 'Joven presidente del Concejo Municipal de Francisco I. Madero pone el ejemplo',
+    url: 'https://periodicogritoinformativo.com/2020/11/12/joven-presidente-del-concejo-municipal-de-francisco-i-madero-pone-el-ejemplo/',
+  },
+  'camara-miranda': {
+    medio: 'Cámara de Diputados, LXIII Legislatura',
+    titulo: 'Currícula de Hilda Miranda Miranda',
+    url: 'https://sitllxiii.diputados.gob.mx/curricula.php?dipt=984',
+  },
+  'camara-protesta-2018': {
+    medio: 'Cámara de Diputados, 3 de abril de 2018',
+    titulo: 'Rinden protesta 31 nuevos diputados del PRI, PAN, PRD, Morena, PVEM y MC',
+    url: 'http://www5.diputados.gob.mx/index.php/esl/Comunicacion/Agencia-de-Noticias/2018/Abril/03/9606-Rinden-protesta-31-nuevos-diputados-del-PRI-PAN-PRD-Morena-PVEM-y-MC',
+  },
+  'milenio-miranda': {
+    medio: 'Milenio, 19 de septiembre de 2020',
+    titulo: 'Hilda Miranda va por Mineral de la Reforma; TEEH ratifica candidatura',
+    url: 'https://www.milenio.com/politica/hilda-miranda-mineral-reforma-teeh-ratifica-candidatura',
+  },
+  'silla-miranda': {
+    medio: 'La Silla Rota Hidalgo, 29 de junio de 2024',
+    titulo: 'Hilda Miranda levanta la mano para coordinar bancada de Morena',
+    url: 'https://lasillarota.com/hidalgo/estado/2024/6/29/hilda-miranda-levanta-la-mano-para-coordinar-bancada-de-morena-en-en-siguiente-legislatura-402276.html',
+  },
+  'focus-miranda': {
+    medio: 'Focus Hidalgo',
+    titulo: 'Hilda Miranda cierra segundo año legislativo con 86 iniciativas presentadas',
+    url: 'https://www.focushidalgopachuca.com/post/hilda-miranda-cierra-segundo-a%C3%B1o-legislativo-con-86-iniciativas-presentadas',
+  },
+  'grito-cruz-suplente': {
+    medio: 'Grito Informativo, 27 de abril de 2024',
+    titulo: 'No dejaremos al municipio en manos de oportunistas: Heriberto Cruz',
+    url: 'https://periodicogritoinformativo.com/2024/04/27/no-dejaremos-al-municipio-en-manos-de-oportunistas-heriberto-cruz/',
+  },
+  'grito-cruz-noble': {
+    medio: 'Grito Informativo, 19 de mayo de 2026',
+    titulo: 'Regidor Heriberto Cruz, padrino de generación de la Secundaria David Noble',
+    url: 'https://periodicogritoinformativo.com/2026/05/19/regidor-heriberto-cruz-padrino-de-generacion-y-obsequiara-tableros-profesionales-a-la-secundaria-david-noble/',
+  },
+  'mixquiahuala-cruz-1': {
+    medio: 'Gobierno Municipal de Mixquiahuala, agosto de 2025',
+    titulo: 'Primer informe de actividades del regidor Heriberto Cruz Aguilar (PDF)',
+    url: 'https://gobiernomixquiahuala.gob.mx/wp-content/uploads/2025/08/HERIBERTO-CRUZ-AGUILAR.pdf',
+  },
+  'mixquiahuala-cruz-2': {
+    medio: 'Gobierno Municipal de Mixquiahuala, 2026',
+    titulo: 'Segundo informe de actividades del regidor Heriberto Cruz Aguilar (PDF)',
+    url: 'https://gobiernomixquiahuala.gob.mx/wp-content/uploads/2026/09/SEGUNDO-INFORME-HERIBERTO-CRUZ.pdf',
+  },
+  'plaza-cruz': {
+    medio: 'Plaza Juárez, 15 de octubre de 2026',
+    titulo: 'Movimiento Ciudadano y regidor formalizan ruptura política',
+    url: 'https://plazajuarez.mx/movimiento-ciudadano-y-regidor-formalizan-ruptura-politica/',
+  },
+  'sep-cruz': {
+    medio: 'Registro Nacional de Profesionistas de la SEP, vía Buholegal',
+    titulo: 'Cédula profesional de Heriberto Cruz Aguilar',
+    url: 'https://www.buholegal.com/2596655/',
+  },
   'silla-quince': {
     medio: 'La Silla Rota Hidalgo, 23 de diciembre de 2026',
     titulo: 'Morena define 15 coordinaciones municipales en Hidalgo; deja fuera a Eduardo Medécigo',

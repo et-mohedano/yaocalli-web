@@ -4,16 +4,16 @@
 - **Duración:** 56 segundos
 - **Foto:** `src/assets/observatorio/retratos/claudia-arisbee-sandoval-ramirez.jpg` (crédito en pantalla: Lámina del Observatorio, 23 de diciembre de 2026)
 - **Página:** https://consultorayaocalli.com/observatorio/registros-aprobados-hidalgo-2027/claudia-arisbee-sandoval-ramirez/
-- **Cómo producirlo:** use este archivo junto con [PROMPT.md](PROMPT.md)
+- **Cómo producirlo:** use [prompt-claudia-arisbee-sandoval-ramirez.md](prompt-claudia-arisbee-sandoval-ramirez.md) en NotebookLM, o [PROMPT-REMOTION.md](../PROMPT-REMOTION.md) en Claude Code
 
 ## Guion
 
 | Tiempo | Voz en off | Pantalla |
 |---|---|---|
 | 0 a 8 s | De una notaría pública a la presidencia municipal. Es Claudia Arisbée Sandoval Ramírez, alcaldesa de Atitalaquia. | Foto con nombre y municipio. Recurso propio: Sello notarial que estampa el año 2019 y se convierte en el escudo genérico de un ayuntamiento. |
-| 8 a 17 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Mapa de Hidalgo con los 15 municipios en barro y contador de 0 a 15. Atitalaquia queda resaltado. |
+| 8 a 17 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Lista de los 15 municipios en texto y contador de 0 a 15. Atitalaquia queda resaltado. |
 | 17 a 37 s | Es licenciada en Derecho. De 2019 a 2023 fue jefa del área de gestores en una notaría pública. En 2024 inició su periodo como presidenta municipal por Morena, y en diciembre de ese año presentó el informe de sus primeros cien días. | Línea de tiempo con los hitos de abajo, uno por uno. |
-| 37 a 45 s | Atitalaquia tiene 32 mil habitantes y es el lugar 28 de 84 municipios por población. | Silueta del municipio, contador de población y barras por edad. |
+| 37 a 45 s | Atitalaquia tiene 32 mil habitantes y es el lugar 28 de 84 municipios por población. | Nombre del municipio, contador de población y barras por edad. |
 | 45 a 51 s | Un registro aprobado todavía no es una candidatura: esa decisión viene después. | Dos pasos: "Registro aprobado" encendido y "Candidatura" en contorno. |
 | 51 a 56 s | Consulte la ficha completa y sus fuentes en el Observatorio Yaocalli. | Logo de Yaocalli y consultorayaocalli.com/observatorio |
 
