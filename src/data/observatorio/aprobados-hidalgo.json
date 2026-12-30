@@ -93,11 +93,12 @@
     {
       "municipio": "Mixquiahuala de Juárez", "municipioCorto": "Mixquiahuala", "nombre": "Heriberto Cruz Aguilar", "slug": "heriberto-cruz-aguilar",
       "trayectoria": "Cabildo", "cargo": "Regidor 2024-2027",
-      "texto": "Médico veterinario zootecnista y regidor 2024-2027, presidente de la Comisión de Agua Potable. Conocido como Beto Ariles, fue candidato suplente a la alcaldía por Movimiento Ciudadano en 2024 y dejó ese partido en octubre de 2026.",
+      "texto": "Médico veterinario zootecnista por la BUAP y regidor 2024-2027, presidente de la Comisión de Agua Potable. Conocido como Beto Ariles, fue candidato suplente a la alcaldía por Movimiento Ciudadano en 2024 y dejó ese partido en octubre de 2026.",
       "foto": {"credito":"Gobierno Municipal de Mixquiahuala","url":"https://gobiernomixquiahuala.gob.mx/gobierno/"},
       "trayecto": [
-        { "periodo": "Profesión", "texto": "Médico veterinario zootecnista.", "fuente": "mixquiahuala-gobierno" },
         { "periodo": "Estudios", "texto": "Egresado de la Escuela Secundaria General David Noble, de Mixquiahuala.", "fuente": "grito-cruz-noble" },
+        { "periodo": "1997", "texto": "Obtiene la cédula de médico veterinario y zootecnista por la Benemérita Universidad Autónoma de Puebla.", "fuente": "sep-cruz" },
+        { "periodo": "2000 a 2024", "texto": "Propietario de un comercio al por menor, según su declaración patrimonial de 2025.", "fuente": null },
         { "periodo": "2024", "texto": "Candidato suplente a la presidencia municipal por Movimiento Ciudadano, en la fórmula de Mario Cruz Trejo. Se le conoce como Beto Ariles.", "fuente": "grito-cruz-suplente" },
         { "periodo": "5 de septiembre de 2024", "texto": "Toma protesta como regidor 2024-2027.", "fuente": "mixquiahuala-cruz-1" },
         { "periodo": "Hoy", "texto": "Preside la Comisión de Agua Potable del Cabildo.", "fuente": "mixquiahuala-gobierno" },

@@ -19,7 +19,7 @@ Ficha completa en consultorayaocalli.com. ¿De qué municipio quieres ver el sig
 ```text
 Conozca quién tiene el registro aprobado de Morena en Mixquiahuala y cuál es su trayectoria.
 
-Heriberto Cruz Aguilar es médico veterinario zootecnista y regidor para el periodo 2024-2027. Preside la Comisión de Agua Potable del Cabildo. En 2024 fue candidato suplente a la alcaldía por Movimiento Ciudadano.
+Heriberto Cruz Aguilar es médico veterinario zootecnista por la BUAP, con cédula de 1997, y regidor para el periodo 2024-2027. Preside la Comisión de Agua Potable del Cabildo. Según su declaración patrimonial, tuvo un comercio propio de 2000 a 2024. Ese año fue candidato suplente a la alcaldía por Movimiento Ciudadano.
 
 Su segundo informe reporta 23 sesiones de Cabildo, unas 61 mesas de trabajo y la donación del 100% de su dieta a deporte, salud, educación y otras causas.
 

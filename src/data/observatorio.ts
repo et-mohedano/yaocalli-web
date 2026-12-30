@@ -371,6 +371,11 @@ export const FUENTES: Record<string, { medio: string; titulo: string; url: strin
     titulo: 'Movimiento Ciudadano y regidor formalizan ruptura política',
     url: 'https://plazajuarez.mx/movimiento-ciudadano-y-regidor-formalizan-ruptura-politica/',
   },
+  'sep-cruz': {
+    medio: 'Registro Nacional de Profesionistas de la SEP, vía Buholegal',
+    titulo: 'Cédula profesional de Heriberto Cruz Aguilar',
+    url: 'https://www.buholegal.com/2596655/',
+  },
   'silla-quince': {
     medio: 'La Silla Rota Hidalgo, 23 de diciembre de 2026',
     titulo: 'Morena define 15 coordinaciones municipales en Hidalgo; deja fuera a Eduardo Medécigo',
