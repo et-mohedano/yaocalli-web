@@ -7,10 +7,11 @@ ESTILO: fondo negro cálido #14110F, texto crema #EFE9DE, acentos terracota #C98
 ESCENAS:
 1. Heriberto Cruz Aguilar, de Mixquiahuala de Juárez, Hidalgo. Es regidor y preside la Comisión de Agua Potable del Cabildo.
 2. El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados para coordinaciones municipales en Hidalgo. Faltan 69 municipios.
-3. Línea de tiempo, primera parte: médico veterinario zootecnista. En 2024 fue candidato de Movimiento Ciudadano, donde se le conoció como Beto Arilespor. El 5 de septiembre de 2024 tomó protesta como regidor para el periodo 2024-2027.
-4. Línea de tiempo, segunda parte, con el texto "Según su primer informe": en octubre de 2024 recorrió la ribera del río Tula con autoridades federales y estatales para ubicar descargas de agua. En 2025 participó en campañas de vacunación antirrábica y llevó a cabo jornadas gratuitas de esterilización de perros y gatos. Después, sin ese texto: en octubre de 2026 anunció su salida de Movimiento Ciudadano.
-5. Gráficas de Mixquiahuala de Juárez: 47,222 habitantes, lugar 16 de 84 municipios. 52.1% son mujeres. Edades: 24.4% de 0 a 14 años, 67.2% de 15 a 64 y 8.3% de 65 o más. Fuente: INEGI, Censo 2020.
-6. Texto en pantalla: "Un registro aprobado no equivale a una candidatura".
-7. Cierre: "Observatorio Yaocalli. Consulte la ficha completa en consultorayaocalli.com". Corte: 23 de diciembre de 2026.
+3. Línea de tiempo: se le conoce como Beto Ariles. Estudió en la Secundaria David Noble, de Mixquiahuala, y es médico veterinario zootecnista. En su informe se describe como un hombre dedicado al campo y al comercio local. En 2024 fue candidato suplente a la alcaldía por Movimiento Ciudadano: escribe siempre "suplente". El 5 de septiembre de 2024 tomó protesta como regidor para el periodo 2024-2027.
+4. Contadores e íconos, con el texto "Según su segundo informe": 23 sesiones de Cabildo, unas 61 mesas de trabajo y la donación del 100% de su dieta de regidor a deporte, salud, educación, agricultura, infraestructura y cultura.
+5. Dos tarjetas iguales, con el mismo tamaño y tiempo: en octubre de 2026 rompió con Movimiento Ciudadano. El partido lo acusó de decidir por intereses personales o de grupos ajenos. Él respondió que los ideales del partido ya no correspondían con sus principios. Texto en pantalla: "Fuente: Plaza Juárez, 15 de octubre de 2026".
+6. Gráficas de Mixquiahuala de Juárez: 47,222 habitantes, lugar 16 de 84 municipios. 52.1% son mujeres. Edades: 24.4% de 0 a 14 años, 67.2% de 15 a 64 y 8.3% de 65 o más. Fuente: INEGI, Censo 2020.
+7. Texto en pantalla: "Un registro aprobado no equivale a una candidatura".
+8. Cierre: "Observatorio Yaocalli. Consulte la ficha completa en consultorayaocalli.com". Corte: 23 de diciembre de 2026.
 
 No agregues opiniones, pronósticos ni llamados al voto.

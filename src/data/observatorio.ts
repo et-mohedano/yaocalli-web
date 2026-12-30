@@ -346,6 +346,31 @@ export const FUENTES: Record<string, { medio: string; titulo: string; url: strin
     titulo: 'Hilda Miranda cierra segundo año legislativo con 86 iniciativas presentadas',
     url: 'https://www.focushidalgopachuca.com/post/hilda-miranda-cierra-segundo-a%C3%B1o-legislativo-con-86-iniciativas-presentadas',
   },
+  'grito-cruz-suplente': {
+    medio: 'Grito Informativo, 27 de abril de 2024',
+    titulo: 'No dejaremos al municipio en manos de oportunistas: Heriberto Cruz',
+    url: 'https://periodicogritoinformativo.com/2024/04/27/no-dejaremos-al-municipio-en-manos-de-oportunistas-heriberto-cruz/',
+  },
+  'grito-cruz-noble': {
+    medio: 'Grito Informativo, 19 de mayo de 2026',
+    titulo: 'Regidor Heriberto Cruz, padrino de generación de la Secundaria David Noble',
+    url: 'https://periodicogritoinformativo.com/2026/05/19/regidor-heriberto-cruz-padrino-de-generacion-y-obsequiara-tableros-profesionales-a-la-secundaria-david-noble/',
+  },
+  'mixquiahuala-cruz-1': {
+    medio: 'Gobierno Municipal de Mixquiahuala, agosto de 2025',
+    titulo: 'Primer informe de actividades del regidor Heriberto Cruz Aguilar (PDF)',
+    url: 'https://gobiernomixquiahuala.gob.mx/wp-content/uploads/2025/08/HERIBERTO-CRUZ-AGUILAR.pdf',
+  },
+  'mixquiahuala-cruz-2': {
+    medio: 'Gobierno Municipal de Mixquiahuala, 2026',
+    titulo: 'Segundo informe de actividades del regidor Heriberto Cruz Aguilar (PDF)',
+    url: 'https://gobiernomixquiahuala.gob.mx/wp-content/uploads/2026/09/SEGUNDO-INFORME-HERIBERTO-CRUZ.pdf',
+  },
+  'plaza-cruz': {
+    medio: 'Plaza Juárez, 15 de octubre de 2026',
+    titulo: 'Movimiento Ciudadano y regidor formalizan ruptura política',
+    url: 'https://plazajuarez.mx/movimiento-ciudadano-y-regidor-formalizan-ruptura-politica/',
+  },
   'silla-quince': {
     medio: 'La Silla Rota Hidalgo, 23 de diciembre de 2026',
     titulo: 'Morena define 15 coordinaciones municipales en Hidalgo; deja fuera a Eduardo Medécigo',

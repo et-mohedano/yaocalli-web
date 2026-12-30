@@ -3,9 +3,9 @@
 ## TikTok
 
 ```text
-¿Vives en Mixquiahuala? Conoce a Heriberto Cruz Aguilar, la persona con registro aprobado de Morena para la coordinación municipal rumbo a 2027.
+¿Vives en Mixquiahuala? Conoce a Heriberto Cruz Aguilar, "Beto Ariles", la persona con registro aprobado de Morena para la coordinación municipal rumbo a 2027.
 
-Es médico veterinario, regidor y presidente de la Comisión de Agua Potable del Cabildo. En octubre de 2026 anunció su salida de Movimiento Ciudadano.
+Es médico veterinario, regidor y presidente de la Comisión de Agua Potable del Cabildo. Su informe reporta que donó el 100% de su dieta a causas sociales. En octubre de 2026 rompió con Movimiento Ciudadano.
 
 Un registro aprobado no equivale a una candidatura.
 
@@ -19,7 +19,11 @@ Ficha completa en consultorayaocalli.com. ¿De qué municipio quieres ver el sig
 ```text
 Conozca quién tiene el registro aprobado de Morena en Mixquiahuala y cuál es su trayectoria.
 
-Heriberto Cruz Aguilar es médico veterinario zootecnista y regidor para el periodo 2024-2027. Preside la Comisión de Agua Potable del Cabildo. En 2024 fue candidato de Movimiento Ciudadano, y en octubre de 2026 anunció su salida de ese partido.
+Heriberto Cruz Aguilar es médico veterinario zootecnista y regidor para el periodo 2024-2027. Preside la Comisión de Agua Potable del Cabildo. En 2024 fue candidato suplente a la alcaldía por Movimiento Ciudadano.
+
+Su segundo informe reporta 23 sesiones de Cabildo, unas 61 mesas de trabajo y la donación del 100% de su dieta a deporte, salud, educación y otras causas.
+
+En octubre de 2026 rompió con Movimiento Ciudadano. El partido lo acusó de decidir por intereses personales o de grupos ajenos. Él respondió que los ideales del partido ya no correspondían con sus principios (Plaza Juárez).
 
 📍 Mixquiahuala tiene 47,222 habitantes y ocupa el lugar 16 de 84 municipios de Hidalgo por población (INEGI, Censo 2020).
 

@@ -1,7 +1,7 @@
 {
   "corte": "2026-12-23",
   "publicado": "2026-12-23",
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "mujeres": 8,
   "hombres": 7,
   "perfiles": [
@@ -93,13 +93,16 @@
     {
       "municipio": "Mixquiahuala de Juárez", "municipioCorto": "Mixquiahuala", "nombre": "Heriberto Cruz Aguilar", "slug": "heriberto-cruz-aguilar",
       "trayectoria": "Cabildo", "cargo": "Regidor 2024-2027",
-      "texto": "Médico veterinario zootecnista y regidor 2024-2027, presidente de la Comisión de Agua Potable. Fue candidato de Movimiento Ciudadano en 2024 y dejó ese partido en octubre de 2026.",
+      "texto": "Médico veterinario zootecnista y regidor 2024-2027, presidente de la Comisión de Agua Potable. Conocido como Beto Ariles, fue candidato suplente a la alcaldía por Movimiento Ciudadano en 2024 y dejó ese partido en octubre de 2026.",
       "foto": {"credito":"Gobierno Municipal de Mixquiahuala","url":"https://gobiernomixquiahuala.gob.mx/gobierno/"},
       "trayecto": [
         { "periodo": "Profesión", "texto": "Médico veterinario zootecnista.", "fuente": "mixquiahuala-gobierno" },
-        { "periodo": "2024", "texto": "Candidato de Movimiento Ciudadano, conocido como Beto Arilespor. Llega al Cabildo como regidor.", "fuente": "silla-perfiles" },
+        { "periodo": "Estudios", "texto": "Egresado de la Escuela Secundaria General David Noble, de Mixquiahuala.", "fuente": "grito-cruz-noble" },
+        { "periodo": "2024", "texto": "Candidato suplente a la presidencia municipal por Movimiento Ciudadano, en la fórmula de Mario Cruz Trejo. Se le conoce como Beto Ariles.", "fuente": "grito-cruz-suplente" },
+        { "periodo": "5 de septiembre de 2024", "texto": "Toma protesta como regidor 2024-2027.", "fuente": "mixquiahuala-cruz-1" },
         { "periodo": "Hoy", "texto": "Preside la Comisión de Agua Potable del Cabildo.", "fuente": "mixquiahuala-gobierno" },
-        { "periodo": "Octubre de 2026", "texto": "Anuncia su salida de Movimiento Ciudadano.", "fuente": "silla-quince" }
+        { "periodo": "Agosto de 2026", "texto": "Su segundo informe reporta 23 sesiones de Cabildo, unas 61 mesas de trabajo y la donación del 100% de su dieta a causas sociales.", "fuente": "mixquiahuala-cruz-2" },
+        { "periodo": "Octubre de 2026", "texto": "Rompe con Movimiento Ciudadano. El partido lo acusa de decidir por intereses personales o de grupos ajenos. Él responde que los ideales del partido ya no corresponden con sus principios.", "fuente": "plaza-cruz" }
       ]
     },
     {
