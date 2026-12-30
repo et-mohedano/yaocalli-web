@@ -11,9 +11,9 @@
 | Tiempo | Voz en off | Pantalla |
 |---|---|---|
 | 0 a 9 s | Ejerció varios años como dentista y hoy es diputado local. Es Aldo Meza Hernández, de Tepeji del Río. | Foto con nombre y municipio. Recurso propio: Contador que sube de 0 a 40 mientras se apilan hojas de iniciativa. |
-| 9 a 18 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Mapa de Hidalgo con los 15 municipios en barro y contador de 0 a 15. Tepeji del Río de Ocampo queda resaltado. |
+| 9 a 18 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Lista de los 15 municipios en texto y contador de 0 a 15. Tepeji del Río de Ocampo queda resaltado. |
 | 18 a 51 s | Estudió Odontología en la Universidad de Cuautitlán Izcalli y fue titular de la Coordinación Territorial de Tepeji. En 2022 se sumó al proyecto de Julio Menchaca, hoy gobernador. Desde 2024 representa al Distrito Quince y preside la Comisión de Planeación y Prospectiva. También es secretario de las comisiones de Población y Migración, y de Humanidades, Ciencia y Tecnología. En su primer informe reportó 40 iniciativas. Una de sus propuestas pide a los municipios programas anuales de reforestación. | Línea de tiempo con los hitos de abajo, uno por uno. |
-| 51 a 61 s | Tepeji del Río de Ocampo tiene 91 mil habitantes y es el lugar 8 de 84 municipios por población. | Silueta del municipio, contador de población y barras por edad. |
+| 51 a 61 s | Tepeji del Río de Ocampo tiene 91 mil habitantes y es el lugar 8 de 84 municipios por población. | Nombre del municipio, contador de población y barras por edad. |
 | 61 a 67 s | Un registro aprobado todavía no es una candidatura: esa decisión viene después. | Dos pasos: "Registro aprobado" encendido y "Candidatura" en contorno. |
 | 67 a 72 s | Consulte la ficha completa y sus fuentes en el Observatorio Yaocalli. | Logo de Yaocalli y consultorayaocalli.com/observatorio |
 

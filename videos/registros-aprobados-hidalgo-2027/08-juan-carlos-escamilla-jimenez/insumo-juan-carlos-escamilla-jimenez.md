@@ -10,10 +10,10 @@
 
 | Tiempo | Voz en off | Pantalla |
 |---|---|---|
-| 0 a 8 s | Un ingeniero civil tiene el registro de Morena en San Salvador. Es Juan Carlos Escamilla Jiménez. | Foto con nombre y municipio. Recurso propio: Plano de ingeniería en trazo lineal que se dibuja solo y termina en la silueta del municipio. |
-| 8 a 17 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Mapa de Hidalgo con los 15 municipios en barro y contador de 0 a 15. San Salvador queda resaltado. |
+| 0 a 8 s | Un ingeniero civil tiene el registro de Morena en San Salvador. Es Juan Carlos Escamilla Jiménez. | Foto con nombre y municipio. Recurso propio: Plano de ingeniería en trazo lineal que se dibuja solo y termina en el nombre del municipio. |
+| 8 a 17 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Lista de los 15 municipios en texto y contador de 0 a 15. San Salvador queda resaltado. |
 | 17 a 40 s | La Silla Rota reporta que es ingeniero civil y que ha sido regidor en el Cabildo de San Salvador, su única experiencia política hasta ahora. Su registro forma parte de la primera lista de Morena en Hidalgo, junto con cinco alcaldías en funciones y tres diputaciones locales. | Línea de tiempo con los hitos de abajo, uno por uno. |
-| 40 a 48 s | San Salvador tiene 37 mil habitantes y es el lugar 26 de 84 municipios por población. | Silueta del municipio, contador de población y barras por edad. |
+| 40 a 48 s | San Salvador tiene 37 mil habitantes y es el lugar 26 de 84 municipios por población. | Nombre del municipio, contador de población y barras por edad. |
 | 48 a 54 s | Un registro aprobado todavía no es una candidatura: esa decisión viene después. | Dos pasos: "Registro aprobado" encendido y "Candidatura" en contorno. |
 | 54 a 59 s | Consulte la ficha completa y sus fuentes en el Observatorio Yaocalli. | Logo de Yaocalli y consultorayaocalli.com/observatorio |
 

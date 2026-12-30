@@ -11,9 +11,9 @@
 | Tiempo | Voz en off | Pantalla |
 |---|---|---|
 | 0 a 12 s | Con el Cabildo empatado siete a siete, su voto decidió bajar las dietas a la mitad. Es Yeymi Yadira Solís Zavala, alcaldesa de Huichapan. | Foto con nombre y municipio. Recurso propio: Marcador de votación 7 a 7. Entra un voto más y la barra de dietas baja a la mitad. |
-| 12 a 20 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Mapa de Hidalgo con los 15 municipios en barro y contador de 0 a 15. Huichapan queda resaltado. |
+| 12 a 20 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Lista de los 15 municipios en texto y contador de 0 a 15. Huichapan queda resaltado. |
 | 20 a 57 s | Es maestra de primaria y secundaria, con maestría en Educación. Según su currículum, milita en Morena desde 2013, fue representante de casilla en 2016 y 2018, y desde 2020 impulsa la escuela de formación política del partido en Huichapan. También coordinó el trabajo con 37 comités de base y participó en las campañas de Julio Menchaca y Claudia Sheinbaum. En 2024 inició su periodo como presidenta municipal. En junio de 2026, el Cabildo aprobó reducir 50 por ciento las dietas de regidores, síndico y alcaldesa. | Línea de tiempo con los hitos de abajo, uno por uno. |
-| 57 a 65 s | Huichapan tiene 47 mil habitantes y es el lugar 15 de 84 municipios por población. | Silueta del municipio, contador de población y barras por edad. |
+| 57 a 65 s | Huichapan tiene 47 mil habitantes y es el lugar 15 de 84 municipios por población. | Nombre del municipio, contador de población y barras por edad. |
 | 65 a 71 s | Un registro aprobado todavía no es una candidatura: esa decisión viene después. | Dos pasos: "Registro aprobado" encendido y "Candidatura" en contorno. |
 | 71 a 76 s | Consulte la ficha completa y sus fuentes en el Observatorio Yaocalli. | Logo de Yaocalli y consultorayaocalli.com/observatorio |
 

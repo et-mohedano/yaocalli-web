@@ -8,9 +8,9 @@ Cada persona tiene su carpeta con tres archivos:
 
 ## Con NotebookLM
 
-1. Suba `insumo-<nombre>.md` como fuente.
+1. Suba como fuentes `insumo-<nombre>.md` y el logo de Yaocalli.
 2. Pegue el contenido de `prompt-<nombre>.md` en las instrucciones del video.
-3. Agregue la foto y el logo después, en CapCut o Canva.
+3. Agregue la foto después, en CapCut o Canva. Revise que el logo del cierre haya salido igual al original.
 4. Compare nombres, fechas y cifras con el insumo antes de publicar.
 
 ## Con Claude Code

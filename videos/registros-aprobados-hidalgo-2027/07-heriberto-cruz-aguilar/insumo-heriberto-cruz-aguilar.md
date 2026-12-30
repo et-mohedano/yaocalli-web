@@ -11,11 +11,11 @@
 | Tiempo | Voz en off | Pantalla |
 |---|---|---|
 | 0 a 10 s | Es médico veterinario y en el Cabildo preside la Comisión de Agua Potable. Es Heriberto Cruz Aguilar, regidor de Mixquiahuala. | Foto con nombre y municipio. Recurso propio: Gota de agua que cae y dibuja ondas. Las ondas se vuelven la línea de tiempo 2024 a 2026. |
-| 10 a 19 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Mapa de Hidalgo con los 15 municipios en barro y contador de 0 a 15. Mixquiahuala de Juárez queda resaltado. |
+| 10 a 19 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Lista de los 15 municipios en texto y contador de 0 a 15. Mixquiahuala de Juárez queda resaltado. |
 | 19 a 37 s | Conocido como Beto Ariles, estudió Veterinaria en la Benemérita Universidad Autónoma de Puebla y tiene cédula desde 1997. Según su declaración patrimonial, tuvo un comercio propio desde el año 2000. En 2024 fue candidato suplente a la alcaldía por Movimiento Ciudadano, y en septiembre tomó protesta como regidor. | Línea de tiempo con los hitos de abajo, uno por uno. |
 | 37 a 56 s | Su segundo informe reporta 23 sesiones de Cabildo y unas 61 mesas de trabajo. También reporta que donó el cien por ciento de su dieta de regidor a deporte, salud, educación, agricultura e infraestructura. | Contadores animados: 23 sesiones y 61 mesas de trabajo. Seis íconos, uno por causa. Texto: "Fuente: su segundo informe de actividades". |
 | 56 a 72 s | En octubre de 2026 rompió con Movimiento Ciudadano. El partido lo acusó de decidir por intereses personales o de grupos ajenos. Él respondió que los ideales del partido ya no correspondían con sus principios. Dos meses después, Morena aprobó su registro. | Dos tarjetas iguales, una por cada postura, y la fuente: "Plaza Juárez, 15 de octubre de 2026". |
-| 72 a 79 s | Mixquiahuala de Juárez tiene 47 mil habitantes y es el lugar 16 de 84 municipios por población. | Silueta del municipio, contador de población y barras por edad. |
+| 72 a 79 s | Mixquiahuala de Juárez tiene 47 mil habitantes y es el lugar 16 de 84 municipios por población. | Nombre del municipio, contador de población y barras por edad. |
 | 79 a 85 s | Un registro aprobado todavía no es una candidatura: esa decisión viene después. | Dos pasos: "Registro aprobado" encendido y "Candidatura" en contorno. |
 | 85 a 90 s | Consulte la ficha completa y sus fuentes en el Observatorio Yaocalli. | Logo de Yaocalli y consultorayaocalli.com/observatorio |
 

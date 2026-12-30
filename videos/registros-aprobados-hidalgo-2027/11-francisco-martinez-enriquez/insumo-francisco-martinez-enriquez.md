@@ -11,9 +11,9 @@
 | Tiempo | Voz en off | Pantalla |
 |---|---|---|
 | 0 a 9 s | Pasó de contratista de obra a gobernar su municipio. Es Francisco Martínez Enríquez, alcalde de Tepehuacán de Guerrero. | Foto con nombre y municipio. Recurso propio: Curvas de nivel de la sierra que se dibujan de abajo hacia arriba y marcan cada cargo como una altura. |
-| 9 a 18 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Mapa de Hidalgo con los 15 municipios en barro y contador de 0 a 15. Tepehuacán de Guerrero queda resaltado. |
+| 9 a 18 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Lista de los 15 municipios en texto y contador de 0 a 15. Tepehuacán de Guerrero queda resaltado. |
 | 18 a 48 s | Trabajó como contratista de obra pública. Después fue director general de Gobernación y director de Obras Públicas. En 2020 compitió por la alcaldía con Nueva Alianza y perdió. Volvió a competir en 2024, ahora por Morena, y ganó. En junio de 2026 señaló el desabasto de medicamentos como el reto prioritario del municipio. En diciembre, Criterio Hidalgo reportó que había recorrido más de 20 localidades en los últimos meses. | Línea de tiempo con los hitos de abajo, uno por uno. |
-| 48 a 57 s | Tepehuacán de Guerrero tiene 31 mil habitantes y es el lugar 29 de 84 municipios por población. | Silueta del municipio, contador de población y barras por edad. |
+| 48 a 57 s | Tepehuacán de Guerrero tiene 31 mil habitantes y es el lugar 29 de 84 municipios por población. | Nombre del municipio, contador de población y barras por edad. |
 | 57 a 63 s | Un registro aprobado todavía no es una candidatura: esa decisión viene después. | Dos pasos: "Registro aprobado" encendido y "Candidatura" en contorno. |
 | 63 a 68 s | Consulte la ficha completa y sus fuentes en el Observatorio Yaocalli. | Logo de Yaocalli y consultorayaocalli.com/observatorio |
 

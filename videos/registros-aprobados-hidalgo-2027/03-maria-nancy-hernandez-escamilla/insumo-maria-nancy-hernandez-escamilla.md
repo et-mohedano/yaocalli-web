@@ -11,9 +11,9 @@
 | Tiempo | Voz en off | Pantalla |
 |---|---|---|
 | 0 a 10 s | Llegó al Cabildo después de una elección que se tuvo que repetir. Es María Nancy Hernández Escamilla, síndica hacendaria de Cuautepec. | Foto con nombre y municipio. Recurso propio: Dos urnas en secuencia: la primera se atenúa y la segunda se ilumina con la fecha diciembre de 2024. |
-| 10 a 19 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Mapa de Hidalgo con los 15 municipios en barro y contador de 0 a 15. Cuautepec de Hinojosa queda resaltado. |
+| 10 a 19 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Lista de los 15 municipios en texto y contador de 0 a 15. Cuautepec de Hinojosa queda resaltado. |
 | 19 a 45 s | Cuenta con estudios de técnico superior universitario. El primero de diciembre de 2024, Cuautepec repitió su elección municipal y ganó la planilla de Jorge Hernández Araus, donde ella iba como síndica. En enero de 2025 participó en la entrega y recepción del gobierno. El día 15 de ese mes inició la administración 2025 a 2027, con ella como síndica hacendaria. | Línea de tiempo con los hitos de abajo, uno por uno. |
-| 45 a 54 s | Cuautepec de Hinojosa tiene 60 mil habitantes y es el lugar 11 de 84 municipios por población. | Silueta del municipio, contador de población y barras por edad. |
+| 45 a 54 s | Cuautepec de Hinojosa tiene 60 mil habitantes y es el lugar 11 de 84 municipios por población. | Nombre del municipio, contador de población y barras por edad. |
 | 54 a 60 s | Un registro aprobado todavía no es una candidatura: esa decisión viene después. | Dos pasos: "Registro aprobado" encendido y "Candidatura" en contorno. |
 | 60 a 65 s | Consulte la ficha completa y sus fuentes en el Observatorio Yaocalli. | Logo de Yaocalli y consultorayaocalli.com/observatorio |
 

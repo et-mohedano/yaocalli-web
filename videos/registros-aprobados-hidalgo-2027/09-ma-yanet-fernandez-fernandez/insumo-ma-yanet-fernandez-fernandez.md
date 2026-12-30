@@ -11,9 +11,9 @@
 | Tiempo | Voz en off | Pantalla |
 |---|---|---|
 | 0 a 10 s | En su primer mes de gobierno propuso bajar las dietas del Cabildo. Es Yanet Fernández Fernández, alcaldesa de Santiago Tulantepec. | Foto con nombre y municipio. Recurso propio: Dos barras: 39,892 y 33,909 pesos. La segunda baja frente a la primera y aparece la etiqueta 15% menos. |
-| 10 a 18 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Mapa de Hidalgo con los 15 municipios en barro y contador de 0 a 15. Santiago Tulantepec de Lugo Guerrero queda resaltado. |
+| 10 a 18 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Lista de los 15 municipios en texto y contador de 0 a 15. Santiago Tulantepec de Lugo Guerrero queda resaltado. |
 | 18 a 50 s | El 5 de septiembre de 2024 rindió protesta como presidenta municipal, electa por Morena. Cuatro días después, el Cabildo aprobó por unanimidad su propuesta de reducir 15 por ciento las dietas. La de la presidencia pasó de 39 mil 892 a 33 mil 909 pesos mensuales. En junio de 2025 entregó a la presidenta Claudia Sheinbaum una solicitud para construir un albergue. El 15 de septiembre de ese año rindió su primer informe de gobierno. | Línea de tiempo con los hitos de abajo, uno por uno. |
-| 50 a 59 s | Santiago Tulantepec de Lugo Guerrero tiene 40 mil habitantes y es el lugar 20 de 84 municipios por población. | Silueta del municipio, contador de población y barras por edad. |
+| 50 a 59 s | Santiago Tulantepec de Lugo Guerrero tiene 40 mil habitantes y es el lugar 20 de 84 municipios por población. | Nombre del municipio, contador de población y barras por edad. |
 | 59 a 65 s | Un registro aprobado todavía no es una candidatura: esa decisión viene después. | Dos pasos: "Registro aprobado" encendido y "Candidatura" en contorno. |
 | 65 a 70 s | Consulte la ficha completa y sus fuentes en el Observatorio Yaocalli. | Logo de Yaocalli y consultorayaocalli.com/observatorio |
 

@@ -19,7 +19,7 @@ Produce un video vertical de entre 1 minuto y 1 minuto y medio, según la duraci
 ## Animación
 
 - **Foto:** entra con una máscara que se abre como la escalinata del logo y un acercamiento lento de 100 a 106%. Si mide menos de 800 px, muéstrala en un marco de 480 px de ancho como máximo.
-- **Mapa y silueta:** trazos reales de `src/data/hidalgo-municipios.json` (`path` de cada municipio). El contorno se dibuja y luego se rellena.
+- **Lugares:** solo con su nombre en texto. No uses mapas ni siluetas de municipios o estados.
 - **Trayectoria:** línea de tiempo vertical. Cada hito aparece cuando la voz lo menciona.
 - **Gráficas:** contador de población y barras por edad que crecen desde cero, con su valor escrito y la fuente al pie.
 - **Recurso propio:** la escena 1 de cada ficha describe un dibujo en trazo lineal que distingue ese video.

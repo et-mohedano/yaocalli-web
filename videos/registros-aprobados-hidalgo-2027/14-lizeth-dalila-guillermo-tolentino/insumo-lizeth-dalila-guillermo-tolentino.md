@@ -11,9 +11,9 @@
 | Tiempo | Voz en off | Pantalla |
 |---|---|---|
 | 0 a 10 s | Es regidora de oposición en la Huasteca y ahora tiene el registro de Morena. Es Lizeth Dalila Guillermo Tolentino, de Tlanchinol. | Foto con nombre y municipio. Recurso propio: Mesa de Cabildo vista desde arriba, con un asiento que se ilumina en barro. |
-| 10 a 19 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Mapa de Hidalgo con los 15 municipios en barro y contador de 0 a 15. Tlanchinol queda resaltado. |
+| 10 a 19 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Lista de los 15 municipios en texto y contador de 0 a 15. Tlanchinol queda resaltado. |
 | 19 a 40 s | En 2024 fue candidata suplente en la elección municipal. Hoy es regidora de Morena en un ayuntamiento que encabeza un alcalde del PAN. El Observatorio documentó a otras personas que buscaban la misma coordinación, y la lista del 23 de diciembre incluye su nombre. | Línea de tiempo con los hitos de abajo, uno por uno. |
-| 40 a 48 s | Tlanchinol tiene 38 mil habitantes y es el lugar 25 de 84 municipios por población. | Silueta del municipio, contador de población y barras por edad. |
+| 40 a 48 s | Tlanchinol tiene 38 mil habitantes y es el lugar 25 de 84 municipios por población. | Nombre del municipio, contador de población y barras por edad. |
 | 48 a 54 s | Un registro aprobado todavía no es una candidatura: esa decisión viene después. | Dos pasos: "Registro aprobado" encendido y "Candidatura" en contorno. |
 | 54 a 59 s | Consulte la ficha completa y sus fuentes en el Observatorio Yaocalli. | Logo de Yaocalli y consultorayaocalli.com/observatorio |
 

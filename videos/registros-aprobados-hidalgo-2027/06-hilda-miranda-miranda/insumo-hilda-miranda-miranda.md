@@ -11,11 +11,11 @@
 | Tiempo | Voz en off | Pantalla |
 |---|---|---|
 | 0 a 10 s | Defiende que en 2028 solo mujeres compitan por la gubernatura de Hidalgo. Es Hilda Miranda Miranda, diputada por Mineral de la Reforma. | Foto con nombre y municipio. Recurso propio: Línea de tiempo que sube como escalinata, tomada del símbolo de Yaocalli: Cabildo, Cámara de Diputados, candidatura, Congreso de Hidalgo. |
-| 10 a 19 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Mapa de Hidalgo con los 15 municipios en barro y contador de 0 a 15. Mineral de la Reforma queda resaltado. |
-| 19 a 40 s | Creció en San Buenaventura, Tepeji, y estudió Administración en la UAEH. Inició su carrera en el PRD: presidió su consejo municipal, fue regidora de Mineral de la Reforma de 2012 a 2016 y en abril de 2018 rindió protesta como diputada federal. | Mapa de Tepeji a Mineral de la Reforma y a la Ciudad de México. Aparecen los cargos y sus años en texto. |
+| 10 a 19 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Lista de los 15 municipios en texto y contador de 0 a 15. Mineral de la Reforma queda resaltado. |
+| 19 a 40 s | Creció en San Buenaventura, Tepeji, y estudió Administración en la UAEH. Inició su carrera en el PRD: presidió su consejo municipal, fue regidora de Mineral de la Reforma de 2012 a 2016 y en abril de 2018 rindió protesta como diputada federal. | Línea de tiempo con Tepeji, Mineral de la Reforma y Ciudad de México en texto. Aparecen los cargos y sus años en texto. |
 | 40 a 55 s | En 2020 fue candidata de Morena y sus aliados a la alcaldía. Ganó Israel Félix Soto, del PRI. En 2021 recibió un doctorado honoris causa. Después volvió al Cabildo como regidora y fue diputada local suplente. | Línea de tiempo de 2020 a 2024. |
 | 55 a 72 s | Desde septiembre de 2024 es diputada local por el Distrito Diecisiete y preside la Comisión de Asuntos Urbanos y Metropolitanos. Su informe a julio de 2026 reporta 86 iniciativas presentadas y 20 aprobadas. | Contadores animados: 86 presentadas y 20 aprobadas. Texto: "Fuente: su informe legislativo, vía Focus Hidalgo". |
-| 72 a 79 s | Mineral de la Reforma tiene 203 mil habitantes y es el lugar 2 de 84 municipios por población. | Silueta del municipio, contador de población y barras por edad. |
+| 72 a 79 s | Mineral de la Reforma tiene 203 mil habitantes y es el lugar 2 de 84 municipios por población. | Nombre del municipio, contador de población y barras por edad. |
 | 79 a 85 s | Un registro aprobado todavía no es una candidatura: esa decisión viene después. | Dos pasos: "Registro aprobado" encendido y "Candidatura" en contorno. |
 | 85 a 90 s | Consulte la ficha completa y sus fuentes en el Observatorio Yaocalli. | Logo de Yaocalli y consultorayaocalli.com/observatorio |
 

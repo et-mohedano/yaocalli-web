@@ -11,9 +11,9 @@
 | Tiempo | Voz en off | Pantalla |
 |---|---|---|
 | 0 a 10 s | Compitió por la alcaldía en 2020 y volvió a hacerlo en 2024. Es Marisol Prieto Avendaño, presidenta municipal de Tecozautla. | Foto con nombre y municipio. Recurso propio: Ruta punteada del sur de Veracruz a Tecozautla, con paradas para cada cargo. |
-| 10 a 19 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Mapa de Hidalgo con los 15 municipios en barro y contador de 0 a 15. Tecozautla queda resaltado. |
+| 10 a 19 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Lista de los 15 municipios en texto y contador de 0 a 15. Tecozautla queda resaltado. |
 | 19 a 59 s | Trabajó en Sagarpa y en la alcaldía Cuauhtémoc de la Ciudad de México. De 2018 a 2020 fue subdirectora en la Secretaría de Energía, y de 2018 a 2021, diputada federal suplente. En 2020 fue candidata de Morena a la alcaldía de Tecozautla, y después fue regidora. De 2021 a 2024 fue directora general de Vinculación con Estados y Municipios en la Secretaría de Economía. En 2024 inició su periodo como presidenta municipal. En 2025, Morena Hidalgo informó su nombramiento como coordinadora nacional de Pueblos Mágicos de la asociación de autoridades locales AALMAC. | Línea de tiempo con los hitos de abajo, uno por uno. |
-| 59 a 67 s | Tecozautla tiene 38 mil habitantes y es el lugar 24 de 84 municipios por población. | Silueta del municipio, contador de población y barras por edad. |
+| 59 a 67 s | Tecozautla tiene 38 mil habitantes y es el lugar 24 de 84 municipios por población. | Nombre del municipio, contador de población y barras por edad. |
 | 67 a 73 s | Un registro aprobado todavía no es una candidatura: esa decisión viene después. | Dos pasos: "Registro aprobado" encendido y "Candidatura" en contorno. |
 | 73 a 78 s | Consulte la ficha completa y sus fuentes en el Observatorio Yaocalli. | Logo de Yaocalli y consultorayaocalli.com/observatorio |
 

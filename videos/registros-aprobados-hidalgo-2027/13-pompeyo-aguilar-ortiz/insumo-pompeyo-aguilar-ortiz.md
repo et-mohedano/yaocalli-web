@@ -11,9 +11,9 @@
 | Tiempo | Voz en off | Pantalla |
 |---|---|---|
 | 0 a 10 s | En 2024 compitió sin partido. Hoy tiene el registro aprobado de Morena. Es Pompeyo Aguilar Ortiz, regidor de Tezontepec de Aldama. | Foto con nombre y municipio. Recurso propio: Boleta con la casilla de candidatura independiente en 2024 que gira y muestra el registro de 2026. |
-| 10 a 19 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Mapa de Hidalgo con los 15 municipios en barro y contador de 0 a 15. Tezontepec de Aldama queda resaltado. |
+| 10 a 19 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Lista de los 15 municipios en texto y contador de 0 a 15. Tezontepec de Aldama queda resaltado. |
 | 19 a 47 s | Es licenciado en Derecho. En la elección de 2024 encabezó una planilla independiente por la presidencia municipal. Perdió la alcaldía, pero obtuvo una regiduría de representación proporcional para el periodo 2024 a 2027. Es decir, un lugar en el Cabildo que se asigna según los votos de cada planilla. La Silla Rota lo describe como uno de los perfiles más jóvenes de la lista. | Línea de tiempo con los hitos de abajo, uno por uno. |
-| 47 a 56 s | Tezontepec de Aldama tiene 55 mil habitantes y es el lugar 14 de 84 municipios por población. | Silueta del municipio, contador de población y barras por edad. |
+| 47 a 56 s | Tezontepec de Aldama tiene 55 mil habitantes y es el lugar 14 de 84 municipios por población. | Nombre del municipio, contador de población y barras por edad. |
 | 56 a 62 s | Un registro aprobado todavía no es una candidatura: esa decisión viene después. | Dos pasos: "Registro aprobado" encendido y "Candidatura" en contorno. |
 | 62 a 67 s | Consulte la ficha completa y sus fuentes en el Observatorio Yaocalli. | Logo de Yaocalli y consultorayaocalli.com/observatorio |
 

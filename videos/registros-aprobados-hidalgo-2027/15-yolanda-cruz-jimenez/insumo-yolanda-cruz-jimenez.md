@@ -11,9 +11,9 @@
 | Tiempo | Voz en off | Pantalla |
 |---|---|---|
 | 0 a 6 s | Morena aprobó un registro en Tlaxcoapan. Es el de Yolanda Cruz Jiménez. | Foto con nombre y municipio. Recurso propio: Ficha con renglones vacíos y el texto Trayectoria por documentar. |
-| 6 a 15 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Mapa de Hidalgo con los 15 municipios en barro y contador de 0 a 15. Tlaxcoapan queda resaltado. |
+| 6 a 15 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Lista de los 15 municipios en texto y contador de 0 a 15. Tlaxcoapan queda resaltado. |
 | 15 a 33 s | Al 24 de diciembre, las notas que revisamos publican su nombre y su municipio, y La Silla Rota señala que falta una trayectoria pública documentada. Si usted la conoce o tiene una fuente, escríbanos para completar su ficha. | Ficha con el renglón "Trayectoria por documentar". |
-| 33 a 41 s | Tlaxcoapan tiene 29 mil habitantes y es el lugar 31 de 84 municipios por población. | Silueta del municipio, contador de población y barras por edad. |
+| 33 a 41 s | Tlaxcoapan tiene 29 mil habitantes y es el lugar 31 de 84 municipios por población. | Nombre del municipio, contador de población y barras por edad. |
 | 41 a 47 s | Un registro aprobado todavía no es una candidatura: esa decisión viene después. | Dos pasos: "Registro aprobado" encendido y "Candidatura" en contorno. |
 | 47 a 52 s | Consulte la ficha completa y sus fuentes en el Observatorio Yaocalli. | Logo de Yaocalli y consultorayaocalli.com/observatorio |
 
