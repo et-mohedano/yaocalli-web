@@ -5,7 +5,7 @@
 ```text
 ¿Vives en Mineral de la Reforma? Conoce a Hilda Miranda Miranda, la persona con registro aprobado de Morena para la coordinación municipal rumbo a 2027.
 
-Es diputada local por el Distrito 17 y preside la Comisión de Asuntos Urbanos y Metropolitanos. Antes fue regidora de su municipio.
+Es diputada local por el Distrito 17 y preside la Comisión de Asuntos Urbanos y Metropolitanos. Antes fue regidora de su municipio y diputada federal en 2018, por el PRD.
 
 Un registro aprobado no equivale a una candidatura.
 
@@ -19,7 +19,16 @@ Ficha completa en consultorayaocalli.com. ¿De qué municipio quieres ver el sig
 ```text
 Conozca quién tiene el registro aprobado de Morena en Mineral de la Reforma y cuál es su trayectoria.
 
-Hilda Miranda Miranda es diputada local por el Distrito 17 y preside la Comisión de Asuntos Urbanos y Metropolitanos del Congreso de Hidalgo. Antes fue regidora de Mineral de la Reforma y diputada suplente, local y federal. En 2020 fue candidata a la alcaldía.
+Hilda Miranda Miranda es diputada local por el Distrito 17 y preside la Comisión de Asuntos Urbanos y Metropolitanos del Congreso de Hidalgo.
+
+Esta es su trayectoria previa:
+🎓 Licenciatura en Administración, UAEH (2001 a 2006)
+🏛️ Regidora de Mineral de la Reforma por el PRD (2012 a 2016)
+🏛️ Diputada federal por el PRD, con protesta el 3 de abril de 2018
+🗳️ Candidata a la alcaldía por Morena y sus aliados (2020)
+🏛️ Otra vez regidora y diputada local suplente (hasta 2024)
+
+Su informe legislativo, con corte a julio de 2026, reporta 86 iniciativas presentadas y 20 aprobadas.
 
 📍 Mineral de la Reforma tiene 202,749 habitantes y ocupa el lugar 2 de 84 municipios de Hidalgo por población (INEGI, Censo 2020).
 

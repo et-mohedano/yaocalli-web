@@ -7,10 +7,11 @@ ESTILO: fondo negro cálido #14110F, texto crema #EFE9DE, acentos terracota #C98
 ESCENAS:
 1. Hilda Miranda Miranda, de Mineral de la Reforma, Hidalgo. Es diputada local y preside la Comisión de Asuntos Urbanos y Metropolitanos del Congreso del estado.
 2. El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados para coordinaciones municipales en Hidalgo. Faltan 69 municipios.
-3. Línea de tiempo, primera parte: en 2020 fue candidata a la alcaldía de Mineral de la Reforma. En la LXV Legislatura, que terminó en 2024, fue diputada suplente en el Congreso de Hidalgo y en la Cámara de Diputados. También fue regidora de su municipio, cargo que ocupaba en junio de 2024. Escribe siempre "suplente" en esos dos cargos.
-4. Línea de tiempo, segunda parte: desde septiembre de 2024 es diputada local por el Distrito 17 y preside la Comisión de Asuntos Urbanos y Metropolitanos. En 2025 defendió la reforma para que solo mujeres compitan por la gubernatura en 2028.
-5. Gráficas de Mineral de la Reforma: 202,749 habitantes, lugar 2 de 84 municipios. 52.5% son mujeres. Edades: 22.8% de 0 a 14 años, 71.8% de 15 a 64 y 5.2% de 65 o más. Fuente: INEGI, Censo 2020.
-6. Texto en pantalla: "Un registro aprobado no equivale a una candidatura".
-7. Cierre: "Observatorio Yaocalli. Consulte la ficha completa en consultorayaocalli.com". Corte: 23 de diciembre de 2026.
+3. Mapa y línea de tiempo, primera parte: creció en San Buenaventura, Tepeji, y estudió Administración en la UAEH. En el PRD presidió el consejo municipal de Mineral de la Reforma (2009 a 2011), fue regidora (2012 a 2016) y el 3 de abril de 2018 rindió protesta como diputada federal.
+4. Línea de tiempo, segunda parte: en 2020 fue candidata a la alcaldía por Morena y sus aliados. Ganó Israel Félix Soto, del PRI. Después fue otra vez regidora y diputada local suplente. Escribe siempre "suplente" en ese cargo.
+5. Desde septiembre de 2024 es diputada local por el Distrito 17 y preside la Comisión de Asuntos Urbanos y Metropolitanos. Contadores: 86 iniciativas presentadas y 20 aprobadas, según su informe con corte a julio de 2026. En 2025 defendió la reforma para que solo mujeres compitan por la gubernatura en 2028.
+6. Gráficas de Mineral de la Reforma: 202,749 habitantes, lugar 2 de 84 municipios. 52.5% son mujeres. Edades: 22.8% de 0 a 14 años, 71.8% de 15 a 64 y 5.2% de 65 o más. Fuente: INEGI, Censo 2020.
+7. Texto en pantalla: "Un registro aprobado no equivale a una candidatura".
+8. Cierre: "Observatorio Yaocalli. Consulte la ficha completa en consultorayaocalli.com". Corte: 23 de diciembre de 2026.
 
 No agregues opiniones, pronósticos ni llamados al voto.

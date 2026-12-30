@@ -321,6 +321,31 @@ export const FUENTES: Record<string, { medio: string; titulo: string; url: strin
     titulo: 'Joven presidente del Concejo Municipal de Francisco I. Madero pone el ejemplo',
     url: 'https://periodicogritoinformativo.com/2020/11/12/joven-presidente-del-concejo-municipal-de-francisco-i-madero-pone-el-ejemplo/',
   },
+  'camara-miranda': {
+    medio: 'Cámara de Diputados, LXIII Legislatura',
+    titulo: 'Currícula de Hilda Miranda Miranda',
+    url: 'https://sitllxiii.diputados.gob.mx/curricula.php?dipt=984',
+  },
+  'camara-protesta-2018': {
+    medio: 'Cámara de Diputados, 3 de abril de 2018',
+    titulo: 'Rinden protesta 31 nuevos diputados del PRI, PAN, PRD, Morena, PVEM y MC',
+    url: 'http://www5.diputados.gob.mx/index.php/esl/Comunicacion/Agencia-de-Noticias/2018/Abril/03/9606-Rinden-protesta-31-nuevos-diputados-del-PRI-PAN-PRD-Morena-PVEM-y-MC',
+  },
+  'milenio-miranda': {
+    medio: 'Milenio, 19 de septiembre de 2020',
+    titulo: 'Hilda Miranda va por Mineral de la Reforma; TEEH ratifica candidatura',
+    url: 'https://www.milenio.com/politica/hilda-miranda-mineral-reforma-teeh-ratifica-candidatura',
+  },
+  'silla-miranda': {
+    medio: 'La Silla Rota Hidalgo, 29 de junio de 2024',
+    titulo: 'Hilda Miranda levanta la mano para coordinar bancada de Morena',
+    url: 'https://lasillarota.com/hidalgo/estado/2024/6/29/hilda-miranda-levanta-la-mano-para-coordinar-bancada-de-morena-en-en-siguiente-legislatura-402276.html',
+  },
+  'focus-miranda': {
+    medio: 'Focus Hidalgo',
+    titulo: 'Hilda Miranda cierra segundo año legislativo con 86 iniciativas presentadas',
+    url: 'https://www.focushidalgopachuca.com/post/hilda-miranda-cierra-segundo-a%C3%B1o-legislativo-con-86-iniciativas-presentadas',
+  },
   'silla-quince': {
     medio: 'La Silla Rota Hidalgo, 23 de diciembre de 2026',
     titulo: 'Morena define 15 coordinaciones municipales en Hidalgo; deja fuera a Eduardo Medécigo',
