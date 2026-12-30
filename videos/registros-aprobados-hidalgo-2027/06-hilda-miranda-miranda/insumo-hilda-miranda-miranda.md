@@ -13,8 +13,8 @@
 | 0 a 10 s | Defiende que en 2028 solo mujeres compitan por la gubernatura de Hidalgo. Es Hilda Miranda Miranda, diputada por Mineral de la Reforma. | Foto con nombre y municipio. Recurso propio: Línea de tiempo que sube como escalinata, tomada del símbolo de Yaocalli: Cabildo, Cámara de Diputados, candidatura, Congreso de Hidalgo. |
 | 10 a 19 s | El 23 de diciembre de 2026, Morena publicó sus primeros 15 registros aprobados en Hidalgo. Faltan 69 municipios. | Mapa de Hidalgo con los 15 municipios en barro y contador de 0 a 15. Mineral de la Reforma queda resaltado. |
 | 19 a 40 s | Creció en San Buenaventura, Tepeji, y estudió Administración en la UAEH. Inició su carrera en el PRD: presidió su consejo municipal, fue regidora de Mineral de la Reforma de 2012 a 2016 y en abril de 2018 rindió protesta como diputada federal. | Mapa de Tepeji a Mineral de la Reforma y a la Ciudad de México. Aparecen los cargos y sus años en texto. |
-| 40 a 53 s | En 2020 fue candidata de Morena y sus aliados a la alcaldía. Ganó Israel Félix Soto, del PRI. Después volvió al Cabildo como regidora y fue diputada local suplente. | Línea de tiempo de 2020 a 2024. |
-| 53 a 72 s | Desde septiembre de 2024 es diputada local por el Distrito Diecisiete y preside la Comisión de Asuntos Urbanos y Metropolitanos. Su informe, con corte a julio de 2026, reporta 86 iniciativas presentadas y 20 aprobadas. | Contadores animados: 86 presentadas y 20 aprobadas. Texto: "Fuente: su informe legislativo, vía Focus Hidalgo". |
+| 40 a 55 s | En 2020 fue candidata de Morena y sus aliados a la alcaldía. Ganó Israel Félix Soto, del PRI. En 2021 recibió un doctorado honoris causa. Después volvió al Cabildo como regidora y fue diputada local suplente. | Línea de tiempo de 2020 a 2024. |
+| 55 a 72 s | Desde septiembre de 2024 es diputada local por el Distrito Diecisiete y preside la Comisión de Asuntos Urbanos y Metropolitanos. Su informe a julio de 2026 reporta 86 iniciativas presentadas y 20 aprobadas. | Contadores animados: 86 presentadas y 20 aprobadas. Texto: "Fuente: su informe legislativo, vía Focus Hidalgo". |
 | 72 a 79 s | Mineral de la Reforma tiene 203 mil habitantes y es el lugar 2 de 84 municipios por población. | Silueta del municipio, contador de población y barras por edad. |
 | 79 a 85 s | Un registro aprobado todavía no es una candidatura: esa decisión viene después. | Dos pasos: "Registro aprobado" encendido y "Candidatura" en contorno. |
 | 85 a 90 s | Consulte la ficha completa y sus fuentes en el Observatorio Yaocalli. | Logo de Yaocalli y consultorayaocalli.com/observatorio |
@@ -27,6 +27,7 @@
 - **2012 a 2016:** Regidora de Mineral de la Reforma por el PRD.
 - **3 de abril de 2018:** Rinde protesta como diputada federal del PRD, como suplente de María Elida Castelán Mondragón.
 - **2020:** Candidata a la presidencia municipal de Mineral de la Reforma por Morena, PVEM, PT y Encuentro Social Hidalgo. Ganó Israel Félix Soto, del PRI.
+- **2021:** Recibe un doctorado honoris causa del Claustro Doctoral Iberoamericano, según el Congreso de Hidalgo.
 - **2021 a 2024:** Diputada suplente en la LXV Legislatura del Congreso de Hidalgo. También fue suplente por Morena en la Cámara de Diputados, sin rendir protesta en ese periodo.
 - **Junio de 2024:** Es de nuevo regidora de Mineral de la Reforma y diputada local electa.
 - **Septiembre de 2024:** Toma protesta como diputada local por el Distrito XVII.
@@ -54,8 +55,8 @@ Crédito en pantalla: INEGI, Censo de Población y Vivienda 2020.
 - **Sí fue diputada federal.** Un boletín de la Cámara la enlista entre quienes rindieron protesta el 3 de abril de 2018, por el PRD. La Silla Rota escribió el 25 de diciembre de 2026 que nunca ocupó la curul: use el dato de la Cámara.
 - El Sistema de Información Legislativa la registra "sin toma de protesta" en otra legislatura, la LXV (2021 a 2024), donde fue suplente por Morena.
 - Los números de iniciativas vienen de su propio informe, así que el video los atribuye a ese documento.
-- Su doctorado es honoris causa, según el Congreso. Evite presentarla como "doctora".
-- La Silla Rota dice que como suplente local llegó a ocupar la curul en la LXV Legislatura. Falta confirmarlo con el Congreso, así que el video dice solo "suplente".
+- Escriba siempre completo "doctorado honoris causa": es una distinción, sin estudios de doctorado. Evite presentarla como "doctora".
+- La Silla Rota dice que como suplente local llegó a ocupar la curul en la LXV Legislatura. La búsqueda del 29 de diciembre de 2026 no encontró su toma de protesta, y El Universal Hidalgo la describía en marzo de 2024 como regidora con licencia. Por eso el video dice solo "suplente".
 - La nota de Infolibre fecha su candidatura en 2002. Es un error: fue en 2020.
 
 ## Fuentes
@@ -73,5 +74,6 @@ Crédito en pantalla: INEGI, Censo de Población y Vivienda 2020.
 - [Cámara de Diputados, LXIII Legislatura: currícula de Hilda Miranda Miranda](https://sitllxiii.diputados.gob.mx/curricula.php?dipt=984)
 - [Milenio, 19 de septiembre de 2020: Hilda Miranda va por Mineral de la Reforma, TEEH ratifica candidatura](https://www.milenio.com/politica/hilda-miranda-mineral-reforma-teeh-ratifica-candidatura)
 - [Infolibre, 20 de noviembre de 2024: Hilda Miranda, la mujer que rompió las reglas de su comunidad](https://infolibre.com.mx/hilda-miranda-la-mujer-que-rompio-las-reglas-de-su-comunidad-para-escribir-su-propia-historia/)
+- [El Universal Hidalgo, 31 de marzo de 2024: Hilda Miranda inicia campaña en La Providencia](https://www.eluniversalhidalgo.com.mx/metropoli/hilda-miranda-inicia-campana-en-la-providencia/)
 - [Focus Hidalgo: Hilda Miranda cierra segundo año legislativo con 86 iniciativas presentadas](https://www.focushidalgopachuca.com/post/hilda-miranda-cierra-segundo-a%C3%B1o-legislativo-con-86-iniciativas-presentadas)
 - [La Silla Rota Hidalgo, 25 de diciembre de 2026: Ella es Hilda Miranda, candidata a alcaldía de Mineral de la Reforma](https://lasillarota.com/hidalgo/local/2026/12/25/ella-es-hilda-miranda-candidata-a-alcaldia-de-mineral-de-la-reforma-543145.html)

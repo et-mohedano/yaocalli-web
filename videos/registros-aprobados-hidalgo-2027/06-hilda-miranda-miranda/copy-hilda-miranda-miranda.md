@@ -26,6 +26,7 @@ Esta es su trayectoria previa:
 🏛️ Regidora de Mineral de la Reforma por el PRD (2012 a 2016)
 🏛️ Diputada federal por el PRD, con protesta el 3 de abril de 2018
 🗳️ Candidata a la alcaldía por Morena y sus aliados (2020)
+🎓 Doctorado honoris causa, Claustro Doctoral Iberoamericano (2021)
 🏛️ Otra vez regidora y diputada local suplente (hasta 2024)
 
 Su informe legislativo, con corte a julio de 2026, reporta 86 iniciativas presentadas y 20 aprobadas.
