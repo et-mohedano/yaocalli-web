@@ -40,8 +40,8 @@ Crédito en pantalla: INEGI, Censo de Población y Vivienda 2020.
 ## Revisar antes de publicar
 
 - La foto mide 234 × 127 px porque sale de la lámina. Reemplácela en la misma ruta por una de al menos 1080 px, con permiso de uso.
-- **Confirme que el directivo es la misma persona.** Coinciden el nombre completo, la profesión, la UNAM y el municipio, pero ninguna fuente lo dice de forma expresa. Compare su foto con el [Facebook de la empresa](https://www.facebook.com/construcie/) o pregúntele.
-- Los datos de Dun & Bradstreet, RocketReach y ZoomInfo se leyeron en los resultados del buscador. Abra las fichas antes de grabar.
+- **Identidad confirmada el 31 de diciembre de 2026.** El Observatorio comparó la foto de la lámina con la del perfil que felicita la página de la empresa en Facebook, y es la misma persona.
+- El cargo de director se confirmó con el texto de Dun & Bradstreet. Los datos de RocketReach y ZoomInfo se leyeron en los resultados del buscador.
 - **Fuera del video por falta de respaldo:** que fue regidor, y su experiencia en gasoductos, administración pública y consultoría a ayuntamientos.
 - Sobre la regiduría: La Silla Rota la reporta sin periodo. Su nombre falta en los documentos de Cabildo de diciembre de 2014, diciembre de 2019, agosto de 2023 y la lista 2024-2027. Faltan por revisar los Cabildos anteriores a 2012 y las suplencias.
 - Falta saber desde qué año trabaja en la empresa.

@@ -41,7 +41,6 @@ Ficha completa y fuentes: https://consultorayaocalli.com/observatorio/registros-
 
 ## Antes de publicar
 
-- Confirme que él es el directivo de la constructora. Los puntos por revisar están en el insumo.
 - Si le preguntan si fue regidor: La Silla Rota lo reporta, pero su nombre falta en los documentos de Cabildo que revisó el Observatorio.
 - Active la etiqueta de contenido generado con IA en las dos redes.
 - Toque el enlace en el Reel ya publicado. Si no abre, use el primer comentario.
