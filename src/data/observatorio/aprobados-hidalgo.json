@@ -109,13 +109,12 @@
     {
       "municipio": "San Salvador", "municipioCorto": "San Salvador", "nombre": "Juan Carlos Escamilla Jiménez", "slug": "juan-carlos-escamilla-jimenez",
       "trayectoria": "Otra trayectoria", "cargo": "Ingeniero civil",
-      "texto": "Ingeniero civil por la UNAM. Refiere experiencia en gasoductos, administración pública y consultoría a ayuntamientos en finanzas e ingresos.",
+      "texto": "Ingeniero civil por la UNAM. Directorios empresariales lo registran como director en Construcción e Ingeniería Escamilla, empresa fundada en 2004.",
       "foto": {"credito":"Lámina del Observatorio, 23 de diciembre de 2026"},
       "trayecto": [
         { "periodo": "Profesión", "texto": "Ingeniero civil.", "fuente": "silla-perfiles" },
         { "periodo": "Formación", "texto": "Estudios en la UNAM.", "fuente": null },
-        { "periodo": "Experiencia", "texto": "Refiere trabajo en gasoductos, administración pública y consultoría a ayuntamientos en finanzas e ingresos.", "fuente": null },
-        { "periodo": "Cabildo", "texto": "La Silla Rota reporta que ha sido regidor de San Salvador, sin indicar el periodo. El Observatorio no encontró su nombre en los documentos de Cabildo que revisó, de 2014, 2019, 2023 y 2025.", "fuente": "silla-perfiles" }
+        { "periodo": "Empresa", "texto": "Directorios empresariales lo registran como director en Construcción e Ingeniería Escamilla, S.A. de C.V., empresa fundada en 2004.", "fuente": "dnb-escamilla" }
       ]
     },
     {
