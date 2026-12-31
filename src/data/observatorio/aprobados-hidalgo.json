@@ -1,7 +1,7 @@
 {
   "corte": "2026-12-23",
   "publicado": "2026-12-23",
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "mujeres": 8,
   "hombres": 7,
   "perfiles": [
@@ -109,13 +109,13 @@
     {
       "municipio": "San Salvador", "municipioCorto": "San Salvador", "nombre": "Juan Carlos Escamilla Jiménez", "slug": "juan-carlos-escamilla-jimenez",
       "trayectoria": "Otra trayectoria", "cargo": "Ingeniero civil",
-      "texto": "Ingeniero civil por la UNAM. Refiere experiencia en gasoductos, administración pública y consultoría a ayuntamientos en finanzas e ingresos. La Silla Rota reporta que ha sido regidor en San Salvador.",
+      "texto": "Ingeniero civil por la UNAM. Refiere experiencia en gasoductos, administración pública y consultoría a ayuntamientos en finanzas e ingresos.",
       "foto": {"credito":"Lámina del Observatorio, 23 de diciembre de 2026"},
       "trayecto": [
         { "periodo": "Profesión", "texto": "Ingeniero civil.", "fuente": "silla-perfiles" },
         { "periodo": "Formación", "texto": "Estudios en la UNAM.", "fuente": null },
         { "periodo": "Experiencia", "texto": "Refiere trabajo en gasoductos, administración pública y consultoría a ayuntamientos en finanzas e ingresos.", "fuente": null },
-        { "periodo": "Cabildo", "texto": "La Silla Rota reporta que ha sido regidor de San Salvador.", "fuente": "silla-perfiles" }
+        { "periodo": "Cabildo", "texto": "La Silla Rota reporta que ha sido regidor de San Salvador, sin indicar el periodo. El Observatorio no encontró su nombre en los documentos de Cabildo que revisó, de 2014, 2019, 2023 y 2025.", "fuente": "silla-perfiles" }
       ]
     },
     {
