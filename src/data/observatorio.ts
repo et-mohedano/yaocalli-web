@@ -376,6 +376,11 @@ export const FUENTES: Record<string, { medio: string; titulo: string; url: strin
     titulo: 'Cédula profesional de Heriberto Cruz Aguilar',
     url: 'https://www.buholegal.com/2596655/',
   },
+  'dnb-escamilla': {
+    medio: 'Dun & Bradstreet',
+    titulo: 'Construcción e Ingeniería Escamilla, S.A. de C.V.',
+    url: 'https://www.dnb.com/business-directory/company-profiles/Construcci%C3%B3n_e_Ingenier%C3%ADa_Escamilla_SA_de_CV.1b50bdd027284b2c1265465753c86a16',
+  },
   'silla-quince': {
     medio: 'La Silla Rota Hidalgo, 23 de diciembre de 2026',
     titulo: 'Morena define 15 coordinaciones municipales en Hidalgo; deja fuera a Eduardo Medécigo',
